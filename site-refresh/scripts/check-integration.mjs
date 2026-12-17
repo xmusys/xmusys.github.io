@@ -1,0 +1,95 @@
+// 验证内容适配和原有地址，测试修改只发生在隔离目录。
+import assert from 'node:assert/strict';
+import {readFile, writeFile, mkdir, cp, access, readdir} from 'node:fs/promises';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+import crypto from 'node:crypto';
+import {repoRoot,refreshRoot,readLegacyContent} from './legacy-content.mjs';
+
+const json=async file=>JSON.parse(await readFile(file,'utf8'));
+const source=path.join(repoRoot,'src/assets/data');
+const data=await readLegacyContent();
+const [conference,journal,team,news,alumni]=await Promise.all([
+ 'publications/conference_papers.json','publications/journal_papers.json','team/team.json','news/news.json','team/alumni.json'
+].map(file=>json(path.join(source,file))));
+assert.equal(data.papers.length,conference.length+journal.length);
+assert.equal(data.members.length,team.length);assert.equal(data.news.length,news.length);assert.equal(data.alumni.length,alumni.length);
+for(const key of ['papers','members','news','research'])assert.equal(new Set(data[key].map(r=>r.id)).size,data[key].length,`${key} 标识重复`);
+for(const row of [...conference,...journal])assert(data.papers.some(p=>p._source.paper_id===row.paper_id&&p.title===row.title.replace(/\*\*/g,'')));
+// 同名会议/期刊论文必须分别关联原论文，不能把会议 DOI 和配图误用于期刊。
+const c=data.papers.find(p=>p._source.paper_id==='C6'),j=data.papers.find(p=>p._source.paper_id==='J8');
+if(c&&j){assert.notEqual(c.id,j.id);assert.notEqual(c.image,j.image);assert.notEqual(c.paperUrl,j.paperUrl);}
+
+const sandbox=path.join(refreshRoot,'.work','bridge-test-'+crypto.randomBytes(5).toString('hex'));
+await mkdir(path.join(sandbox,'site-refresh/scripts'),{recursive:true});
+await cp(source,path.join(sandbox,'src/assets/data'),{recursive:true});
+await cp(path.join(repoRoot,'src/assets/images/team'),path.join(sandbox,'src/assets/images/team'),{recursive:true});
+await cp(path.join(refreshRoot,'assets/content'),path.join(sandbox,'site-refresh/assets/content'),{recursive:true});
+await cp(path.join(refreshRoot,'scripts/legacy-content.mjs'),path.join(sandbox,'site-refresh/scripts/legacy-content.mjs'));
+const adapter=await import(pathToFileURL(path.join(sandbox,'site-refresh/scripts/legacy-content.mjs')));
+let fixture=await adapter.readLegacyContent();
+const unchangedFiles=['publications/conference_papers.json','publications/journal_papers.json','team/team.json','news/news.json','team/alumni.json'];
+const originalTexts=await Promise.all(unchangedFiles.map(file=>readFile(path.join(sandbox,'src/assets/data',file),'utf8')));
+await adapter.writeLegacyContent(fixture);
+for(const [i,file] of unchangedFiles.entries())assert.equal(await readFile(path.join(sandbox,'src/assets/data',file),'utf8'),originalTexts[i],`未改内容不应重写原文件：${file}`);
+const english=fixture.members[0]._source.about_me.en;
+const slug=fixture.members[0].id,newsID=fixture.news[0].id;
+fixture.members[0].biography.push('测试中文简介往返。');
+fixture.members[0].education.push('测试学位 | 测试专业 | 2000 - 2001');
+fixture.members[0].awards.push('测试荣誉');
+fixture.papers[0].authors+=' (fixture)';
+fixture.introduction+='\n\n测试简介段落。';
+fixture.news[0].description+=' 测试新闻正文更新。';
+await adapter.writeLegacyContent(fixture);
+let after=await adapter.readLegacyContent();
+assert.equal(after.members[0]._source.about_me.en,english,'中文编辑不应覆盖英文');
+assert.equal(after.members[0].id,slug);assert.equal(after.news[0].id,newsID);
+assert(after.members[0].biography.includes('测试中文简介往返。'));
+assert(after.papers[0].authors.endsWith('(fixture)'));
+assert(after.introduction.endsWith('测试简介段落。'));
+assert(after.news[0].description.endsWith('测试新闻正文更新。'));
+const nativeTeam=await json(path.join(sandbox,'src/assets/data/team/team.json'));
+assert.deepEqual(nativeTeam[0].education.en,team[0].education.en);
+assert.deepEqual(nativeTeam[0].major_awards.en,team[0].major_awards.en);
+// 第二次保存和添加、删除原 JSON 记录，也应继续生效，不能回到旧快照。
+after.news[0].title='测试第二次保存';await adapter.writeLegacyContent(after);
+assert.equal((await adapter.readLegacyContent()).news[0].title,'测试第二次保存');
+const nativeFile=path.join(sandbox,'src/assets/data/publications/conference_papers.json');
+const native=await json(nativeFile);
+native.unshift({paper_id:'COMPAT_TEST',title:'Fixture paper',authors:'Fixture author',publication:'A fixture venue, 2030.',links:[],custom_preserved:'keep'});
+await writeFile(nativeFile,JSON.stringify(native));
+after=await adapter.readLegacyContent();
+assert.equal(after.papers.length,data.papers.length+1);
+assert.equal(after.papers[0].title,'Fixture paper');assert.equal(after.papers[0].year,2030);
+await adapter.writeLegacyContent(after);assert.equal((await json(nativeFile))[0].custom_preserved,'keep');
+await writeFile(nativeFile,JSON.stringify(native.slice(1)));
+assert.equal((await adapter.readLegacyContent()).papers.length,data.papers.length);
+console.log(`内容兼容检查通过：${data.papers.length} 篇论文、${data.members.length} 位成员、${data.news.length} 条新闻；表单往返、英文保留、直接增删原 JSON 均通过。`);
+
+if(process.argv.includes('--built')){
+ const publicRoot=path.join(repoRoot,'public');
+ const pages=await json(path.join(refreshRoot,'.work/gatsby/pages.json'));
+ const checked=new Set();let localLinks=0;
+ const routeFile=route=>path.join(publicRoot,route.replace(/^\//,''),route.endsWith('/')?'index.html':'');
+ for(const {path:route} of pages){
+  const file=routeFile(route),html=await readFile(file,'utf8');
+  assert(html.includes('academic-site'),route+' 未使用新版模板');
+  for(const [,raw] of html.matchAll(/\b(?:href|src)="([^"]*)"/g)){
+   const href=raw.replace(/&amp;/g,'&');if(/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href))continue;
+   const parsed=new URL(href,'https://local.test'+route);
+   if(parsed.origin!=='https://local.test')continue;
+   const target=parsed.pathname.endsWith('/')?routeFile(parsed.pathname):path.join(publicRoot,decodeURIComponent(parsed.pathname));
+   await access(target).catch(()=>{throw new Error(`无效站内链接：${route} -> ${href}`)});
+   if(parsed.hash&&target.endsWith('.html')){
+    const text=await readFile(target,'utf8');
+    assert(text.includes(`id="${decodeURIComponent(parsed.hash.slice(1))}"`),`${route} -> ${href} 锚点不存在`);
+   }
+   checked.add(parsed.pathname);localLinks++;
+  }
+ }
+ for(const route of ['/en/','/team/','/research/','/publications/','/news/','/join-us/',...team.flatMap(m=>['/'+m.slug+'/','/'+m.slug+'-zh/'])])await access(routeFile(route));
+ for(const forbidden of ['editor','content','scripts','.work'])await assert.rejects(access(path.join(publicRoot,'academic',forbidden)));
+ const sitemapIndex=await readFile(path.join(publicRoot,'sitemap-index.xml'),'utf8');assert(sitemapIndex.includes('sitemap-0.xml'));
+ const sitemap=await readFile(path.join(publicRoot,'sitemap-0.xml'),'utf8');assert(sitemap.includes('/publications-zh/'));assert(sitemap.includes('/en/'));
+ console.log(`构建检查通过：${pages.length} 个中文路由、所有原成员中英文地址、${localLinks} 个链接与资源引用（${checked.size} 个目标）；编辑器和内容源未发布。`);
+}

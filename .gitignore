@@ -2,3 +2,8 @@ node_modules/
 .cache/
 public
 .vscode/
+static/academic/
+site-refresh/.work/
+site-refresh/c/
+site-refresh/assets/images/team/
+site-refresh/assets/content/site-data.js
