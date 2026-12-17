@@ -9,6 +9,9 @@ import {repoRoot,refreshRoot,readLegacyContent} from './legacy-content.mjs';
 const json=async file=>JSON.parse(await readFile(file,'utf8'));
 const source=path.join(repoRoot,'src/assets/data');
 const data=await readLegacyContent();
+const gatsbyConfig=JSON.parse(JSON.stringify((await import(pathToFileURL(path.join(repoRoot,'gatsby-config.js')))).default));
+const analytics=gatsbyConfig.plugins.find(p=>p.resolve==='gatsby-plugin-google-gtag');
+assert(!analytics,'旧统计脚本当前停用；启用访客统计前需实验室确认');
 const [conference,journal,team,news,alumni]=await Promise.all([
  'publications/conference_papers.json','publications/journal_papers.json','team/team.json','news/news.json','team/alumni.json'
 ].map(file=>json(path.join(source,file))));
