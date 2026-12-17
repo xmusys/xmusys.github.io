@@ -3,19 +3,17 @@ import { readFile, writeFile, mkdir, unlink } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readContent, validateContent } from './content-store.mjs';
+import {navigation,localizeMarkup} from './i18n.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const d = validateContent(await readContent());
+const language=d._language||'zh';
 const out = process.env.BUILD_C_OUTPUT || path.join(root, 'c');
 await mkdir(out, { recursive: true });
 const e = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const safe = value => typeof value === 'string' && /^(https?:\/\/|mailto:)/.test(value);
 const yearOf = p => String(p.year || p.venue.match(/\b(?:19|20)\d{2}\b/)?.[0] || '未注明年份');
-const nav = [
-  ['index','首页'], ['team','科研团队'], ['research','研究方向'], ['publications','论文成果'],
-  ['repository','开源仓库'], ['news','新闻资讯'], ['join','招生招聘'], ['resources','学术资源'],
-  ['alumni','毕业生风采'], ['life','实验室生活']
-];
+const nav=navigation;
 const heading = (title, href, link = '查看全部') => `<div class="block-heading"><h2>${title}</h2>${href ? `<a href="${href}">${link} <span aria-hidden="true">›</span></a>` : ''}</div>`;
 const external = (url, text) => safe(url) ? `<a href="${e(url)}" target="_blank" rel="noopener noreferrer">${e(text)}<span class="external-mark" aria-hidden="true"> ↗</span></a>` : '';
 const selected = (items, n) => items.filter(x => x.homepage).slice(0,n);
@@ -40,12 +38,16 @@ function newsVisual(n, prefix = '../') {
 
 function layout(title, active, content, relative = '', home = false) {
   const asset = relative + '../';
-  return `<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${e(title)} · ERAS 研究小组 · 厦门大学</title><meta name="description" content="厦门大学 ERAS 研究小组，研究智能存储、新兴存储器件、纠删码、KV 存储与大模型系统。"><link rel="icon" href="${asset}assets/images/favicon.svg" type="image/svg+xml"><link rel="preload" href="${asset}assets/fonts/noto-sans-sc-academic.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${asset}assets/css/academic.css"><link rel="stylesheet" href="${asset}assets/css/visual-refresh.css"><script defer src="${asset}assets/js/academic.js"></script></head>
-<body><a class="skip" href="#main">跳到正文</a><header class="site-header"><div class="identity wrap"><a class="university" href="https://www.xmu.edu.cn/" target="_blank" rel="noopener noreferrer"><span>厦门大学</span><small>XIAMEN UNIVERSITY</small></a><a class="lab-name" href="${relative}index.html"><strong>${e(d.name)}</strong><span>${e(d.englishName)}</span></a><button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">菜单<span aria-hidden="true">☰</span></button></div><nav id="site-nav" class="site-nav" aria-label="主导航"><div class="nav-wrap wrap">${nav.map(([id,name]) => `<a href="${relative}${id}.html"${active===id ? ' aria-current="page"' : ''}>${name}</a>`).join('')}</div></nav></header>
+  const switchLink=`<a class="language-switch" data-language-switch href="https://xmusys.github.io/${language==='zh'?'en/':''}" lang="${language==='zh'?'en':'zh-CN'}" hreflang="${language==='zh'?'en':'zh-CN'}">${language==='zh'?'English':'中文'}</a>`;
+  const html=`<!doctype html>
+<html lang="${language==='en'?'en':'zh-CN'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${e(title)} · ERAS 研究小组 · 厦门大学</title><meta name="description" content="厦门大学 ERAS 研究小组，研究智能存储、新兴存储器件、纠删码、KV 存储与大模型系统。"><link rel="icon" href="${asset}assets/images/favicon.svg" type="image/svg+xml"><link rel="preload" href="${asset}assets/fonts/noto-sans-sc-academic.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${asset}assets/css/academic.css"><link rel="stylesheet" href="${asset}assets/css/visual-refresh.css"><script defer src="${asset}assets/js/academic.js"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header class="site-header"><div class="identity wrap"><a class="university" href="https://www.xmu.edu.cn/" target="_blank" rel="noopener noreferrer"><span>厦门大学</span><small>XIAMEN UNIVERSITY</small></a><a class="lab-name" href="${relative}index.html"><strong>${e(d.name)}</strong><span>${e(d.englishName)}</span></a><!--LANGUAGE-SWITCH--><button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-label">菜单</span><span aria-hidden="true">☰</span></button></div><nav id="site-nav" class="site-nav" aria-label="主导航"><div class="nav-wrap wrap"><!--NAV-LINKS--></div></nav></header>
 ${home ? '' : `<div class="page-heading wrap"><div class="breadcrumb"><a href="${relative}index.html">首页</a><span aria-hidden="true"> / </span><span>${e(title)}</span></div><h1>${e(title)}</h1></div>`}
 <main id="main" class="${home ? 'home' : 'content-page'} wrap">${content}</main>
 <footer class="site-footer"><div class="footer-main wrap"><div><strong>${e(d.name)}</strong><p>${e(d.affiliation)}</p></div><div><p>联系邮箱：${mail(d.contact)}</p><p>${e(d.address)}</p></div><div class="footer-links"><a href="${relative}join.html">招生与联系</a><a href="${relative}about.html">关于我们</a></div></div><div class="footer-bottom wrap"><span>ERAS Research Group · Xiamen University</span><a href="#main">返回顶部 ↑</a></div></footer></body></html>\n`;
+  const links=nav.map(([id,zh,en])=>`<a href="${relative}${id}.html"${active===id?' aria-current="page"':''}><span class="nav-primary" lang="${language==='en'?'en':'zh-CN'}">${language==='en'?en:zh}</span><span class="nav-secondary" lang="${language==='en'?'zh-CN':'en'}">${language==='en'?zh:en}</span></a>`).join('');
+  const localized=localizeMarkup(html,language).replaceAll('assets/images/research-overview.svg',language==='en'?'assets/images/research/en/research-overview.svg':'assets/images/research-overview.svg');
+  return localized.replace('</head>',`<link rel="stylesheet" href="${asset}assets/css/typography.css"></head>`).replace('<!--NAV-LINKS-->',links).replace('<!--LANGUAGE-SWITCH-->',switchLink);
 }
 
 function home() {
@@ -90,7 +92,7 @@ function news() {
 
 function team() {
   const roles=['教师','博士后','博士生','硕士生','科研助理','工程技术'].filter(role=>d.members.some(m=>m.role===role));
-  return layout('科研团队','team',`<p class="page-lead">${e(d.introduction.split(/\n\s*\n/)[0])} 点击姓名可查看个人简介、教育经历与相关论文。</p><div class="team-tabs" role="group" aria-label="成员分类"><button type="button" data-member-filter="all" aria-pressed="true">全部成员</button>${roles.map(r=>`<button type="button" data-member-filter="${r}" aria-pressed="false">${r}</button>`).join('')}<a href="alumni.html">毕业生与校友</a></div><p class="filter-status" data-member-count role="status"></p>${roles.map(role=>`<section class="member-group" data-member-group><h2>${role}</h2><div class="member-grid">${d.members.filter(m=>m.role===role).map(m=>`<article class="person" data-member-role="${e(role)}"><a href="people/${e(m.id)}.html"><img src="../${e(m.image)}" alt="${e(m.name)}" width="150" height="170" loading="lazy"><h3>${e(m.name)}</h3></a><p>${e(m.englishName || '')}</p>${role==='教师'?'<p>教授</p>':''}</article>`).join('')}</div></section>`).join('')}<p class="record-note">毕业或离组成员请见<a href="alumni.html">毕业生风采</a>。</p>`);
+  return layout('科研团队','team',`<p class="page-lead">${e(d.introduction.split(/\n\s*\n/)[0])} 点击姓名可查看个人简介、教育经历与相关论文。</p><div class="team-tabs" role="group" aria-label="成员分类"><button type="button" data-member-filter="all" aria-pressed="true">全部成员</button>${roles.map(r=>`<button type="button" data-member-filter="${r}" aria-pressed="false">${r}</button>`).join('')}<a href="alumni.html">毕业生与校友</a></div><p class="filter-status" data-member-count role="status"></p>${roles.map(role=>`<section class="member-group" data-member-group><h2>${role}</h2><div class="member-grid">${d.members.filter(m=>m.role===role).map(m=>`<article class="person" data-member-role="${e(role)}"><a href="people/${e(m.id)}.html"><img src="../${e(m.image)}" alt="${e(m.name)}" width="150" height="170" loading="lazy"><h3>${e(m.name)}</h3></a><p>${e(language==='en'?m.nativeName:m.englishName || '')}</p>${role==='教师'?'<p>教授</p>':''}</article>`).join('')}</div></section>`).join('')}<p class="record-note">毕业或离组成员请见<a href="alumni.html">毕业生风采</a>。</p>`);
 }
 
 function alumni() {

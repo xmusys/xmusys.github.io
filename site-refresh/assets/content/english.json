@@ -1,0 +1,22 @@
+{
+  "name": "ERAS Research Group",
+  "affiliation": "School of Informatics · Xiamen University",
+  "address": "Room 101, Building 3, Western Section, Xiang’an Campus, Xiamen University, Xiamen, China",
+  "introductionHighlights": ["CCF-recommended Class A conferences", "National Natural Science Foundation of China", "SC 2025 Best Student Paper Award", "Huawei Olympus Award"],
+  "research": {
+    "research-1": {"title": "Emerging Memory", "description": "Fault tolerance and performance optimization for persistent memory, 3D flash, high-bandwidth memory and disaggregated memory.", "imageAlt": "Processor, persistent memory, 3D flash and disaggregated memory", "imageCaption": "Memory and device architectures · Conceptual overview"},
+    "research-2": {"title": "Erasure Coding", "description": "Redundancy transitions, failure prediction, fast recovery and efficient access in erasure-coded storage.", "imageAlt": "Data encoding, parity blocks and recovery of missing data", "imageCaption": "Erasure coding and recovery · Conceptual overview"},
+    "research-3": {"title": "Cloud Storage", "description": "System techniques for efficient data synchronization in cloud storage, including FastSync (ICDCS’21).", "imageAlt": "Incremental synchronization between a client and cloud storage", "imageCaption": "Cloud delta sync · Conceptual overview"}
+  },
+  "news": {
+    "news-1": "Paper accepted to HPCA 2027",
+    "news-2": "ERAS members receive Ant InTech awards",
+    "news-3": "ERAS receives the Huawei Olympus Award",
+    "news-4": "Paper accepted to SC 2026",
+    "news-5": "Paper accepted to FAST 2027",
+    "news-6": "Paper accepted to ISCA 2026",
+    "news-7": "Paper accepted to ACM TACO",
+    "news-8": "Paper accepted to ACM TOS"
+  },
+  "life": {"校园一景": "Campus view", "校园建筑": "Campus architecture"}
+}

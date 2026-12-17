@@ -6,7 +6,7 @@ import {readLegacyContent, writeLegacyContent} from './legacy-content.mjs';
 export const projectRoot=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const contentFile=path.join(projectRoot,'.work/editor/last-content.json');
 export async function readContent(file=process.env.CONTENT_FILE){
-  return file?JSON.parse(await readFile(file,'utf8')):readLegacyContent();
+  return file?JSON.parse(await readFile(file,'utf8')):readLegacyContent(process.env.BUILD_LANGUAGE||'zh');
 }
 export async function writeCompatibility(data){
   await writeLegacyContent(data);
