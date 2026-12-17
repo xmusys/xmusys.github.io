@@ -37,7 +37,7 @@ for(const language of ['zh','en']){
  const {generated,manifest}=sources[language];
  for(const file of manifest){
  let html=await readFile(path.join(generated,file),'utf8');
- html=html.replace(/(data-language-switch href=")[^"]*(")/g,`$1${routes[other][file]}$2`);
+ html=html.replace(/(data-language-switch href=")[^"]*(")/g,`$1${routes[other][file]}$2 data-language-target="${routes[other][file]}"`);
  html=html.replace(/\b(href|src)="([^"]*)"/g,(_,attr,value)=>{
   if(/^(?:[a-z][a-z0-9+.-]*:|\/\/|#|\/)/i.test(value))return `${attr}="${value}"`;
   const [,pathname,suffix='']=value.match(/^([^?#]*)([\s\S]*)$/);

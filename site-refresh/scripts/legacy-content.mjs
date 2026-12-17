@@ -131,7 +131,7 @@ export async function writeLegacyContent(data){
     return source;
   }));
   json('team/alumni.json',data.alumni.map(a=>({...a._source,name:{...a._source?.name,zh:a.name},degree:{...a._source?.degree,zh:a.degree},year:a.year,first_job:{...a._source?.first_job,zh:a.firstJob||a.destination||''}})));
-  if(data.introduction!==before.introduction)writes.set(path.join(sourceRoot,'home/home_zh.mdx'),'# 欢迎来到 ERAS 研究小组！\n\n*高效、可靠、先进的系统研究小组*\n\n'+data.introduction+'\n\n<HomeCarousel />\n');
+  if(data.introduction!==before.introduction)writes.set(path.join(sourceRoot,'home/home_zh.mdx'),'# 欢迎来到 iSys 实验室！\n\n*高效、可靠、先进的系统研究小组*\n\n'+data.introduction+'\n\n<HomeCarousel />\n');
   if(JSON.stringify(data.join)!==JSON.stringify(before.join))writes.set(path.join(sourceRoot,'join_us/join_us_zh.mdx'),'# 加入我们\n\n'+data.join.description+'\n\n'+data.join.items.map(t=>'- '+t).join('\n')+'\n\n---\n\n# 联系方式\n\n<EmailIcon /> '+data.contact+', '+data.alternateContact+'\n\n<PositionIcon /> '+data.address+'\n');
   if(JSON.stringify(data.research)!==JSON.stringify(before.research))writes.set(path.join(sourceRoot,'research/research_zh.mdx'),'# 研究领域\n\n'+data.research.map(r=>'## '+r.title+'\n\n'+r.description+'\n\n'+r.details.map(t=>'- '+t).join('\n')).join('\n\n---\n\n')+'\n');
   const {papers,members,news,alumni,introduction,_sourceRevision,_language,...settings}=data;

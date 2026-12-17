@@ -3,7 +3,7 @@ import path from 'node:path';
 import {refreshRoot} from './legacy-content.mjs';
 
 const labels={
- 'ERAS 研究主题：存储器件、纠删码与系统架构概念图':'ERAS research: devices, erasure coding and systems',
+ 'iSys 研究主题：存储器件、纠删码与系统架构概念图':'iSys research: devices, erasure coding and systems',
  '原创研究主题概念图。颜色区分数据、处理与冗余，不表示实验数值。':'Conceptual research illustration. Colors distinguish data, processing and redundancy; no experimental values are shown.',
  '云存储：本地文件仅传输变化的数据块到云端副本':'Cloud storage: transfer only changed blocks to the cloud replica',
  '纠删码：数据与校验块编码，以及缺失块修复流程':'Erasure coding: data and parity encoding, and recovery of missing blocks',

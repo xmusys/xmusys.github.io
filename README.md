@@ -1,8 +1,10 @@
-# ERAS Research Group 
+# iSys 实验室 · iSys Laboratory
 
-*Efficient, Reliable, and Advanced System Research Group. 🚀* 
+厦门大学信息学院实验室网站。
 
 ## 中文新版与维护
+
+名称统一为“iSys 实验室 / iSys Laboratory”。中英交互按当前 Gatsby 页面的语言初始化；离开页面时清理监听器和图片弹窗，避免连续换页后语言串用或弹窗累积。无需刷新才能切换。
 
 **当前中英文界面更新：**中英文首页、全部栏目、新闻和个人主页已使用同一新版模板。页眉右侧的 English/中文切换到当前页面对应版本，并保留论文筛选和锚点；原中英文地址继续有效。导航按中文/英文双行排列。字体字号参考 MAC 实测后统一收紧，覆盖所有页面；拉丁字母使用本地 Open Sans，中文使用本地 Noto Sans SC。当前字号规则集中在 `site-refresh/assets/css/typography.css`。
 

@@ -3,9 +3,9 @@
  */
 module.exports = {
   siteMetadata: {
-    title: `ERAS Research Group`,
+    title: `iSys Laboratory`,
     siteUrl: `https://xmusys.github.io`,
-    description: `Efficient, Reliable, and Advanced System Research Group`,
+    description: `iSys Laboratory`,
     keywords: `System Research`,
   },
   plugins: [
