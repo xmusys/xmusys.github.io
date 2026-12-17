@@ -22,6 +22,8 @@ module.exports = {
 
     `gatsby-plugin-sitemap`,
 
+    // 原统计脚本的自托管地址不存在，先停用该配置以消除 404；恢复统计前需确认。
+    /*
     {
       resolve: `gatsby-plugin-google-gtag`,
       options: {
@@ -35,10 +37,12 @@ module.exports = {
         pluginConfig: {
           head: false,
           respectDNT: true,
+          origin: "https://xmusys.github.io",
           delayOnRouteUpdate: 0,
         },
       },
     },
+    */
 
     {
       resolve: 'gatsby-plugin-robots-txt',
