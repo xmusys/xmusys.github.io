@@ -2,6 +2,19 @@
 
 *Efficient, Reliable, and Advanced System Research Group. 🚀* 
 
+## 中文新版与维护
+
+中文新版沿用 Gatsby 5、原 JSON/MDX 数据、GitHub Actions 及 `master` 发布分支。首页为中文，英文站入口改为 [/en/](https://xmusys.github.io/en/)；原中文栏目及成员地址保持有效。工作流、依赖版本和原英文资料保持原样。
+
+- 运行环境：Node.js 20，与原工作流一致。先执行 `npm ci`，再执行 `npm run build` 和 `npm run serve`。
+- 表单维护：执行 `npm run edit:content`，打开 `http://127.0.0.1:4181/editor/`。保存会同步原来的 JSON/MDX，保留英文内容、未知字段和成员路径；工具只在本机运行，不上传后台或账号。
+- 直接维护：仍编辑原来的 `src/assets/data/`。论文来源为 `publications/*.json`，成员为 `team/team.json`，新闻为 `news/news.json`，简介为 `home/home_zh.mdx`。新增新闻保留稳定 `site_id`；未填写时构建器会给出固定哈希地址。
+- 论文配图、公开全文链接和首页选登等展示字段位于 `site-refresh/assets/content/display.json`，按原论文 `paper_id`、成员 `slug`、新闻 `site_id` 关联。已有新闻的 `site_id` 不要改动。
+- 新版样式和插图在 `site-refresh/assets/`。构建适配层通过 Gatsby 生命周期创建正式页面，原 GraphQL schema、原英文组件和图片处理链保留；生成资源放在 `static/academic/`，不提交构建输出。
+- 回退时在源分支撤销本次改版提交，再由原工作流重新构建发布。不要直接改 `master`，每日定时发布会覆盖手工修改。
+
+详细说明见 [接入与维护](site-refresh/README.md)。下面保留原维护文档，原文中的英文首页 `/` 对应现在的 `/en/`。
+
 ---
 
 > 页面基于 [Gastsby](https://www.gatsbyjs.com/) 构建，部署于 [GitHub Pages](https://pages.github.com/) 

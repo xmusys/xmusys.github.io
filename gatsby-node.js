@@ -1,3 +1,9 @@
+// 中文新版作为 Gatsby 页面接入；原 GraphQL schema、英文页面及工作流保持原有结构。
+const academicRefresh = require('./site-refresh/gatsby.cjs');
+exports.onPreInit = academicRefresh.prepare;
+exports.createPages = academicRefresh.createPages;
+exports.onCreatePage = academicRefresh.onCreatePage;
+
 exports.createSchemaCustomization = ({ actions }) => {
     const { createTypes } = actions;
 

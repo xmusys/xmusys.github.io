@@ -1,0 +1,117 @@
+{
+  "migration": {
+    "source": "https://xmusys.github.io/",
+    "retrievedOn": "2026-12-13",
+    "note": "资料迁自实验室旧站；首页仅选少量条目，完整资料保存在本地数据中。"
+  },
+  "name": "ERAS 研究小组",
+  "englishName": "Efficient, Reliable, and Advanced System Research Group",
+  "affiliation": "厦门大学 · 信息学院",
+  "mission": "高效、可靠、先进的系统研究",
+  "heroTitle": "面向智能存储，探索系统的边界。",
+  "contact": "shenzr@xmu.edu.cn",
+  "alternateContact": "zhirong.shen2601@gmail.com",
+  "address": "厦门市翔安区厦门大学翔安校区西部片区3号楼101",
+  "navigation": [
+    {
+      "id": "home",
+      "title": "首页",
+      "en": "Home"
+    },
+    {
+      "id": "team",
+      "title": "科研团队",
+      "en": "Team"
+    },
+    {
+      "id": "research",
+      "title": "研究方向",
+      "en": "Research"
+    },
+    {
+      "id": "papers",
+      "title": "论文成果",
+      "en": "Publications"
+    },
+    {
+      "id": "repository",
+      "title": "开源仓库",
+      "en": "Repository"
+    },
+    {
+      "id": "news",
+      "title": "新闻资讯",
+      "en": "News"
+    },
+    {
+      "id": "join",
+      "title": "招生招聘",
+      "en": "Join Us"
+    },
+    {
+      "id": "resources",
+      "title": "学术资源",
+      "en": "Resources"
+    },
+    {
+      "id": "alumni",
+      "title": "毕业生风采",
+      "en": "Alumni"
+    },
+    {
+      "id": "life",
+      "title": "实验室生活",
+      "en": "Life"
+    }
+  ],
+  "repositories": [],
+  "resources": [],
+  "life": [
+    {
+      "title": "校园一景",
+      "image": "assets/images/old-site/home-1.png"
+    },
+    {
+      "title": "校园建筑",
+      "image": "assets/images/old-site/home-2.png"
+    }
+  ],
+  "introductionHighlights": [
+    "CCF A 类国际会议",
+    "国家自然科学基金",
+    "SC 2025 最佳学生论文奖",
+    "华为奥林帕斯奖"
+  ],
+  "join": {
+    "note": "招生说明迁自旧站；当前名额及申请安排请邮件向导师确认。"
+  },
+  "research": [
+    {
+      "id": "research-1",
+      "title": "内存演进",
+      "en": "EMERGING MEMORY",
+      "image": "assets/images/research/memory.svg",
+      "description": "围绕持久内存、3D 闪存、高带宽内存与分离式内存，研究新兴存储器件的容错与性能优化。",
+      "imageAlt": "存储器件示意：处理器、持久内存、3D 闪存及分离式内存",
+      "imageCaption": "器件与内存架构 · 研究主题示意"
+    },
+    {
+      "id": "research-2",
+      "title": "纠删码",
+      "en": "ERASURE CODING",
+      "image": "assets/images/research/erasure.svg",
+      "description": "研究纠删码存储中的冗余转换、故障预测、快速修复与高效访问技术。",
+      "imageAlt": "纠删码示意：原始数据编码为数据块与校验块，再通过存活数据恢复缺失块",
+      "imageCaption": "纠删码与数据恢复 · 研究主题示意"
+    },
+    {
+      "id": "research-3",
+      "title": "云存储",
+      "en": "CLOUD STORAGE",
+      "image": "assets/images/research/cloud.svg",
+      "description": "围绕云存储中的数据同步开展系统研究，相关工作包括 FastSync（ICDCS'21）。",
+      "imageAlt": "云存储示意：客户端与云端传输变化数据并反馈版本状态",
+      "imageCaption": "云端增量同步 · 研究主题示意"
+    }
+  ]
+}

@@ -14,7 +14,7 @@ import WorldIcon from "../icons/world-icon"
  * @returns {React.ReactNode} - 实验室Logo
  */
 function Logo() {
-    const target = useLocation().pathname.match(/^.+zh/) ? "/home-zh" : "/"
+    const target = useLocation().pathname.match(/^.+zh/) ? "/home-zh" : "/en/"
     return (
         <Link to={target} className="text-2xl tracking-wide hover:text-xmu-yellow-100 hover:shadow transition-colors duration-300">
             ERAS Research Group
@@ -60,7 +60,7 @@ function Menu({ size=22, navItems }) {
             </button>
             {isActive && (
                 <div  className="absolute right-0 z-10 mt-2 py-2 w-56 origin-top-right rounded-md bg-white shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none">
-                    {navItems.map(item => (<Link key={item.title} to={item.target} className={`text-gray-700 block px-4 py-2 text-sm hover:bg-gray-100 hover:text-gray-900`}>{item.title}</Link>))}
+                    {navItems.map(item => (<a key={item.title} href={item.target} className={`text-gray-700 block px-4 py-2 text-sm hover:bg-gray-100 hover:text-gray-900`}>{item.title}</a>))}
                 </div>
             )}
         </div>
@@ -81,7 +81,7 @@ function NavItem({ title, target }) {
 
     return (
         <li className={`px-3 py-2 flex items-center rounded duration-300 ${(currentPath === target ? "bg-xmu-blue-70" : "hover:bg-xmu-blue-70")}`}>
-            <Link to={target} className="text-sm">{title}</Link>
+            <a href={target} className="text-sm">{title}</a>
         </li>
     )
 }
@@ -96,11 +96,11 @@ function NavItems() {
     const lang = useContext(LangContext)    
     const location = useLocation()
     const currentPath = location.pathname
-    const enPath = currentPath === "/home-zh/" ? "/"  : currentPath.slice(0, -4).concat("/")
-    const zhPath = currentPath === "/" ? "/home-zh/" : currentPath.slice(0, -1).concat("-zh/")
+    const enPath = currentPath === "/home-zh/" ? "/en/"  : currentPath.slice(0, -4).concat("/")
+    const zhPath = currentPath === "/" || currentPath === "/en/" ? "/home-zh/" : currentPath.slice(0, -1).concat("-zh/")
 
     const navItems = (lang === "en" ? [
-        ["Home", "/"],
+        ["Home", "/en/"],
         ["Team", "/team"],
         ["Research", "/research"],
         ["Publications", "/publications"],

@@ -1,0 +1,918 @@
+{
+  "checkedOn": "2026-12-15",
+  "note": "论文内真实插图，保留原始比例与内容；公开作者稿/USENIX PDF，题名作者及图号经检查。原创方向图不混入论文配图。",
+  "figures": [
+    {
+      "paperId": "paper-25",
+      "paperTitle": "BitFlip: A Bit-Flipping Scheme for Reducing Read Latency and Improving Reliability of Flash Memory.",
+      "sourceFile": "bitflip-msst20.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/bitflip-msst20.pdf",
+      "pdfSha256": "94ef6efd31235ae288112f9e73a37bc95b884933d479ef262c21c6dd3d911f5c",
+      "page": 5,
+      "figure": 7,
+      "originalCaption": "Fig. 7. The architecture of BitFlip with two modules: the bit counter module and the reorganization module.",
+      "crop": [
+        35.0,
+        45.82,
+        303.0,
+        197.97
+      ],
+      "image": "assets/images/papers/paper-25.webp",
+      "imageCaption": "Figure 7 · BitFlip 系统架构",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-15",
+      "paperTitle": "Redesigning High-Performance LSM-based Key-Value Stores with Persistent CPU Caches.",
+      "sourceFile": "cachekv-icde23.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/cachekv-icde23.pdf",
+      "pdfSha256": "5ef70f5695083b997df31014597269a73f5f87c426d9b45013b71e6f73b8c238",
+      "page": 5,
+      "figure": 6,
+      "originalCaption": "Figure 6:  Overview of  CacheKV . The techniques proposed in CacheKV  are marked in colorful boxes.",
+      "crop": [
+        39.9,
+        44.42,
+        303.0,
+        185.18
+      ],
+      "image": "assets/images/papers/paper-15.webp",
+      "imageCaption": "Figure 6 · CacheKV 系统总览",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-36",
+      "paperTitle": "Reconsidering Single Failure Recovery in Clustered File Systems.",
+      "sourceFile": "car-dsn16.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/car-dsn16.pdf",
+      "pdfSha256": "dfdd8d5edf5a0255135431e786d5b9ad8b300ab9bc7895285f48cf0b88009ee5",
+      "page": 2,
+      "figure": 1,
+      "originalCaption": "Fig. 1. Illustration of a CFS architecture that is composed of ﬁve racks with four nodes each. The CFS contains four stripes of 14 chunks encoded by a ( k  = 8 , m  = 6)  code, in which the chunks with the same color and ﬁll pattern belong to the same stripe. Note that the number of chunks in each node may be different.",
+      "crop": [
+        309.0,
+        63.5,
+        560.05,
+        179.95
+      ],
+      "image": "assets/images/papers/paper-36.webp",
+      "imageCaption": "Figure 1 · 集群文件系统架构",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-59",
+      "paperTitle": "Cross-Rack-Aware Single Failure Recovery for Clustered File Systems.",
+      "sourceFile": "car-tdsc17.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/car-tdsc17.pdf",
+      "pdfSha256": "d288e339a1adfe3989699e30c0c569598b13b4330cd3959e931e6d88f7425887",
+      "page": 2,
+      "figure": 1,
+      "originalCaption": "Fig. 1. Illustration of a CFS architecture, composed of ﬁve racks with four nodes each. The CFS contains four stripes of 14 chunks encoded by a  ( k  = 8 , m  = 6)  code, in which the chunks with the same color and ﬁll pattern belong to the same stripe. Note that the number of chunks in each node may be different.",
+      "crop": [
+        301.0,
+        39.0,
+        561.0,
+        139.0
+      ],
+      "image": "assets/images/papers/paper-59.webp",
+      "imageCaption": "Figure 1 · 跨机架存储架构",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-33",
+      "paperTitle": "Correlation-Aware Stripe Organization for Efficient Writes in Erasure-Coded Storage Systems.",
+      "sourceFile": "caso-srds17.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/caso-srds17.pdf",
+      "pdfSha256": "b699282fd96e08b665076ffbb07d8addedcb001f9a1377827b929387d2e65a97",
+      "page": 4,
+      "figure": 3,
+      "originalCaption": "Fig. 3. Motivation: Two different stripe organization methods.",
+      "crop": [
+        35.0,
+        66.04,
+        303.0,
+        213.99
+      ],
+      "image": "assets/images/papers/paper-33.webp",
+      "imageCaption": "Figure 3 · 条带组织方法对比",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-60",
+      "paperTitle": "Correlation-Aware Stripe Organization for Efficient Writes in Erasure-Coded Storage: Algorithms and Evaluation.",
+      "sourceFile": "caso-tpds18.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/caso-tpds18.pdf",
+      "pdfSha256": "ef4025a38e6ffa4d766f04cffb73f536a335065a0c6e87aaa32a267c40c091d4",
+      "page": 4,
+      "figure": 4,
+      "originalCaption": "Fig. 4. Motivation: Two stripe organization methods.",
+      "crop": [
+        47.0,
+        130.0,
+        300.0,
+        278.0
+      ],
+      "image": "assets/images/papers/paper-60.webp",
+      "imageCaption": "Figure 4 · 条带组织方法对比",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-32",
+      "paperTitle": "Cross-Rack-Aware Updates in Erasure-Coded Data Centers.",
+      "sourceFile": "cau-icpp18.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/cau-icpp18.pdf",
+      "pdfSha256": "ec8861f4cd8e56c1c2aba1593caf2c8b17a1c4d969eafb0edd205a52107ed3e5",
+      "page": 2,
+      "figure": 1,
+      "originalCaption": "Figure 1: A DC that comprises four racks with four nodes each. Suppose that the DC employs RS(14,10) for erasure cod- ing. It may distribute the data and parity chunks of a stripe across 14 different nodes that reside in the four racks.",
+      "crop": [
+        309.0,
+        69.14,
+        577.0,
+        164.58
+      ],
+      "image": "assets/images/papers/paper-32.webp",
+      "imageCaption": "Figure 1 · 跨机架存储结构",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-58",
+      "paperTitle": "Cross-Rack-Aware Updates in Erasure-Coded Data Centers: Design and Evaluation.",
+      "sourceFile": "cau-tpds20.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/cau-tpds20.pdf",
+      "pdfSha256": "2d362c478b5b9ab5a00051b517c54c27ee967a0a92a51b8c9099653ffb5ccbb8",
+      "page": 2,
+      "figure": 1,
+      "originalCaption": "Fig. 1. A DC that comprises four racks with four nodes each. Suppose that the DC employs RS(14,10) for erasure coding. It may distribute the data and parity chunks of a stripe across 14 different nodes that reside in the four racks.",
+      "crop": [
+        307.0,
+        45.0,
+        566.0,
+        138.0
+      ],
+      "image": "assets/images/papers/paper-58.webp",
+      "imageCaption": "Figure 1 · 跨机架数据布局",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-28",
+      "paperTitle": "ClusterSR: Cluster-Aware Scattered Repair in Erasure-Coded Storage.",
+      "sourceFile": "clustersr-ipdps20.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/clustersr-ipdps20.pdf",
+      "pdfSha256": "7861229f9c9052b5cf07ece9f2204b5de3e6a6e51afb28154a6425237870976e",
+      "page": 7,
+      "figure": 7,
+      "originalCaption": "Fig. 7. System architecture of  ClusterSR .",
+      "crop": [
+        315.97,
+        63.5,
+        553.76,
+        182.27
+      ],
+      "image": "assets/images/papers/paper-28.webp",
+      "imageCaption": "Figure 7 · ClusterSR 系统架构",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-57",
+      "paperTitle": "Cluster-Aware Scattered Repair in Erasure-Coded Storage: Design and Analysis.",
+      "sourceFile": "clustersr-tc21.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/clustersr-tc21.pdf",
+      "pdfSha256": "a11516b540409dc600643e53ceb28a9c38d8696aba351af5960fe1141b6d23dc",
+      "page": 9,
+      "figure": 8,
+      "originalCaption": "Fig. 8. System architecture of ClusterSR.",
+      "crop": [
+        293.59,
+        38.53,
+        529.83,
+        154.27
+      ],
+      "image": "assets/images/papers/paper-57.webp",
+      "imageCaption": "Figure 8 · ClusterSR 系统架构",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-38",
+      "paperTitle": "EC-FRM: A Novel Erasure Coding Framework to Speed up Reads for Erasure Coded Cloud Storage Systems.",
+      "sourceFile": "ecfrm-icpp15.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/ecfrm-icpp15.pdf",
+      "pdfSha256": "ab9ef0d39344f190cc7686f68bf5d2dadad2c7233b6c4c194807fdcd8c9e3d07",
+      "page": 5,
+      "figure": 4,
+      "originalCaption": "Figure 4: The layout of any (6,4) EC-FRM-Code.",
+      "crop": [
+        35.0,
+        66.5,
+        303.0,
+        190.47
+      ],
+      "image": "assets/images/papers/paper-38.webp",
+      "imageCaption": "Figure 4 · EC-FRM 编码布局",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 0.864,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-34",
+      "paperTitle": "Encoding-Aware Data Placement for Efficient Degraded Reads in XOR-Coded Storage Systems.",
+      "sourceFile": "edp-srds16.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/edp-srds16.pdf",
+      "pdfSha256": "cf666eb2ba69edf01b67e955be9370056f9d223b74c8d66fa2d8e1b8fc0aea16",
+      "page": 3,
+      "figure": 3,
+      "originalCaption": "Fig. 3: Element layout of RDP Code under vertical data placement over  p  + 1  disks ( p  = 5 ).",
+      "crop": [
+        309.0,
+        59.7,
+        559.87,
+        198.29
+      ],
+      "image": "assets/images/papers/paper-34.webp",
+      "imageCaption": "Figure 3 · 数据与校验元素布局",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-29",
+      "paperTitle": "On the Optimal Repair-Scaling Trade-off in Locally Repairable Codes.",
+      "sourceFile": "ers-srds20.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/ers-srds20.pdf",
+      "pdfSha256": "a74d91666a176e165430788b8ff2d3ec1d37ade7617934278860e02f10b16c4e",
+      "page": 2,
+      "figure": 1,
+      "originalCaption": "Fig. 1. Example of a clustered stor- age system architecture.",
+      "crop": [
+        51.0,
+        43.0,
+        178.0,
+        113.0
+      ],
+      "image": "assets/images/papers/paper-29.webp",
+      "imageCaption": "Figure 1 · 集群存储模型",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-30",
+      "paperTitle": "Fast Predictive Repair in Erasure-Coded Storage.",
+      "sourceFile": "fastpr-dsn19.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/fastpr-dsn19.pdf",
+      "pdfSha256": "e68d39c29d196288a44e6b70aea36433fc8d2ae2b7a1faacfeca55b9ddcd3aad",
+      "page": 9,
+      "figure": 7,
+      "originalCaption": "Fig. 7. Integration of  FastPR  with HDFS.",
+      "crop": [
+        50.0,
+        47.0,
+        298.0,
+        125.0
+      ],
+      "image": "assets/images/papers/paper-30.webp",
+      "imageCaption": "Figure 7 · FastPR 与 HDFS 集成",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-39",
+      "paperTitle": "HV Code: An All-around MDS Code to Improve Efficiency and Reliability of RAID-6 Systems.",
+      "sourceFile": "hv-dsn14.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/hv-dsn14.pdf",
+      "pdfSha256": "b94fe5fa30eabc084ddb73013fded2d0018f1f2cf8252eaa335852b2038b2892",
+      "page": 6,
+      "figure": 4,
+      "originalCaption": "Figure 4. The Layout of HV Code with  ( p  − 1)  Disks ( p  = 7 )",
+      "crop": [
+        113.0,
+        67.0,
+        497.0,
+        219.0
+      ],
+      "image": "assets/images/papers/paper-39.webp",
+      "imageCaption": "Figure 4 · HV Code 编码布局",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-35",
+      "paperTitle": "Efficient Routing for Cooperative Data Regeneration in Heterogeneous Storage Networks.",
+      "sourceFile": "hcr-iwqos16.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/hcr-iwqos16.pdf",
+      "pdfSha256": "ebe93cdea22a2a75db9766cb34f28672b7e3d6d8fa72ad0d5bf239a39de082af",
+      "page": 4,
+      "figure": 2,
+      "originalCaption": "Fig. 2. A toy example to regeneration  y 1  and  y 2  in the new regeneration framework ( n  = 5 ,  k  = 3 ,  r  = 2 ,  d  = 3 ,  s  = 2 ).",
+      "crop": [
+        42.47,
+        43.54,
+        303.0,
+        168.71
+      ],
+      "image": "assets/images/papers/paper-35.webp",
+      "imageCaption": "Figure 2 · 协同数据再生示例",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-40",
+      "paperTitle": "Keyword Search with Access Control over Encrypted Data in Cloud Computing.",
+      "sourceFile": "ksac-iwqos14.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/ksac-iwqos14.pdf",
+      "pdfSha256": "e92af1a04530ff9998cc2d26c1b0e3660aa82964fb9449e018c642b6f1e67f1a",
+      "page": 2,
+      "figure": 1,
+      "originalCaption": "Fig. 1: The Fundamental Framework of KSAC",
+      "crop": [
+        51.11,
+        47.0,
+        297.87,
+        155.87
+      ],
+      "image": "assets/images/papers/paper-40.webp",
+      "imageCaption": "Figure 1 · KSAC 系统框架",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-63",
+      "paperTitle": "Keyword Search with Access Control over Encrypted Cloud Data.",
+      "sourceFile": "ksac-sensors17.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/ksac-sensors17.pdf",
+      "pdfSha256": "e3d544f6671a132ddab15412fa0a7f85f0b7dfa2c673e00bb3fb7a7eade5d6dc",
+      "page": 2,
+      "figure": 1,
+      "originalCaption": "Fig. 1. The framework of KSAC.  PK  is the public keys, and  MSK  is the master secret key that should be securely kept. Credential is the set of keys standing for user’s attribute values. Search capability is generated by using user’s credential and his interested query.",
+      "crop": [
+        309.0,
+        51.73,
+        568.81,
+        197.9
+      ],
+      "image": "assets/images/papers/paper-63.webp",
+      "imageCaption": "Figure 1 · KSAC 系统框架",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-56",
+      "paperTitle": "Optimal Repair-Scaling Trade-off in Locally Repairable Codes: Analysis and Evaluation.",
+      "sourceFile": "lrc-tpds22.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/lrc-tpds22.pdf",
+      "pdfSha256": "847d66baeedecca9c6f989b97bda8d1530bd3028f706687dc9469c019634d8e8",
+      "page": 2,
+      "figure": 1,
+      "originalCaption": "Figure 1. Example of a clustered storage system architecture.",
+      "crop": [
+        51.0,
+        37.0,
+        178.0,
+        108.0
+      ],
+      "image": "assets/images/papers/paper-56.webp",
+      "imageCaption": "Figure 1 · 集群存储系统架构",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-27",
+      "paperTitle": "Optimal Encoding and Decoding Algorithms for the RAID-6 Liberation Codes.",
+      "sourceFile": "optimal-ipdps20.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/optimal-ipdps20.pdf",
+      "pdfSha256": "9ed30d06f1a5c28c323372bf65ff9f2d2bccb128a49f35357437fecca2c93b59",
+      "page": 2,
+      "figure": 1,
+      "originalCaption": "Fig. 1. Stripes, strips, and elements in a RAID-6 system",
+      "crop": [
+        315.0,
+        284.29,
+        577.0,
+        363.41
+      ],
+      "image": "assets/images/papers/paper-27.webp",
+      "imageCaption": "Figure 1 · Liberation 编码存储结构",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-16",
+      "paperTitle": "Accelerating Garbage Collection of 3D Flash Memory via Exploiting Inter-Channel Parallelism.",
+      "sourceFile": "paragc-iccd22.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/paragc-iccd22.pdf",
+      "pdfSha256": "221cb46f9aa8e47885cc802e4420829a1b1b59e2a1d5094f7ab64bb0a2c35346",
+      "page": 5,
+      "figure": 5,
+      "originalCaption": "Fig. 5.  Example of the hotness identiﬁer that determines the hotness group to which the page belongs.",
+      "crop": [
+        51.0,
+        45.0,
+        296.0,
+        172.0
+      ],
+      "image": "assets/images/papers/paper-16.webp",
+      "imageCaption": "Figure 5 · ParaGC 热度识别流程",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-31",
+      "paperTitle": "Parity-Only Caching for Robust Straggler Tolerance.",
+      "sourceFile": "pocache-msst19.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/pocache-msst19.pdf",
+      "pdfSha256": "916578059640e1c4f9a76043ea7954b5b2b33abcc28cfa0d2efc9567e2fc92a2",
+      "page": 6,
+      "figure": 5,
+      "originalCaption": "Fig. 5:  Integration of  POCache  into HDFS.",
+      "crop": [
+        309.0,
+        45.41,
+        577.0,
+        129.52
+      ],
+      "image": "assets/images/papers/paper-31.webp",
+      "imageCaption": "Figure 5 · POCache 与 HDFS 集成",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-62",
+      "paperTitle": "Preferred Search over Encrypted Data.",
+      "sourceFile": "psed-fcs18.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/psed-fcs18.pdf",
+      "pdfSha256": "2bb030129cca6391dc6d7a97f35038136b9a917e48dad0da14dd9c35e689a9d6",
+      "page": 2,
+      "figure": 1,
+      "originalCaption": "Fig. 1 System model of PSED",
+      "crop": [
+        305.0,
+        556.0,
+        550.0,
+        676.0
+      ],
+      "image": "assets/images/papers/paper-62.webp",
+      "imageCaption": "Figure 1 · PSED 系统模型",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-41",
+      "paperTitle": "Preferred Keyword Search over Encrypted Data in Cloud Computing.",
+      "sourceFile": "psed-iwqos13.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/psed-iwqos13.pdf",
+      "pdfSha256": "32e122e93ed253b5a5077c50108df01c5f37464be01847ee0069773cbb1543fc",
+      "page": 2,
+      "figure": 1,
+      "originalCaption": "Fig. 1. The system model of PSED. Like many previous works [9], [11] of SE, the cloud server is treated as ”honest but curious”, meaning the server will ”honestly” execute the designed protocol, but he is also ”curious” to learn the search query and the preferences.",
+      "crop": [
+        35.0,
+        47.0,
+        303.0,
+        136.96
+      ],
+      "image": "assets/images/papers/paper-41.webp",
+      "imageCaption": "Figure 1 · 加密云数据检索模型",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-22",
+      "paperTitle": "Optimal Rack-Coordinated Updates in Erasure-Coded Data Centers.",
+      "sourceFile": "rackcu-infocom21.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/rackcu-infocom21.pdf",
+      "pdfSha256": "4d3d44b918dece169c692b2d383ed50a138792e6d3cee7b609565b574fd3c3bf",
+      "page": 2,
+      "figure": 1,
+      "originalCaption": "Fig. 1:  Example of a data center deployed with RS(6,3).",
+      "crop": [
+        324.5,
+        45.72,
+        550.4,
+        181.22
+      ],
+      "image": "assets/images/papers/paper-22.webp",
+      "imageCaption": "Figure 1 · 机架与数据块组织",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-19",
+      "paperTitle": "Boosting Full-Node Repair in Erasure-Coded Storage.",
+      "sourceFile": "repairboost-atc21.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/repairboost-atc21.pdf",
+      "pdfSha256": "2daf8dd8e1e9715557e660d92df2dd250689ca518055b52e254166cb100d4f94",
+      "page": 8,
+      "figure": 8,
+      "originalCaption": "Figure 8:  System architecture of  RepairBoost . For simplicity, we only illustrate the repair of a single stripe. The node with green color denotes the destination node of this stripe.",
+      "crop": [
+        312.63,
+        66.37,
+        556.36,
+        168.57
+      ],
+      "image": "assets/images/papers/paper-19.webp",
+      "imageCaption": "Figure 8 · RepairBoost 系统架构",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-42",
+      "paperTitle": "Secure Storage Systems and Key Technologies.",
+      "sourceFile": "secure-aspdac13.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/secure-aspdac13.pdf",
+      "pdfSha256": "a883065b1178cfb700f8d7641cb9f55026aea9a7b1345e2968a3ea63d0eea03b",
+      "page": 3,
+      "figure": 1,
+      "originalCaption": "Fig. 1 . :  The technologies summarization introduced in this paper.",
+      "crop": [
+        115.0,
+        38.0,
+        510.0,
+        191.0
+      ],
+      "image": "assets/images/papers/paper-42.webp",
+      "imageCaption": "Figure 1 · 安全存储技术概览",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 0.605,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-69",
+      "paperTitle": "Shield: A Stackable Secure Storage System for File Sharing in Public Storage.",
+      "sourceFile": "shield-jpdc14.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/shield-jpdc14.pdf",
+      "pdfSha256": "04c400daf33d0950902ef3ca934758ab9b6c6501bc158043e99f20fc74c459d7",
+      "page": 4,
+      "figure": 1,
+      "originalCaption": "Fig. 1.  The system model of Shield.",
+      "crop": [
+        140.0,
+        62.0,
+        468.0,
+        267.0
+      ],
+      "image": "assets/images/papers/paper-69.webp",
+      "imageCaption": "Figure 1 · Shield 系统模型",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-65",
+      "paperTitle": "Short Code: An Efficient RAID-6 MDS Code for Optimizing Degraded Reads and Partial Stripe Writes.",
+      "sourceFile": "shortcode-tc17.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/shortcode-tc17.pdf",
+      "pdfSha256": "49a99b67c4fa375269ebf50cf0294cda13c950608291f727e4711cf5657ba64f",
+      "page": 5,
+      "figure": 3,
+      "originalCaption": "Fig. 3. The layout and construction rules of Short Code.",
+      "crop": [
+        48.0,
+        40.0,
+        510.0,
+        249.0
+      ],
+      "image": "assets/images/papers/paper-65.webp",
+      "imageCaption": "Figure 3 · Short Code 编码布局",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-18",
+      "paperTitle": "SimiEncode: A Similarity-based Encoding Scheme to Improve Performance and Lifetime of Non-Volatile Main Memory.",
+      "sourceFile": "simiencode-iccd21.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/simiencode-iccd21.pdf",
+      "pdfSha256": "463bb43b248327da1da42e78a1797b987e169c98fb67e22a6291c6e04271fb7a",
+      "page": 4,
+      "figure": 6,
+      "originalCaption": "Fig. 6. Write procedure of  SimiEncode .",
+      "crop": [
+        309.0,
+        48.98,
+        577.0,
+        153.16
+      ],
+      "image": "assets/images/papers/paper-18.webp",
+      "imageCaption": "Figure 6 · SimiEncode 写入流程",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-37",
+      "paperTitle": "Seek-Efficient I/O Optimization in Single Failure Recovery for XOR-Coded Storage Systems.",
+      "sourceFile": "sior-srds15.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/sior-srds15.pdf",
+      "pdfSha256": "1be965c1aca0b374d5d3c6c5ab4133dde309bd725bd2ac0dd071c7c728774fca",
+      "page": 2,
+      "figure": 1,
+      "originalCaption": "Fig. 1. The relationship among disk, stripe, strip, and element in an XOR- Coded storage system.",
+      "crop": [
+        309.0,
+        68.03,
+        577.0,
+        160.52
+      ],
+      "image": "assets/images/papers/paper-37.webp",
+      "imageCaption": "Figure 1 · 磁盘与条带的数据布局",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-64",
+      "paperTitle": "Seek-Efficient I/O Optimization in Single Failure Recovery for XOR-Coded Storage Systems.",
+      "sourceFile": "sior-tpds17.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/sior-tpds17.pdf",
+      "pdfSha256": "6e3077ba83210c49ac48615004a29823dce3351d1f8a12613ee126d7189c6a74",
+      "page": 2,
+      "figure": 1,
+      "originalCaption": "Fig. 1. Relationships among disk, stripe, strip, and element in an XOR- coded storage system.",
+      "crop": [
+        35.0,
+        38.25,
+        279.42,
+        193.79
+      ],
+      "image": "assets/images/papers/paper-64.webp",
+      "imageCaption": "Figure 1 · 磁盘与条带的数据布局",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-17",
+      "paperTitle": "Accelerating Sub-Block Erase in 3D NAND Flash Memory.",
+      "sourceFile": "speedupgc-iccd21.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/speedupgc-iccd21.pdf",
+      "pdfSha256": "e50c6b5dccd45ce27fcdc013efb960eaf0a8b544fba8d5c7127acb67b84c988c",
+      "page": 3,
+      "figure": 4,
+      "originalCaption": "Fig. 4. The architecture of  SpeedupGC .",
+      "crop": [
+        309.0,
+        44.29,
+        577.0,
+        141.34
+      ],
+      "image": "assets/images/papers/paper-17.webp",
+      "imageCaption": "Figure 4 · SpeedupGC 系统架构",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-26",
+      "paperTitle": "Toward Adaptive Disk Failure Prediction via Stream Mining.",
+      "sourceFile": "streamdfp-icdcs20.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/streamdfp-icdcs20.pdf",
+      "pdfSha256": "4856d68f10c09f5f597aab46f0b165cea90aa6afcd2562a597363ca2bba267e4",
+      "page": 6,
+      "figure": 2,
+      "originalCaption": "Fig. 2:  Architecture of S TREAM DFP.",
+      "crop": [
+        44.39,
+        46.45,
+        303.0,
+        143.09
+      ],
+      "image": "assets/images/papers/paper-26.webp",
+      "imageCaption": "Figure 2 · StreamDFP 预测框架",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-68",
+      "paperTitle": "Reconsidering Single Disk Failure Recovery for Erasure Coded Storage Systems: Optimizing Load Balancing in Stack-Level.",
+      "sourceFile": "bp-tpds16.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/bp-tpds16.pdf",
+      "pdfSha256": "1eb5eb4d53a9ca05db7eb3adb5d8468b2dc832801f8dbe04e7491927a6642aa5",
+      "page": 3,
+      "figure": 1,
+      "originalCaption": "Fig. 1. An example of one stripe in erasure coded storage systems, where  n  ¼  8 n  ¼  8 ,  k  ¼  6 k  ¼  6 ,  m  ¼  2 m  ¼  2 , and  w  ¼  6 w  ¼  6 .",
+      "crop": [
+        51.72,
+        38.52,
+        251.72,
+        186.02
+      ],
+      "image": "assets/images/papers/paper-68.webp",
+      "imageCaption": "Figure 1 · 纠删码条带结构",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-66",
+      "paperTitle": "Parity-Switched Data Placement: Optimizing Partial Stripe Writes in XOR-Coded Storage Systems.",
+      "sourceFile": "pdp-tpds16.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/pdp-tpds16.pdf",
+      "pdfSha256": "02a65ef33bbbcb476cbf1c5ab9891eb9a87dd8b791c355a94214737ea8d238db",
+      "page": 5,
+      "figure": 6,
+      "originalCaption": "Fig. 6. Data placement principle. The generation of anti-diagonal parity elements in X-Code under the anti-diagonal data placement and the hor- izontal data placement, respectively.",
+      "crop": [
+        35.0,
+        38.25,
+        268.32,
+        174.06
+      ],
+      "image": "assets/images/papers/paper-66.webp",
+      "imageCaption": "Figure 6 · 数据放置原则",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-10",
+      "paperTitle": "UniMem: Redesigning Disaggregated Memory within A Unified Local-Remote Memory Hierarchy.",
+      "sourceFile": "atc24-zhong.pdf",
+      "sourceUrl": "https://www.usenix.org/system/files/atc24-zhong.pdf",
+      "pdfSha256": "7efe8573799b2cc1990e94808d2277c35994723da3a610de79359c6cd5ed39b7",
+      "page": 6,
+      "figure": 6,
+      "originalCaption": "Figure 6: Architecture overview of  UniMem .",
+      "crop": [
+        309.0,
+        65.24,
+        576.41,
+        209.16
+      ],
+      "image": "assets/images/papers/paper-10.webp",
+      "imageCaption": "Figure 6 · UniMem 架构总览",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-11",
+      "paperTitle": "Removing Obstacles before Breaking Through the Memory Wall: A Close Look at HBM Errors in the Field.",
+      "sourceFile": "atc24-wu-ronglong.pdf",
+      "sourceUrl": "https://www.usenix.org/system/files/atc24-wu-ronglong.pdf",
+      "pdfSha256": "cdc5d7673adda78dbc0dfe045d242c50fe052b4486d57b23ebea80b906baa443",
+      "page": 3,
+      "figure": 1,
+      "originalCaption": "Figure 1: The HBM architecture with eight DRAM dies (§ 2.1 ).",
+      "crop": [
+        321.74,
+        65.11,
+        567.83,
+        170.08
+      ],
+      "image": "assets/images/papers/paper-11.webp",
+      "imageCaption": "Figure 1 · HBM 内存结构",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    }
+  ]
+}

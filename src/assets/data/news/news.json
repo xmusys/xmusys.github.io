@@ -1,5 +1,6 @@
 [
     {
+        "site_id": "news-1",
         "date": "2026-10",
         "content": {
             "en": "One Paper has been accepted to HPCA'27. Congrats to [Fulin](/fu-lin-nan).",
@@ -7,6 +8,7 @@
         }
     }, 
     {
+        "site_id": "news-2",
         "date": "2026-09",
         "content": {
             "en": "Congratulations to [Ronglong](/rong-long-wu) on receiving the Ant InTech Scholarship, and to Professor Zhirong Shen on winning the Ant InTech-Future Award.",
@@ -14,6 +16,7 @@
         }
     }, 
      {
+        "site_id": "news-3",
         "date": "2026-08",
         "content": {
             "en": "We were awarded the Huawei Olympus Award (the only global recipient that year). Congratulations.",
@@ -21,6 +24,7 @@
         }
     }, 
      {
+        "site_id": "news-4",
         "date": "2026-06",
         "content": {
             "en": "One Paper has been accepted to SC'26. Congrats to [Jiahao](/jia-hao-lu).",
@@ -28,6 +32,7 @@
         }
     }, 
      {
+        "site_id": "news-5",
         "date": "2026-06",
         "content": {
             "en": "One Paper has been accepted to FAST'27. Congrats to [Ronglong](/rong-long-wu), Huayu and [Xinbin](/xin-bin-hu).",
@@ -35,6 +40,7 @@
         }
     }, 
     {
+        "site_id": "news-6",
         "date": "2026-03",
         "content": {
             "en": "One Paper has been accepted to ISCA'26. Congrats to [Guangyang](/guang-yang-deng) and [Qiangsheng](/qiang-sheng-su).",
@@ -42,6 +48,7 @@
         }
     }, 
     {
+        "site_id": "news-7",
         "date": "2026-02",
         "content": {
             "en": "One Paper has been accepted to ACM TACO.  Congrats to [Fulin](/fu-lin-nan).",
@@ -49,6 +56,7 @@
         }
     }, 
     {
+        "site_id": "news-8",
         "date": "2026-02",
         "content": {
             "en": "One Paper has been accepted to ACM TOS.  Congrats to Zhiwei and [Shuyue](/shu-yue-zhou).",
@@ -56,6 +64,7 @@
         }
     }, 
     {
+        "site_id": "news-9",
         "date": "2025-11",
         "content": {
             "en": "Two Papers have been accepted to HPCA'26. Congrats to Chenglin, Shouxin, [Guangyang](/guang-yang-deng) and [Zixiang](/zi-xiang-yu).",
@@ -63,6 +72,7 @@
         }
     }, 
     {
+        "site_id": "news-10",
         "date": "2025-10",
         "content": {
             "en": "One Paper has been accepted to IEEE TC.  Congrats to [Yuhui](/yu-hui-cai).",
@@ -70,6 +80,7 @@
         }
     }, 
     {
+        "site_id": "news-11",
         "date": "2025-07",
         "content": {
             "en": "Two Papers have been accepted to ACM TOS. Congrats to [Shuyue](/shu-yue-zhou)，[Ronglong](/rong-long-wu)，[Xinbin](/xin-bin-hu).",
@@ -77,6 +88,7 @@
         }
     }, 
     {
+        "site_id": "news-12",
         "date": "2025-07",
         "content": {
             "en": "Congratulations to [Ronglong](/rong-long-wu) for being selected for the China Electronics Society-Tencent Ph.D. Student Research Incentive Program (Hunyuan Large Model Special Project).",
@@ -84,6 +96,7 @@
         }
     }, 
     {
+        "site_id": "news-13",
         "date": "2025-06",
         "content": {
             "en": "One Paper has been accepted to SC'25. Congrats to [Zixiang](/zi-xiang-yu)，[Guangyang](/guang-yang-deng) and [Qiangsheng](/qiang-sheng-su). This paper won the Best Student Paper Nomination.",
@@ -91,6 +104,7 @@
         }
     }, 
     {
+        "site_id": "news-14",
         "date": "2025-05",
         "content": {
             "en": "We achieved the highest score in the SMARTMEM Memory Failure Prediction Competition at WWW 2025. Congrats to Chenglin, Shouxin and [Xinbin](/xin-bin-hu).",
@@ -98,6 +112,7 @@
         }
     }, 
     {
+        "site_id": "news-15",
         "date": "2024-11",
         "content": {
             "en": "One Paper has been accepted to PPoPP'25. Congrats to [Fulin](/fu-lin-nan).",
@@ -105,6 +120,7 @@
         }
     }, 
     {
+        "site_id": "news-16",
         "date": "2024-11",
         "content": {
             "en": "One Paper has been accepted to HPCA'25. Congrats to [Yuhui](/yu-hui-cai) and Shiyao.",
@@ -112,6 +128,7 @@
         }
     },
     {
+        "site_id": "news-17",
         "date": "2024-11",
         "content": {
             "en": "One Paper has been accepted to ACM TACO. Congrats to [Jiahui](/jia-hui-yang).",
@@ -119,6 +136,7 @@
         }
     },
     {
+        "site_id": "news-18",
         "date": "2024-10",
         "content": {
             "en": "One tutorial has been accepted to HPCA'25.",
@@ -126,6 +144,7 @@
         }
     },
     {
+        "site_id": "news-19",
         "date": "2024-10",
         "content": {
             "en": "One paper has been accepted to ACM TOS. Congrats to [Yuhui](/yu-hui-cai).",
@@ -133,6 +152,7 @@
         }
     },
     {
+        "site_id": "news-20",
         "date": "2024-5",
         "content": {
             "en": "One paper has been accepted to ACM TACO. Congrats to [Feng](/feng-zhang).",
@@ -140,6 +160,7 @@
         }
     },
     {
+        "site_id": "news-21",
         "date": "2024-5",
         "content": {
             "en": "Two papers have been accepted to USENIX ATC'24. Congrats to [Ronglong](/rong-long-wu), [Shuyue](/shu-yue-zhou), and [Yijie](/yi-jie-zhong).",
@@ -147,6 +168,7 @@
         }
     },
     {
+        "site_id": "news-22",
         "date": "2024-4",
         "content": {
             "en": "One paper has been accepted to IEEE TC. Congrats to [Ronglong](/rong-long-wu).",
@@ -154,6 +176,7 @@
         }
     },
     {
+        "site_id": "news-23",
         "date": "2023-10",
         "content": {
             "en": "One paper has been accepted to HPCA'24. Congrats to [Ronglong](/rong-long-wu).",
@@ -161,6 +184,7 @@
         }
     },
     {
+        "site_id": "news-24",
         "date": "2023-4",
         "content": {
             "en": "One paper has been accepted to IEEE TC. Congrats to Guowen.",
@@ -168,6 +192,7 @@
         }
     },
     {
+        "site_id": "news-25",
         "date": "2022-11",
         "content": {
             "en": "One paper has been accepted to ICDE'23. Congrats to [Yijie](/yi-jie-zhong).",
@@ -175,6 +200,7 @@
         }
     },
     {
+        "site_id": "news-26",
         "date": "2022-8",
         "content": {
             "en": "One paper has been accepted to ICCD'22. Congrats to Hongbin.",
@@ -182,6 +208,7 @@
         }
     },
     {
+        "site_id": "news-27",
         "date": "2021-8",
         "content": {
             "en": "One paper has been accepted to ICCD'21. Congrats to Hongbin.",
@@ -189,6 +216,7 @@
         }
     },
     {
+        "site_id": "news-28",
         "date": "2021-4",
         "content": {
             "en": "One paper has been accepted to ATC'21. Congrats to Shiyao.",
@@ -196,6 +224,7 @@
         }
     },
     {
+        "site_id": "news-29",
         "date": "2020-12",
         "content": {
             "en": "One paper has been accepted to INFOCOM'21. Congrats to Guowen.",
