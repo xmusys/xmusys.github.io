@@ -35,7 +35,6 @@ module.exports = {
         pluginConfig: {
           head: false,
           respectDNT: true,
-          origin: "https://xmusys.github.io",
           delayOnRouteUpdate: 0,
         },
       },
