@@ -17,7 +17,7 @@ function Logo() {
     const target = useLocation().pathname.match(/^.+zh/) ? "/home-zh" : "/en/"
     return (
         <Link to={target} className="text-2xl tracking-wide hover:text-xmu-yellow-100 hover:shadow transition-colors duration-300">
-            ERAS Research Group
+            iSys Laboratory
         </Link>
     )
 }
@@ -218,7 +218,7 @@ function Footer() {
     return (
         <footer className="mt-auto">
             <div className="py-3 bg-xmu-blue-10 text-neutral-500 text-xs sm:text-sm text-center hyphens-manual">
-                © 2024 ERAS Group <span className="hidden sm:inline">(Efficient, Reliable, and Advanced System Research Group)</span>
+                © 2024 iSys Laboratory
             </div>
         </footer>
     )

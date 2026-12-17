@@ -6,9 +6,9 @@ export const navigation = [
 ];
 
 const messages = {
- '厦门大学 ERAS 研究小组，研究智能存储、新兴存储器件、纠删码、KV 存储与大模型系统。':'ERAS Research Group at Xiamen University. Research in intelligent storage, emerging memory, erasure coding, key-value stores and LLM systems.',
+ '厦门大学 iSys 实验室，研究智能存储、新兴存储器件、纠删码、KV 存储与大模型系统。':'iSys Laboratory at Xiamen University. Research in intelligent storage, emerging memory, erasure coding, key-value stores and LLM systems.',
  '研究主题示意：新兴存储器件、纠删码数据保护与存储系统':'Research overview: emerging memory, erasure-coded data protection and storage systems',
- 'ERAS 研究小组位于厦门大学翔安校区。这里展示校园中的学习与科研环境。':'The ERAS Research Group is based at the Xiang’an campus of Xiamen University. Explore our campus and research environment.',
+ 'iSys 实验室位于厦门大学翔安校区。这里展示校园中的学习与科研环境。':'The iSys Laboratory is based at the Xiang’an campus of Xiamen University. Explore our campus and research environment.',
  '按年份浏览会议论文与期刊论文，可通过关键词、年份或论文类型查找。部分论文全文可能需要学校图书馆权限。':'Browse conference and journal papers by year. Search by title, author or venue, or filter by publication type. Some full texts may require institutional access.',
  '点击姓名可查看个人简介、教育经历与相关论文。':'Select a name to view a biography, education and related publications.',
  '按毕业或离组年份浏览校友信息，包括学位或身份，以及毕业后的首份工作。':'Alumni are listed by graduation or departure year, with their degree or role and first position after leaving the group.',
@@ -44,10 +44,10 @@ const messages = {
  '独立个人网站（站外）':'Personal website','继续浏览':'Explore more','新闻列表':'All news','相关内容':'Related content',
  '‹ 返回新闻列表':'‹ Back to news','‹ 返回科研团队':'‹ Back to team',
  '详细介绍':'Learn more','查看全部':'View all','查看论文成果':'View publications','联系导师':'Contact us','浏览':'Browse ',
- '实验室简介':'About ERAS','论文选登':'Selected publications','招生与交流':'Join us','招生与联系':'Join us & contact',
+ '实验室简介':'About iSys','论文选登':'Selected publications','招生与交流':'Join us','招生与联系':'Join us & contact',
  '科研团队':'Team','研究方向':'Research','论文成果':'Publications','开源仓库':'Repository','新闻资讯':'News','招生招聘':'Recruitment','学术资源':'Resources','毕业生风采':'Alumni','实验室生活':'Life','关于我们':'About us','首页':'Home',
  '学术成果':'Publications','团队动态':'Group news','交流活动':'Events','招生通知':'Recruitment',
- 'ERAS 研究小组':'ERAS Research Group','厦门大学校园景色':'Xiamen University campus','厦门大学':'Xiamen University',
+ 'iSys 实验室':'iSys Laboratory','厦门大学校园景色':'Xiamen University campus','厦门大学':'Xiamen University',
  '跳到正文':'Skip to content','菜单':'Menu','主导航':'Main navigation','联系邮箱：':'Email: ','返回顶部':'Back to top',
  '筛选论文':'Filter publications','筛选新闻':'Filter news','筛选':'Filter ','论文':'Publications','新闻':'News','年份':'Year','类型':'Type','查找':'Search','重置':'Reset','代码':'Code',
  ' 年校友记录':' alumni',' 年':'',' 届 · ':' · ',' 和 ':' and ','</a>与<a':'</a> and <a','</a>和<a':'</a> and <a','。':'.','、':', '

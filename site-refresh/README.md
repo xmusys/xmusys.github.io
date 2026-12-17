@@ -1,5 +1,7 @@
 # 中英文网站接入与维护
 
+网站名称为 **iSys 实验室 / iSys Laboratory**，机构名称见 `assets/content/settings.json` 和 `assets/content/english.json`；简介及原站元数据也已同步。没有为 iSys 编造英文全称。
+
 新版继续用原 Gatsby 项目构建和发布。没有更换框架、删除英文资料、重设 Pages 或直接覆盖发布分支。
 
 **当前界面：**中英文首页、栏目、新闻详情和每位成员主页共用新版模板、样式及交互。English/中文位于页眉右侧，切换到当前页面对应版本，保留论文锚点和关键词/年份/类型筛选；不再进入旧界面。原中文与英文地址均继续有效。导航使用中文/英文双行，英文页对调两行顺序。
@@ -57,5 +59,9 @@ npm run edit:content
 `site-refresh/.work/gatsby/`、`static/academic/` 和本地编辑工具的草稿、备份、生成页均为派生文件，不提交。表单、内容 JSON 和维护文档不作为公开页面复制进 `public/academic/`。
 
 运行 `npm run check:refresh` 检查数据适配、中文表单往返及英文保留；构建后运行 `npm run check:refresh -- --built` 再检查输出路由、链接、图片和字体资源。
+
+交互脚本通过 React 页面生命周期调用 `window.iSysWebsite.mount(root, language)`，显式使用页面语言，卸载时移除事件监听和图片弹窗。不要在换页时重新插入异步脚本，也不要依赖尚未更新的 `html.lang` 判断语言。语言切换的固定目标在 `data-language-target` 中，筛选与锚点只影响最终链接。
+
+可选浏览器回归检查：安装 Python 的 `playwright` 并安装 Chromium 后，启动构建预览，再执行 `python site-refresh/scripts/check-navigation.py --base http://127.0.0.1:9000 --output navigation-check`。`--chrome` 可指定本机 Chrome。测试在同一浏览器文档中连续切换全部中英文路由，覆盖 1440px/390px、计数语言、弹窗清理、真实语言按钮、筛选、前进后退和手机导航；仅逐页刷新无法发现此次生命周期问题。输出目录包含截图和 JSON 结果，不需要作为网站依赖安装 Python。
 
 回退改版时撤销源分支的改版提交，再走原构建流程。不要手工覆盖 master；原工作流每天会重新生成它。

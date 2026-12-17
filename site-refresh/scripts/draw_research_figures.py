@@ -137,7 +137,7 @@ def cloud():
 
 def overview():
     # A compact technical plate, rather than three tinted UI cards.
-    b=text(35,52,'研究主题',29,INK,700,'start')+text(925,48,'ERAS RESEARCH',17,GRAY,500,'end',"Arial,sans-serif")
+    b=text(35,52,'研究主题',29,INK,700,'start')+text(925,48,'iSys RESEARCH',17,GRAY,500,'end',"Arial,sans-serif")
     b+=line('M35 75H925',INK,2)
     for x in [335,635]:b+=line(f'M{x} 112V462',LINE,1.1)
     b+=text(183,123,'存储器件',25,BLUE,700)+text(484,123,'数据可靠性',25,TEAL,700)+text(785,123,'存储系统',25,ORANGE,700)
@@ -164,7 +164,7 @@ def overview():
         for y in [267,285,303]:b+=line(f'M{x+8} {y}h28','#8db7d4',2.5)+dot(x+43,y,2,ORANGE)
     b+=text(785,369,'系统设计与优化',20,INK,600)+text(785,405,'云存储 · 键值存储',18,GRAY)+text(785,437,'大模型系统',18,GRAY)
     b+=line('M35 489H925',INK,1.4)+text(480,535,'可靠性 / 访问效率 / 系统性能',23,INK,600)
-    return svg('ERAS 研究主题：存储器件、纠删码与系统架构概念图',b,960,590)
+    return svg('iSys 研究主题：存储器件、纠删码与系统架构概念图',b,960,590)
 
 for name,body in [('memory.svg',memory()),('erasure.svg',erasure()),('cloud.svg',cloud())]:
     (OUT/name).write_text(body,encoding='utf-8')

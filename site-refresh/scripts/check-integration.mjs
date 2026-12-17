@@ -9,7 +9,10 @@ import {repoRoot,refreshRoot,readLegacyContent} from './legacy-content.mjs';
 const json=async file=>JSON.parse(await readFile(file,'utf8'));
 const source=path.join(repoRoot,'src/assets/data');
 const data=await readLegacyContent();
+assert.equal(data.name,'iSys 实验室');
+assert.equal(data.englishName,'iSys Laboratory');
 const englishData=await readLegacyContent('en');
+assert.equal(englishData.name,'iSys Laboratory');
 assert.equal(englishData._language,'en');
 assert.equal(englishData.members.length,data.members.length);
 assert.equal(englishData.papers.length,data.papers.length);
@@ -85,6 +88,8 @@ if(process.argv.includes('--built')){
  for(const {path:route} of pages){
   const file=routeFile(route),html=await readFile(file,'utf8');
   assert(html.includes('academic-site'),route+' 未使用新版模板');
+  assert(html.includes('iSys'),route+' 缺少新实验室名称');
+  assert(!/ERAS Research Group|ERAS 研究小组|Efficient, Reliable, and Advanced System Research Group/.test(html),route+' 仍显示旧名称');
   const current=pageMap.get(route);
   const other=current.language==='zh'?'en':'zh';
   const alternate=pageMap.get(current.alternates[other]);

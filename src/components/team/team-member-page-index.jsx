@@ -113,7 +113,7 @@ function TopSection({ data }) {
                     {data.position}
                 </div>
                 <div className="text-sm sm:text-base leading-6 sm:leading-8 text-pretty">
-                    {lang === "en" ? <Link to="/">ERAS Research Group &nbsp; Xiamen University</Link> : <Link to="/home-zh">厦门大学 ERAS 研究小组</Link>}
+                    {lang === "en" ? <Link to="/en/">iSys Laboratory &nbsp; Xiamen University</Link> : <Link to="/home-zh">厦门大学 iSys 实验室</Link>}
                 </div>
                 <div className="">
                     <MemberLinks links={data.links}></MemberLinks>
