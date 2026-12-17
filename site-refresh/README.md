@@ -1,6 +1,10 @@
-# 中文网站接入与维护
+# 中英文网站接入与维护
 
 新版继续用原 Gatsby 项目构建和发布。没有更换框架、删除英文资料、重设 Pages 或直接覆盖发布分支。
+
+**当前界面：**中英文首页、栏目、新闻详情和每位成员主页共用新版模板、样式及交互。English/中文位于页眉右侧，切换到当前页面对应版本，保留论文锚点和关键词/年份/类型筛选；不再进入旧界面。原中文与英文地址均继续有效。导航使用中文/英文双行，英文页对调两行顺序。
+
+字体参考 MAC 实测：正文约 14px、栏目标题 26px、字体声明 Open Sans。本项目以本地 Open Sans + Noto Sans SC 排版，正文和简介 15px，论文/新闻标题 16–17px，栏目 22–24px，主标题 25–28px；手机保留 15px 正文。全部栏目及个人主页共用 `assets/css/typography.css`，不依赖境外字体加载。
 
 上线核查发现原统计插件将脚本地址指向本站不存在的 `/gtag/js`。当前已停用这段失效统计，原配置作为注释保留，不自动改成第三方访客数据收集；日后需要统计时再由实验室确认。
 
@@ -14,7 +18,7 @@ npm run build
 npm run serve
 ```
 
-默认预览地址由 Gatsby 打印。中文首页为 `/`，英文首页为 `/en/`；`/home-zh/`、`/team-zh/`、`/research-zh/`、`/publications-zh/`、`/news-zh/`、`/join-us-zh/` 和原来的成员中英文地址继续有效。
+默认预览地址由 Gatsby 打印。中文首页为 `/`，英文首页为 `/en/`；`/home-zh/`、`/team-zh/`、`/research-zh/`、`/publications-zh/`、`/news-zh/`、`/join-us-zh/` 和原来的成员中英文地址继续有效。英文校友、生活等新增栏目位于 `/en/alumni/`、`/en/life/` 等对应地址。
 
 ## 用表单编辑
 
@@ -37,7 +41,7 @@ npm run edit:content
 | 首页选登、论文图、补充链接、新闻短标题 | `site-refresh/assets/content/display.json` |
 | 机构信息、方向图、简介加粗等 | `site-refresh/assets/content/settings.json` |
 
-表单保留英文原文，不自动翻译。编辑的中文内容与英文有出入时，应再更新对应英文原文。新增成员未提供英文履历时，英文组件按原机制显示已填写内容。
+表单保留英文原文，不自动翻译。编辑的中文内容与英文有出入时，应再更新对应英文原文。英文科研资料读取同一组 JSON 中的 `en` 字段及原 `*_en.mdx`；英文方向图说明、新闻短标题等展示文字见 `assets/content/english.json`，界面用语见 `scripts/i18n.mjs`。新增成员未提供英文履历时会回退到已有资料，不编造履历。
 
 已有 `paper_id`、`slug`、`site_id` 是关联与地址标识，不要随意重命名。新增论文和成员在表单中会自动获得标识。直接新增新闻时建议添加不重复的 `site_id`（如 `news-2027-01-visit`）；省略时使用日期和原文的哈希，后续改正文可能改变详情地址。
 
@@ -47,7 +51,7 @@ npm run edit:content
 
 1. `gatsby-node.js` 保留原 GraphQL schema，并接入 `site-refresh/gatsby.cjs`。
 2. 构建前读取原 JSON/MDX，生成中文页面上下文和本地资源。
-3. Gatsby 使用 `src/components/academic/page.jsx` 生成正式 HTML、页面数据及站点地图；原英文组件继续使用。
+3. Gatsby 使用 `src/components/academic/page.jsx` 同时生成中英文正式 HTML、页面数据和站点地图。原英文组件源码保留供历史参考，原英文路由已由同一新版模板接管。
 4. 原 `Gatsby Publish` 工作流仍在 main 更新和每天定时时执行，将 `public/` 发布到 master。PR 的新增检查只构建和验证，不部署。
 
 `site-refresh/.work/gatsby/`、`static/academic/` 和本地编辑工具的草稿、备份、生成页均为派生文件，不提交。表单、内容 JSON 和维护文档不作为公开页面复制进 `public/academic/`。

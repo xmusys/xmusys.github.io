@@ -9,6 +9,13 @@ import {repoRoot,refreshRoot,readLegacyContent} from './legacy-content.mjs';
 const json=async file=>JSON.parse(await readFile(file,'utf8'));
 const source=path.join(repoRoot,'src/assets/data');
 const data=await readLegacyContent();
+const englishData=await readLegacyContent('en');
+assert.equal(englishData._language,'en');
+assert.equal(englishData.members.length,data.members.length);
+assert.equal(englishData.papers.length,data.papers.length);
+assert.deepEqual(englishData.research.map(r=>r.id),data.research.map(r=>r.id),'研究方向语言切换需使用同一锚点');
+assert.equal(englishData.members[0].name,englishData.members[0]._source.name.en);
+assert(englishData.introduction.includes('CCF-recommended Class A conferences'));
 const gatsbyConfig=JSON.parse(JSON.stringify((await import(pathToFileURL(path.join(repoRoot,'gatsby-config.js')))).default));
 const analytics=gatsbyConfig.plugins.find(p=>p.resolve==='gatsby-plugin-google-gtag');
 assert(!analytics,'旧统计脚本当前停用；启用访客统计前需实验室确认');
@@ -72,11 +79,19 @@ console.log(`内容兼容检查通过：${data.papers.length} 篇论文、${data
 if(process.argv.includes('--built')){
  const publicRoot=path.join(repoRoot,'public');
  const pages=await json(path.join(refreshRoot,'.work/gatsby/pages.json'));
+ const pageMap=new Map(pages.map(page=>[page.path,page]));
  const checked=new Set();let localLinks=0;
  const routeFile=route=>path.join(publicRoot,route.replace(/^\//,''),route.endsWith('/')?'index.html':'');
  for(const {path:route} of pages){
   const file=routeFile(route),html=await readFile(file,'utf8');
   assert(html.includes('academic-site'),route+' 未使用新版模板');
+  const current=pageMap.get(route);
+  const other=current.language==='zh'?'en':'zh';
+  const alternate=pageMap.get(current.alternates[other]);
+  assert(alternate&&alternate.original===current.original&&alternate.language===other,route+' 语言切换未对应当前页面');
+  assert(html.includes(`data-language-switch href="${alternate.path}"`),route+' 缺少对应语言切换');
+  assert(html.includes('typography.css'),route+' 缺少共享字体规则');
+  assert(html.includes('class="nav-secondary"'),route+' 缺少中英双行导航');
   for(const [,raw] of html.matchAll(/\b(?:href|src)="([^"]*)"/g)){
    const href=raw.replace(/&amp;/g,'&');if(/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href))continue;
    const parsed=new URL(href,'https://local.test'+route);
@@ -94,5 +109,5 @@ if(process.argv.includes('--built')){
  for(const forbidden of ['editor','content','scripts','.work'])await assert.rejects(access(path.join(publicRoot,'academic',forbidden)));
  const sitemapIndex=await readFile(path.join(publicRoot,'sitemap-index.xml'),'utf8');assert(sitemapIndex.includes('sitemap-0.xml'));
  const sitemap=await readFile(path.join(publicRoot,'sitemap-0.xml'),'utf8');assert(sitemap.includes('/publications-zh/'));assert(sitemap.includes('/en/'));
- console.log(`构建检查通过：${pages.length} 个中文路由、所有原成员中英文地址、${localLinks} 个链接与资源引用（${checked.size} 个目标）；编辑器和内容源未发布。`);
+ console.log(`构建检查通过：${pages.length} 个中英文路由、所有原成员地址与双向语言切换、${localLinks} 个链接与资源引用（${checked.size} 个目标）；编辑器和内容源未发布。`);
 }

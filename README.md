@@ -4,7 +4,9 @@
 
 ## 中文新版与维护
 
-中文新版沿用 Gatsby 5、原 JSON/MDX 数据、GitHub Actions 及 `master` 发布分支。首页为中文，英文站入口改为 [/en/](https://xmusys.github.io/en/)；原中文栏目及成员地址保持有效。工作流、依赖版本和原英文资料保持原样。
+**当前中英文界面更新：**中英文首页、全部栏目、新闻和个人主页已使用同一新版模板。页眉右侧的 English/中文切换到当前页面对应版本，并保留论文筛选和锚点；原中英文地址继续有效。导航按中文/英文双行排列。字体字号参考 MAC 实测后统一收紧，覆盖所有页面；拉丁字母使用本地 Open Sans，中文使用本地 Noto Sans SC。当前字号规则集中在 `site-refresh/assets/css/typography.css`。
+
+新版沿用 Gatsby 5、原 JSON/MDX 数据、GitHub Actions 及 `master` 发布分支。首页为中文，英文站入口为 [/en/](https://xmusys.github.io/en/)；原中文栏目及成员地址保持有效。工作流、依赖版本和原中英文数据结构保持原样，英文简介已按中文已核实内容同步。
 
 - 运行环境：Node.js 20，与原工作流一致。先执行 `npm ci`，再执行 `npm run build` 和 `npm run serve`。
 - 表单维护：执行 `npm run edit:content`，打开 `http://127.0.0.1:4181/editor/`。保存会同步原来的 JSON/MDX，保留英文内容、未知字段和成员路径；工具只在本机运行，不上传后台或账号。

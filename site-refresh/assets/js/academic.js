@@ -1,6 +1,18 @@
 /* C 版仅为静态正文添加筛选与手机导航；禁用 JavaScript 时仍能阅读全部内容。 */
 (() => {
   'use strict';
+  const english=document.documentElement.lang==='en';
+  const label=(zh,en)=>english?en:zh;
+  // 切换到当前页面的另一语言版本，并保留论文锚点和筛选条件。
+  function syncLanguageLinks(){
+    document.querySelectorAll('[data-language-switch]').forEach(link=>{
+      const url=new URL(link.href,location.href);url.search='';
+      const params=new URLSearchParams(location.search);
+      for(const key of ['q','year','category'])if(params.has(key))url.searchParams.set(key,params.get(key));
+      url.hash=location.hash;link.href=url.href;
+    });
+  }
+  syncLanguageLinks();window.addEventListener('hashchange',syncLanguageLinks);
   document.documentElement.classList.add('js');
   const menu = document.querySelector('.menu-button');
   const nav = document.querySelector('#site-nav');
@@ -14,7 +26,7 @@
   if(figures.length&&typeof HTMLDialogElement!=='undefined'){
     const viewer=document.createElement('dialog');viewer.className='figure-viewer';
     viewer.setAttribute('aria-labelledby','figure-viewer-title');
-    viewer.innerHTML='<div class="figure-viewer-bar"><h2 id="figure-viewer-title">图片原图</h2><button type="button" class="figure-viewer-close" aria-label="关闭原图">关闭 ×</button></div><img class="figure-viewer-image" alt=""><div class="figure-viewer-notes"><p class="figure-viewer-caption"></p><a class="figure-viewer-source" target="_blank" rel="noopener noreferrer">查看论文来源 ↗</a></div>';
+    viewer.innerHTML=`<div class="figure-viewer-bar"><h2 id="figure-viewer-title">${label('图片原图','Full image')}</h2><button type="button" class="figure-viewer-close" aria-label="${label('关闭原图','Close image')}">${label('关闭','Close')} ×</button></div><img class="figure-viewer-image" alt=""><div class="figure-viewer-notes"><p class="figure-viewer-caption"></p><a class="figure-viewer-source" target="_blank" rel="noopener noreferrer">${label('查看论文来源','View source')} ↗</a></div>`;
     document.body.append(viewer);
     const image=viewer.querySelector('img'),caption=viewer.querySelector('.figure-viewer-caption'),source=viewer.querySelector('.figure-viewer-source');
     viewer.querySelector('button').addEventListener('click',()=>viewer.close());
@@ -22,7 +34,7 @@
     figures.forEach(link=>link.addEventListener('click',event=>{
       if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
       event.preventDefault();image.src=link.href;image.alt=link.querySelector('img').alt;
-      viewer.querySelector('h2').textContent=link.dataset.figureTitle||'图片原图';
+      viewer.querySelector('h2').textContent=link.dataset.figureTitle||label('图片原图','Full image');
       caption.textContent=link.dataset.caption||'';source.hidden=!link.dataset.source;
       if(link.dataset.source)source.href=link.dataset.source;
       viewer.showModal();
@@ -52,7 +64,7 @@
         entry.hidden=!match;if(match)visible++;
       }
       for(const group of groups)group.hidden=![...group.querySelectorAll('[data-entry]')].some(entry=>!entry.hidden);
-      count.textContent=`显示 ${visible} 条，共 ${entries.length} 条`;
+      count.textContent=english?`Showing ${visible} of ${entries.length} entries`:`显示 ${visible} 条，共 ${entries.length} 条`;
       empty.hidden=visible!==0;
       if(updateUrl && location.protocol!=='file:') {
         const url=new URL(location.href);url.search='';
@@ -60,6 +72,7 @@
         if(year.value!=='all')url.searchParams.set('year',year.value);
         if(category&&category.value!=='all')url.searchParams.set('category',category.value);
         history.replaceState(null,'',url);
+        syncLanguageLinks();
       }
     }
     form.addEventListener('submit',event=>{event.preventDefault();apply();});
@@ -78,7 +91,7 @@
       cards.forEach(card=>{card.hidden=role!=='all'&&card.dataset.memberRole!==role;if(!card.hidden)visible++;});
       groups.forEach(group=>{group.hidden=![...group.querySelectorAll('[data-member-role]')].some(card=>!card.hidden);});
       buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.memberFilter===role)));
-      document.querySelector('[data-member-count]').textContent=`显示 ${visible} 位成员`;
+      document.querySelector('[data-member-count]').textContent=english?`Showing ${visible} members`:`显示 ${visible} 位成员`;
     };
     buttons.forEach(button=>button.addEventListener('click',()=>apply(button.dataset.memberFilter)));
     apply('all');

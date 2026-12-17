@@ -1,0 +1,134 @@
+/* 当前字号规则：参考 MAC 的紧凑正文、明确标题层级；中英文共用。 */
+@font-face{font-family:"Open Sans";src:url("../fonts/open-sans-latin.woff2") format("woff2");font-style:normal;font-weight:300 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--sans:"Open Sans","ERAS Sans","PingFang SC","Microsoft YaHei",Arial,sans-serif;--serif:var(--sans);--body-size:15px;--body-leading:1.85;--heading-weight:600}
+body,.content-page{font-family:var(--sans);font-size:var(--body-size);font-weight:400;line-height:var(--body-leading)}
+.content-page p{font-size:15px}
+.wrap{width:min(1200px,calc(100% - 64px))}
+h1,h2,h3,p,a,li,dt,dd,input,select,button{font-family:var(--sans)}
+strong,b{font-weight:600}
+.identity{padding-block:22px;gap:25px;position:relative}
+.university>span{font-size:25px;font-weight:600;line-height:1.4}
+.university small{font-size:9px}
+.lab-name strong{font-size:25px;font-weight:600;line-height:1.4}
+.lab-name>span{font-size:11px;line-height:1.65}
+.identity>.language-switch{margin-left:auto;font-size:14px;white-space:nowrap;line-height:1.5;border-bottom:1px solid #aebbd0;padding:4px 0;color:var(--link)}
+.site-nav{border-bottom:2px solid #9eafc5}
+.site-nav .nav-wrap{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:0}
+.site-nav .nav-wrap>a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:12px 3px;min-height:72px;font-weight:400;text-decoration:none;border-right:1px solid #ffffff1c;line-height:1.4}
+.site-nav .nav-wrap>a:first-child{border-left:1px solid #ffffff1c}
+.nav-primary{font-size:16px;line-height:1.4;white-space:nowrap;font-weight:400}
+.nav-secondary{font-size:13px;line-height:1.4;color:#e3ebf7;white-space:nowrap;font-weight:400}
+html:lang(en) .nav-primary{font-size:14px}
+html:lang(en) .nav-secondary{font-size:13px}
+html:lang(en) .university>span{font-size:18px;letter-spacing:0}
+html:lang(en) .university small{display:none}
+html:lang(en) .lab-name strong{font-size:24px}
+.campus-banner{height:300px;margin-top:28px}
+.home>section,.home-columns,.home-bottom{margin-top:44px}
+.home .home-research{margin-top:44px}
+.home .block-heading{margin-bottom:23px;padding-bottom:13px}
+.home .block-heading h2{font-size:24px;font-weight:600;line-height:1.5}
+.home .block-heading>a{font-size:14px;font-weight:400}
+.home-intro-copy>p{font-size:15px;line-height:1.95;margin-bottom:16px}
+.home-intro-copy>.intro-sub{font-size:14px;line-height:1.8;margin-top:19px}
+.home-intro-layout{grid-template-columns:minmax(0,1.45fr) minmax(320px,1fr);gap:38px}
+.home .research-brief h3{font-size:19px;line-height:1.6;font-weight:600}
+.home .research-brief p,.home-bottom p,.home-join,.home-alumni li{font-size:15px;line-height:1.85}
+.home .brief-papers h3{font-size:16px;font-weight:600;line-height:1.65}
+.home .brief-papers .brief-paper-meta{font-size:13px;line-height:1.65;margin-top:6px}
+.home .brief-papers li{padding-bottom:15px;margin-bottom:15px}
+.home .brief-news h3,.home .brief-news h3 a{font-size:16px;font-weight:400;line-height:1.7}
+.home .brief-news time,.home .brief-news .home-news-type{font-size:13px;line-height:1.6}
+.home .brief-news .home-news-item{padding-block:13px}
+.home-columns,.home-bottom{column-gap:42px}
+.intro-figure figcaption,.research-detail-figure figcaption{font-size:12px;line-height:1.7}
+.page-heading{padding-top:24px}
+.page-heading h1{font-size:28px;font-weight:600;line-height:1.5;padding-bottom:15px}
+.breadcrumb{font-size:13px}
+.content-page h2,.content-page .profile-section h2,.content-page .member-group>h2,
+.content-page .year-group>h2,.content-page .alumni-year h2{font-size:22px;line-height:1.6;font-weight:600}
+.content-page h3,.content-page .research-detail h3{font-size:17px;line-height:1.7;font-weight:600}
+.content-page .page-lead,.content-page .reading-width>p,
+.content-page .news-article>p:not(.article-meta),.content-page .news-entry .news-summary,
+.content-page .news-related>p,.content-page .research-detail-copy>p,
+.content-page .profile-section>p,.content-page .empty-section p,
+.content-page .prose-list li,.content-page .contact-list,
+.content-page .research-detail li{font-size:15px;line-height:1.9;font-weight:400}
+.content-page .publication h3{font-size:17px;line-height:1.7;font-weight:600}
+.content-page .publication .authors{font-size:14px;line-height:1.8}
+.content-page .publication .venue{font-size:13px;line-height:1.8}
+.content-page .publication-links,.content-page .publication-links a{font-size:13px;line-height:1.8}
+.content-page .paper-visual figcaption{font-size:12px;line-height:1.7}
+.content-page .news-entry h2,.content-page .news-entry h2 a{font-size:17px;line-height:1.7;font-weight:600}
+.content-page .news-entry .news-meta,.content-page .news-entry .news-meta time,
+.content-page .news-article .article-meta,.content-page .news-article .article-people{font-size:13px;line-height:1.7}
+.content-page .news-related li{font-size:15px;line-height:1.9}
+.content-page .news-related li span{font-size:13px}
+.content-page .person h3{font-size:17px;font-weight:600;line-height:1.6}
+.content-page .person p{font-size:14px;line-height:1.7}
+.content-page .profile>div,.content-page .profile>div>p:not(.profile-en){font-size:15px;line-height:1.9;font-weight:400}
+.content-page .profile .profile-en{font-size:23px;line-height:1.5;font-weight:600}
+.content-page .email-list li{font-size:14px;line-height:1.8}
+.content-page .profile-papers li,.content-page .profile-papers a{font-size:15px;line-height:1.85}
+.content-page .profile-papers a{font-weight:600}
+.content-page .profile-papers span{font-size:13px;line-height:1.7;font-weight:400}
+.content-page .year-links,.content-page .alumni-year table{font-size:15px;line-height:1.8}
+.content-page .team-tabs button,.content-page .team-tabs>a,.content-page .filter-bar label,
+.content-page .filter-bar input,.content-page .filter-bar select,.content-page .filter-bar button,
+.content-page .filter-status{font-size:14px;line-height:1.8;font-weight:400}
+.content-page .filter-bar input,.content-page .filter-bar select,.content-page .filter-bar button{min-height:42px}
+.content-page .record-note{font-size:13px;line-height:1.8}
+.content-page .article-next a,.content-page .article-return{font-size:14px;line-height:1.8}
+.content-page .contact-list dt{font-size:14px;font-weight:600}
+.content-page .campus-gallery figcaption{font-size:14px}
+.footer-main strong{font-size:17px;font-weight:600}
+.site-footer .footer-main p,.site-footer .footer-links{font-size:13px;line-height:1.85}
+.footer-bottom{font-size:12px}
+@media(max-width:1199px){
+ .home-intro-layout{grid-template-columns:minmax(0,1fr);gap:24px}
+ .intro-figure{width:min(100%,640px);justify-self:center}
+}
+@media(max-width:1059px){
+ .site-nav .nav-wrap{display:none}
+ .site-nav.open .nav-wrap,html:not(.js) .site-nav .nav-wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding-block:8px}
+ .site-nav .nav-wrap>a{min-height:64px;border:0;padding:10px 6px}
+ .site-nav .nav-wrap>a:first-child{border-left:0}
+ .identity>.language-switch{margin-right:72px}
+ .menu-button{min-width:52px;min-height:42px;font-size:13px;padding:8px}
+ html:lang(en) .nav-primary{font-size:15px}
+ .home-columns,.home-bottom{grid-template-columns:minmax(0,1fr);row-gap:36px}
+}
+@media(max-width:767px){
+ .wrap{width:calc(100% - 36px)}
+ .identity{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 14px;padding-block:17px}
+ .university{padding-right:14px}
+ .university>span{font-size:21px;white-space:nowrap}
+ .university small{font-size:8px;letter-spacing:0}
+ .lab-name{padding-right:0;min-width:0}
+ .lab-name strong{font-size:21px;line-height:1.45}
+ .lab-name>span{font-size:9px;line-height:1.6}
+ .identity>.language-switch{grid-column:1;grid-row:2;justify-self:start;margin:2px 0 0;font-size:13px;min-height:32px;display:flex;align-items:center;padding:0}
+ .identity>.menu-button{grid-column:2;grid-row:2;position:static;justify-self:end;align-self:center;min-width:62px;min-height:36px;padding:5px 10px}
+ .menu-button .menu-label{display:inline}
+ .menu-button>span[aria-hidden]{display:none}
+ html:lang(en) .university>span{font-size:14px;white-space:normal;max-width:90px;display:block}
+ html:lang(en) .lab-name strong{font-size:20px}
+ .nav-primary{font-size:15px}.nav-secondary{font-size:13px}
+ .campus-banner{height:210px;margin-top:23px}
+ .home .block-heading h2{font-size:22px}
+ .home .block-heading>a{font-size:13px}
+ .page-heading h1{font-size:25px}
+ .home-intro-copy>p{font-size:15px;line-height:1.95}
+ .home-intro-copy>.intro-sub{font-size:13px}
+ .home .research-brief h3{font-size:19px}
+ .home .brief-papers h3,.home .brief-news h3 a{font-size:16px}
+ .home>section,.home-columns,.home-bottom,.home .home-research{margin-top:37px}
+ .content-page h2,.content-page .profile-section h2,.content-page .member-group>h2,.content-page .year-group>h2,.content-page .alumni-year h2{font-size:21px}
+ .content-page .profile .profile-en{font-size:21px}
+ .content-page .publication h3,.content-page .news-entry h2,.content-page .news-entry h2 a{font-size:16px}
+ .content-page .alumni-year table{font-size:14px}
+ .content-page .team-tabs button,.content-page .team-tabs>a{font-size:13px}
+ .content-page .publication{padding-block:25px;gap:18px}
+ .content-page .paper-visual-empty{height:115px}
+ .site-footer .footer-main p,.site-footer .footer-links{font-size:13px}
+}

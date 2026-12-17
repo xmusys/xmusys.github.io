@@ -1,5 +1,7 @@
 # 本地字体
 
+当前中英文共同使用本地 Open Sans（拉丁字母）搭配 Noto Sans SC（中文）。MAC 页面测得的拉丁字体为 Open Sans；本项目将字体保存在本站，不在页面加载时请求 Google Fonts 或其他字体服务。Open Sans 许可见 [OpenSans-OFL.txt](OpenSans-OFL.txt)，文件 `open-sans-latin.woff2` 为可变字重拉丁子集，来源为 Fontsource 的 Open Sans variable latin 分发。中文字体及其许可保持如下。
+
 `noto-sans-sc-academic.woff2` 来自 Noto Sans SC（思源黑体同源字体），随站点自托管，不向第三方字体服务发送请求。许可见 [OFL.txt](OFL.txt)。
 
 - 上游：[Google Fonts / Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc)。

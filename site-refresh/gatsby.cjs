@@ -11,8 +11,6 @@ exports.prepare=()=>{
 const pageMap=()=>pages||(pages=JSON.parse(fs.readFileSync(path.join(__dirname,'.work/gatsby/pages.json'),'utf8')));
 exports.createPages=({actions})=>{
  for(const {path:academicPath,...context} of pageMap())actions.createPage({path:academicPath,component,context:{...context,academicPath,academicRefresh:true}});
- // 旧英文首页组件继续使用，只增加 /en/ 地址；不迁移或重写英文内容。
- actions.createPage({path:'/en/',component:path.join(root,'src/pages/index.jsx')});
 };
 exports.onCreatePage=({page,actions})=>{
  if(page.context.academicRefresh)return;
