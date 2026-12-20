@@ -1,5 +1,13 @@
 [
     {
+        "site_id": "news-proteus-tos",
+        "date": "2026-12",
+        "content": {
+            "en": "Our paper, “Proteus: A Flexible-Granularity Cache for Tiered Memory Systems,” has been accepted to ACM Transactions on Storage (ACM TOS). Congratulations to all the authors!",
+            "zh": "实验室论文《Proteus: A Flexible-Granularity Cache for Tiered Memory Systems》被 ACM Transactions on Storage（ACM TOS）录用。祝贺全体作者！"
+        }
+    },
+    {
         "site_id": "news-1",
         "date": "2026-10",
         "content": {

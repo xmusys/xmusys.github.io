@@ -25,6 +25,8 @@ args.output.mkdir(parents=True, exist_ok=True)
 repo = Path(__file__).resolve().parents[2]
 pages = json.loads((repo/'site-refresh/.work/gatsby/pages.json').read_text(encoding='utf-8'))
 by_path = {entry['path']: entry for entry in pages}
+paper_count = sum(len(json.loads((repo/'src/assets/data/publications'/name).read_text(encoding='utf-8')))
+                  for name in ['conference_papers.json', 'journal_papers.json'])
 report = {'base': BASE, 'routes': [], 'errors': []}
 
 
@@ -109,9 +111,9 @@ with sync_playwright() as pw:
         page.get_by_role('link', name='English', exact=True).click()
         page.wait_for_url('**/publications/?q=LogCache#paper-1')
         ready(page, '/publications/')
-        assert page.locator('[data-result-count]').inner_text() == 'Showing 1 of 71 entries'
+        assert page.locator('[data-result-count]').inner_text() == f'Showing 1 of {paper_count} entries'
         page.get_by_role('button', name='Reset', exact=True).click()
-        page.wait_for_function("document.querySelector('[data-result-count]').textContent === 'Showing 71 of 71 entries'")
+        page.wait_for_function("count => document.querySelector('[data-result-count]').textContent === `Showing ${count} of ${count} entries`", arg=paper_count)
         page.locator('.paper-visual a:visible').first.click()
         assert page.locator('.figure-viewer').is_visible()
         page.get_by_role('button', name='Close image', exact=True).click()
@@ -135,7 +137,7 @@ with sync_playwright() as pw:
         page.go_back(wait_until='networkidle')
         ready(page, '/publications/')
         assert page.locator('[name=q]').input_value() == ''
-        assert page.locator('.publication:visible').count() == 71
+        assert page.locator('.publication:visible').count() == paper_count
         for route, label, target in [('/', '科研团队', '/team-zh/'), ('/en/', 'Team', '/team/')]:
             navigate(page, route)
             screenshot(page, f'home-{by_path[route]["language"]}-{width}.png')

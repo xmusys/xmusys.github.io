@@ -1,5 +1,12 @@
 [
     {
+        "paper_id": "J30",
+        "title": "Proteus: A Flexible-Granularity Cache for Tiered Memory Systems",
+        "authors": "Shuyue Zhou, Defang Chen, Jiahao Lu, Ronglong Wu, Zhirong Shen*, Dmitrii Kaplun, Yiming Zhang, Jiwu Shu",
+        "publication": "Accepted to ACM Transactions on Storage (**TOS**).",
+        "links": []
+    },
+    {
         "paper_id": "J29",
         "title": "FlexRT: Enabling Flexible and Efficient Redundancy Transitioning in Erasure-Coded Systems.",
         "authors": "Fulin Nan, Liang Chen, Zehai Chen, Ronglong Wu, Zhirong Shen, Zhifeng Bao, DMITRII KAPLUN, Jiwu Shu.",

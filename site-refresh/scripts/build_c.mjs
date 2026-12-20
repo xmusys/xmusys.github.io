@@ -12,11 +12,12 @@ const out = process.env.BUILD_C_OUTPUT || path.join(root, 'c');
 await mkdir(out, { recursive: true });
 const e = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const safe = value => typeof value === 'string' && /^(https?:\/\/|mailto:)/.test(value);
-const yearOf = p => String(p.year || p.venue.match(/\b(?:19|20)\d{2}\b/)?.[0] || '未注明年份');
+const yearOf = p => String(p.year || p.venue.match(/\b(?:19|20)\d{2}\b/)?.[0] || (p.publicationStatus==='accepted'?'accepted':'未注明年份'));
+const yearLabel = year => year==='accepted'?'已录用':year;
 const nav=navigation;
 const heading = (title, href, link = '查看全部') => `<div class="block-heading"><h2>${title}</h2>${href ? `<a href="${href}">${link} <span aria-hidden="true">›</span></a>` : ''}</div>`;
 const external = (url, text) => safe(url) ? `<a href="${e(url)}" target="_blank" rel="noopener noreferrer">${e(text)}<span class="external-mark" aria-hidden="true"> ↗</span></a>` : '';
-const selected = (items, n) => items.filter(x => x.homepage).slice(0,n);
+const selected = (items, n) => items.filter(x => x.homepage).sort((a,b)=>(a.homepageOrder??1000)-(b.homepageOrder??1000)).slice(0,n);
 const mail = address => safe('mailto:'+address) ? `<a href="mailto:${e(address)}">${e(address)}</a>` : '';
 // 简介保持纯文本存储；只对编辑表单中指定的原文词句加粗，所有内容仍经过 HTML 转义。
 function introductionParagraphs() {
@@ -67,19 +68,19 @@ function paper(p) {
   const resource=(url,label)=>url?`<a href="${e(paperHref(url))}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`:'';
   const title=primary?`<a href="${e(paperHref(primary))}" target="_blank" rel="noopener noreferrer">${e(p.title)}</a>`:e(p.title);
   const links=[resource(p.pdfUrl,'PDF 全文'),resource(p.arxivUrl,'arXiv'),resource(p.paperUrl,'出版页面 / DOI'),resource(p.codeUrl,'代码')].filter(Boolean);
-  if(!p.pdfUrl&&!p.arxivUrl)links.push(external('https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term='+encodeURIComponent(p.title)+'&terms-0-field=title','按题名检索 arXiv'));
+  if(!p.pdfUrl&&!p.arxivUrl&&p.fullTextStatus!=='not-public')links.push(external('https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term='+encodeURIComponent(p.title)+'&terms-0-field=title','按题名检索 arXiv'));
   const visual=p.image?`<figure class="paper-visual"><a href="../${e(p.image)}" target="_blank" rel="noopener" data-figure data-caption="${e(p.imageCaption||'论文代表图')}" data-figure-title="${e(p.title)}"${p.imageSourceUrl?` data-source="${e(paperHref(p.imageSourceUrl))}"`:''}><img src="../${e(p.image)}" alt="${e(p.imageAlt||p.imageCaption||p.title+'中的代表图')}" width="700" height="440" loading="lazy"><span class="figure-expand" aria-hidden="true">查看原图 ↗</span></a><figcaption>${e(p.imageCaption||'论文代表图')}</figcaption></figure>`:`<div class="paper-visual paper-visual-empty" aria-label="该论文暂未提供代表图"><span class="empty-figure-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>暂无公开配图</span></div>`;
-  return `<article class="publication" id="${e(p.id)}" data-entry data-category="${p.category==='Conference Papers'?'conference':'journal'}" data-year="${e(yearOf(p))}">${visual}<div class="paper-copy"><h3>${title}</h3><p class="authors">${e(p.authors)}</p><p class="venue">${e(p.venue)}</p><div class="publication-links">${links.join('')}${p.bibtex?`<details><summary>BibTeX</summary><pre>${e(p.bibtex)}</pre></details>`:''}</div>${!p.pdfUrl&&!p.arxivUrl&&!p.paperUrl?'<p class="link-pending">暂无公开全文链接，可尝试搜索论文题名。</p>':''}</div></article>`;
+  return `<article class="publication" id="${e(p.id)}" data-entry data-category="${p.category==='Conference Papers'?'conference':'journal'}" data-year="${e(yearOf(p))}">${visual}<div class="paper-copy"><h3>${title}</h3><p class="authors">${e(p.authors)}</p><p class="venue">${e(p.venue)}</p><div class="publication-links">${links.join('')}${p.bibtex?`<details><summary>BibTeX</summary><pre>${e(p.bibtex)}</pre></details>`:''}</div>${!p.pdfUrl&&!p.arxivUrl&&!p.paperUrl?`<p class="link-pending">${p.fullTextStatus==='not-public'?'全文暂未公开。':'暂无公开全文链接，可尝试搜索论文题名。'}</p>`:''}</div></article>`;
 }
 
 function filters(kind, years, categories) {
-  return `<form class="filter-bar" data-filter-form role="search" aria-label="筛选${kind}"><div class="search-field"><label for="keyword">关键词</label><input id="keyword" name="q" type="search" placeholder="${kind==='论文'?'题名、作者或发表出处':'标题或正文'}" autocomplete="off"></div><div><label for="year">年份</label><select id="year" name="year"><option value="all">全部年份</option>${years.map(y=>`<option value="${e(y)}">${e(y)}</option>`).join('')}</select></div>${categories ? `<div><label for="category">类型</label><select id="category" name="category"><option value="all">全部类型</option>${categories.map(([id,label])=>`<option value="${id}">${label}</option>`).join('')}</select></div>`:''}<button type="submit">查找</button><button type="reset" class="reset-button">重置</button></form><p class="filter-status" role="status" aria-live="polite" data-result-count></p><p class="no-results" data-empty hidden>没有找到匹配的记录。可调整关键词或筛选条件。</p>`;
+  return `<form class="filter-bar" data-filter-form role="search" aria-label="筛选${kind}"><div class="search-field"><label for="keyword">关键词</label><input id="keyword" name="q" type="search" placeholder="${kind==='论文'?'题名、作者或发表出处':'标题或正文'}" autocomplete="off"></div><div><label for="year">年份</label><select id="year" name="year"><option value="all">全部年份</option>${years.map(y=>`<option value="${e(y)}">${e(yearLabel(y))}</option>`).join('')}</select></div>${categories ? `<div><label for="category">类型</label><select id="category" name="category"><option value="all">全部类型</option>${categories.map(([id,label])=>`<option value="${id}">${label}</option>`).join('')}</select></div>`:''}<button type="submit">查找</button><button type="reset" class="reset-button">重置</button></form><p class="filter-status" role="status" aria-live="polite" data-result-count></p><p class="no-results" data-empty hidden>没有找到匹配的记录。可调整关键词或筛选条件。</p>`;
 }
 
 function publications() {
-  const years = [...new Set(d.papers.map(yearOf))].sort((a,b)=>a==='未注明年份'?1:b==='未注明年份'?-1:Number(b)-Number(a));
+  const years = [...new Set(d.papers.map(yearOf))].sort((a,b)=>a===b?0:a==='accepted'?-1:b==='accepted'?1:a==='未注明年份'?1:b==='未注明年份'?-1:Number(b)-Number(a));
   const groups = years.map(y=>({year:y,items:d.papers.filter(p=>yearOf(p)===y)}));
-  return layout('论文成果','publications',`<p class="page-lead">按年份浏览会议论文与期刊论文，可通过关键词、年份或论文类型查找。部分论文全文可能需要学校图书馆权限。</p>${filters('论文',years,[['conference','会议论文'],['journal','期刊论文']])}<div data-collection>${groups.map(g=>`<section class="year-group" data-entry-group><h2>${e(g.year)}</h2>${g.items.map(paper).join('')}</section>`).join('')}</div>`);
+  return layout('论文成果','publications',`<p class="page-lead">按年份浏览会议论文与期刊论文，可通过关键词、年份或论文类型查找。部分论文全文可能需要学校图书馆权限。</p>${filters('论文',years,[['conference','会议论文'],['journal','期刊论文']])}<div data-collection>${groups.map(g=>`<section class="year-group" data-entry-group><h2>${e(yearLabel(g.year))}</h2>${g.items.map(paper).join('')}</section>`).join('')}</div>`);
 }
 
 function news() {
@@ -126,13 +127,13 @@ for (const n of d.news) {
   const related=newsMembers(n);
   const people=[...related.map(m=>`<a href="../people/${e(m.id)}.html">${e(m.name)}</a>`),...(n.links||[]).filter(l=>!knownMember(l.url)).map(l=>e(l.text))];
   const authorNames=new Set(related.map(m=>(m.englishName||'').toLowerCase().replace(/[^a-z]/g,'')));
-  const relatedPapers=d.papers.filter(p=>authorNames.size&&[...authorNames].some(name=>name&&p.authors.toLowerCase().replace(/[^a-z]/g,'').includes(name))).slice(0,5);
+  const relatedPapers=n.relatedPaperIds?.length?n.relatedPaperIds.map(id=>d.papers.find(p=>p.id===id)).filter(Boolean):d.papers.filter(p=>authorNames.size&&[...authorNames].some(name=>name&&p.authors.toLowerCase().replace(/[^a-z]/g,'').includes(name))).slice(0,5);
   const relatedSection=(people.length||relatedPapers.length)?`<section class="news-related"><h2>相关内容</h2>${people.length?`<p>相关成员：${people.join('、')}</p>`:''}${relatedPapers.length?`<h3>相关论文</h3><ul>${relatedPapers.map(p=>`<li><a href="../publications.html#${e(p.id)}">${e(p.title)}</a> <span>${e(p.venueShort||'')}</span></li>`).join('')}</ul>`:''}</section>`:'';
   files.push([`news/${n.id}.html`,layout(n.title,'news',`<article class="news-article reading-width"><p class="article-meta"><time datetime="${e(n.date)}">${e(n.date)}</time> · ${e(n.type)}</p>${n.image?newsVisual(n,'../../'):''}<p>${e(n.description)}</p>${!n.image?newsVisual(n,'../../'):''}${relatedSection}<nav class="article-next" aria-label="继续浏览"><h2>继续浏览</h2><a href="../news.html">新闻列表</a><a href="../publications.html">论文成果</a><a href="../research.html">研究方向</a></nav><p class="article-return"><a href="../news.html">‹ 返回新闻列表</a></p></article>`,'../')]);
 }
 for (const m of d.members) {
   const authorName=(m.englishName||'').toLowerCase().replace(/[^a-z]/g,'');
-  const related=d.papers.filter(p=>authorName&&p.authors.toLowerCase().replace(/[^a-z]/g,'').includes(authorName));
+  const related=d.papers.filter(p=>!p.excludeFromProfiles&&authorName&&p.authors.toLowerCase().replace(/[^a-z]/g,'').includes(authorName));
   const paragraphs=values=>(values||[]).map(text=>`<p>${e(text)}</p>`).join('');
   const section=(title,values)=>values?.length?`<section class="profile-section"><h2>${title}</h2>${paragraphs(values)}</section>`:'';
   const extra=section('个人简介',m.biography)+section('教育经历',m.education)+section('获奖与荣誉',m.awards);
