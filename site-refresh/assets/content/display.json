@@ -1,5 +1,16 @@
 {
   "papers": {
+    "J30": {
+      "id": "paper-j30",
+      "sourceTitle": "Proteus: A Flexible-Granularity Cache for Tiered Memory Systems",
+      "venueShort": "ACM TOS",
+      "year": null,
+      "publicationStatus": "accepted",
+      "fullTextStatus": "not-public",
+      "excludeFromProfiles": true,
+      "homepage": true,
+      "homepageOrder": 0
+    },
     "C42": {
       "id": "paper-1",
       "venueShort": "HPCA'27",
@@ -1746,6 +1757,15 @@
     }
   },
   "news": {
+    "news-proteus-tos": {
+      "id": "news-proteus-tos",
+      "homepage": true,
+      "title": "Proteus 论文被 ACM TOS 录用",
+      "type": "学术成果",
+      "relatedMemberIds": ["shu-yue-zhou", "de-fang-chen", "jia-hao-lu", "rong-long-wu", "zhi-rong-shen"],
+      "relatedPaperIds": ["paper-j30"],
+      "sourceText": "实验室论文《Proteus: A Flexible-Granularity Cache for Tiered Memory Systems》被 ACM Transactions on Storage（ACM TOS）录用。祝贺全体作者！"
+    },
     "news-1": {
       "id": "news-1",
       "homepage": true,

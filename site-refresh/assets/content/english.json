@@ -9,6 +9,7 @@
     "research-3": {"title": "Cloud Storage", "description": "System techniques for efficient data synchronization in cloud storage, including FastSync (ICDCS’21).", "imageAlt": "Incremental synchronization between a client and cloud storage", "imageCaption": "Cloud delta sync · Conceptual overview"}
   },
   "news": {
+    "news-proteus-tos": "Proteus accepted to ACM TOS",
     "news-1": "Paper accepted to HPCA 2027",
     "news-2": "iSys members receive Ant InTech awards",
     "news-3": "iSys receives the Huawei Olympus Award",

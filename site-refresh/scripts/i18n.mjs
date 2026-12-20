@@ -31,6 +31,7 @@ const messages = {
  '纠删码与数据恢复 · 研究主题示意':'Erasure coding and recovery · Conceptual overview','云端增量同步 · 研究主题示意':'Cloud delta sync · Conceptual overview',
  '研究主题示意':'Conceptual overview','研究方向示意图':'Research topic illustration','研究示意图':'Research illustration',
  'PDF 全文':'PDF','出版页面 / DOI':'Publisher / DOI','按题名检索 arXiv':'Search arXiv by title',
+ '全文暂未公开。':'Full text is not publicly available yet.','已录用':'Accepted',
  '该论文暂未提供代表图':'No representative figure is available for this paper','暂无公开配图':'Figure not available',
  '论文代表图':'Representative figure','查看原图':'View full image','中的代表图':' — representative figure',
  '关键词':'Keyword','题名、作者或发表出处':'Title, author or venue','标题或正文':'Title or text',

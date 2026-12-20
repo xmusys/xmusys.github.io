@@ -59,6 +59,12 @@ assert.equal(after.members[0]._source.about_me.en,english,'中文编辑不应覆
 assert.equal(after.members[0].id,slug);assert.equal(after.news[0].id,newsID);
 assert(after.members[0].biography.includes('测试中文简介往返。'));
 assert(after.papers[0].authors.endsWith('(fixture)'));
+for(const original of data.papers.filter(p=>p.fullTextStatus==='not-public')){
+ const saved=after.papers.find(p=>p.id===original.id);
+ assert.equal(saved.fullTextStatus,'not-public','表单保存需保留全文未公开状态');
+ assert.equal(saved.excludeFromProfiles,original.excludeFromProfiles,'表单保存需保留暂不更新个人主页的设置');
+ assert.equal(saved.publicationStatus,original.publicationStatus,'表单保存需保留录用状态');
+}
 assert(after.introduction.endsWith('测试简介段落。'));
 assert(after.news[0].description.endsWith('测试新闻正文更新。'));
 const nativeTeam=await json(path.join(sandbox,'src/assets/data/team/team.json'));

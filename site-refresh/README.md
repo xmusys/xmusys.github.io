@@ -45,6 +45,12 @@ npm run edit:content
 
 表单保留英文原文，不自动翻译。编辑的中文内容与英文有出入时，应再更新对应英文原文。英文科研资料读取同一组 JSON 中的 `en` 字段及原 `*_en.mdx`；英文方向图说明、新闻短标题等展示文字见 `assets/content/english.json`，界面用语见 `scripts/i18n.mjs`。新增成员未提供英文履历时会回退到已有资料，不编造履历。
 
+Proteus（`J30`）仅公开题名、截图确认的完整署名及 ACM TOS 录用信息，保留 `Zhirong Shen*` 的原标记。`news-proteus-tos` 日期 `2026-12` 为官网公告月份，不是经确认的录用日或正式发表年份。论文未提供出版年份，因此在“已录用”组显示。应实验室要求不上传全文、摘要、论文截图或配图，也不添加猜测的 DOI／arXiv 链接。
+
+展示字段 `publicationStatus: "accepted"` 用于无出版年份的录用条目；`fullTextStatus: "not-public"` 显示中英文未公开提示，并关闭默认的 arXiv 题名检索入口。以后允许公开时，再更新状态与真实链接。`homepageOrder` 越小越靠前，首页选登仍保持 6 篇；新闻 `relatedPaperIds` 可精确指定相关论文，避免仅按作者匹配而关联到其他工作。原 `paper_id`、成员 `publications.group` 及 Gatsby 数据结构继续保留。
+
+本次按实验室补充要求暂不更新个人主页：`J30` 设置 `excludeFromProfiles: true`，不加入任何成员的 `publications.group`，也不按作者名自动展示到个人主页。以后确认更新个人主页时，再移除此标记并补充原成员论文关联。
+
 已有 `paper_id`、`slug`、`site_id` 是关联与地址标识，不要随意重命名。新增论文和成员在表单中会自动获得标识。直接新增新闻时建议添加不重复的 `site_id`（如 `news-2027-01-visit`）；省略时使用日期和原文的哈希，后续改正文可能改变详情地址。
 
 没有维护两份成员、论文或新闻清单；`display.json` 只补充按原 ID 关联的显示字段。原 JSON 发生新增、修改或删除时，下次构建会读取变化。已迁入的论文图及补充 DOI 保留来源记录；同名会议和期刊论文分开关联。
