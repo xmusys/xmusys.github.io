@@ -16,9 +16,9 @@ for(const directory of ['css','js','fonts','images','files'])await cp(path.join(
 await copyTeamImages(path.join(assets,'images/team'));
 await writeEnglishFigures(assets);
 const routes={zh:{
- 'index.html':'/','team.html':'/team-zh/','research.html':'/research-zh/','publications.html':'/publications-zh/','news.html':'/news-zh/',
+ 'index.html':'/home-zh/','team.html':'/team-zh/','research.html':'/research-zh/','publications.html':'/publications-zh/','news.html':'/news-zh/',
  'join.html':'/join-us-zh/','alumni.html':'/alumni/','repository.html':'/repository/','resources.html':'/resources/','life.html':'/life/','about.html':'/about/'
-},en:{'index.html':'/en/','team.html':'/team/','research.html':'/research/','publications.html':'/publications/','news.html':'/news/','join.html':'/join-us/','alumni.html':'/en/alumni/','repository.html':'/en/repository/','resources.html':'/en/resources/','life.html':'/en/life/','about.html':'/en/about/'}};
+},en:{'index.html':'/','team.html':'/team/','research.html':'/research/','publications.html':'/publications/','news.html':'/news/','join.html':'/join-us/','alumni.html':'/en/alumni/','repository.html':'/en/repository/','resources.html':'/en/resources/','life.html':'/en/life/','about.html':'/en/about/'}};
 const sources={};
 for(const language of ['zh','en']){
  const generated=path.join(cache,'source',language);
@@ -51,7 +51,8 @@ for(const language of ['zh','en']){
  pages.push({path:routes[language][file],language,title:html.match(/<title>(.*?)<\/title>/)[1],description:html.match(/<meta name="description" content="([^"]*)"/)[1],body,original:file,alternates:{zh:routes.zh[file],en:routes.en[file]}});
  }
 }
-pages.push({...pages.find(p=>p.path==='/'),path:'/home-zh/',canonical:'/'});
+// Keep the former English entry as a real page alias, including without JavaScript.
+pages.push({...pages.find(p=>p.path==='/'),path:'/en/',canonical:'/'});
 await writeFile(path.join(cache,'pages.json'),JSON.stringify(pages));
 await writeFile(path.join(cache,'routes.json'),JSON.stringify(pages.map(({path,language,original,alternates})=>({path,language,original,alternates})),null,2)+'\n');
 console.log(`已准备 ${pages.length} 个中英文同版式路由；原成员、栏目地址保留。`);

@@ -89,6 +89,15 @@ if(process.argv.includes('--built')){
  const publicRoot=path.join(repoRoot,'public');
  const pages=await json(path.join(refreshRoot,'.work/gatsby/pages.json'));
  const pageMap=new Map(pages.map(page=>[page.path,page]));
+ assert.equal(pageMap.get('/').language,'en','默认入口应直接显示英文');
+ assert.equal(pageMap.get('/home-zh/').language,'zh','中文首页需保留固定地址');
+ assert.equal(pageMap.get('/en/').language,'en','旧英文入口需继续可用');
+ assert.equal(pageMap.get('/en/').canonical,'/','英文别名规范地址应为根首页');
+ for(const [language,home] of [['zh','/home-zh/'],['en','/']]){
+  for(const page of pages.filter(p=>p.language===language)){
+   assert(page.body.includes(`class="lab-name" href="${home}"`),page.path+' 标识应返回同语言首页');
+  }
+ }
  const checked=new Set();let localLinks=0;
  const routeFile=route=>path.join(publicRoot,route.replace(/^\//,''),route.endsWith('/')?'index.html':'');
  for(const {path:route} of pages){
@@ -117,6 +126,16 @@ if(process.argv.includes('--built')){
   }
  }
  for(const route of ['/en/','/team/','/research/','/publications/','/news/','/join-us/',...team.flatMap(m=>['/'+m.slug+'/','/'+m.slug+'-zh/'])])await access(routeFile(route));
+ const nameKey=value=>value.toLowerCase().replace(/[^a-z]/g,'');
+ for(const member of team){
+  const expected=data.papers.filter(p=>!p.excludeFromProfiles&&p.authors.split(/,|，|\band\b/).some(author=>nameKey(author)===nameKey(member.name.en))).map(p=>p.id).sort();
+  for(const suffix of ['','-zh']){
+   const route='/'+member.slug+suffix+'/',html=await readFile(routeFile(route),'utf8');
+   const list=html.match(/<ul class="profile-papers">([\s\S]*?)<\/ul>/)?.[1]||'';
+   const actual=[...list.matchAll(/href="[^"#]*#([^"#]+)"/g)].map(match=>match[1]).sort();
+   assert.deepEqual(actual,expected,route+' 必须包含该成员参与的全部论文，不限第一作者');
+  }
+ }
  for(const forbidden of ['editor','content','scripts','.work'])await assert.rejects(access(path.join(publicRoot,'academic',forbidden)));
  const sitemapIndex=await readFile(path.join(publicRoot,'sitemap-index.xml'),'utf8');assert(sitemapIndex.includes('sitemap-0.xml'));
  const sitemap=await readFile(path.join(publicRoot,'sitemap-0.xml'),'utf8');assert(sitemap.includes('/publications-zh/'));assert(sitemap.includes('/en/'));
