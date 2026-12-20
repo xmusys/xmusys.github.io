@@ -45,7 +45,7 @@ npm run edit:content
 
 表单保留英文原文，不自动翻译。编辑的中文内容与英文有出入时，应再更新对应英文原文。英文科研资料读取同一组 JSON 中的 `en` 字段及原 `*_en.mdx`；英文方向图说明、新闻短标题等展示文字见 `assets/content/english.json`，界面用语见 `scripts/i18n.mjs`。新增成员未提供英文履历时会回退到已有资料，不编造履历。
 
-Proteus（`J30`）仅公开题名、截图确认的完整署名及 ACM TOS 录用信息，保留 `Zhirong Shen*` 的原标记。`news-proteus-tos` 日期 `2026-12` 为官网公告月份，不是经确认的录用日或正式发表年份。论文未提供出版年份，因此在“已录用”组显示。应实验室要求不上传全文、摘要、论文截图或配图，也不添加猜测的 DOI／arXiv 链接。
+Proteus（`J30`）仅公开题名、截图确认的完整署名及 ACM TOS 录用信息，保留 `Zhirong Shen*` 的原标记。按实验室要求归入 2027 年，不单开“已录用”分组，书目仍保留 Accepted 状态。`news-proteus-tos` 日期 `2026-12` 为官网公告月份。应实验室要求不上传全文、摘要、论文截图或配图，也不添加猜测的 DOI／arXiv 链接。
 
 展示字段 `publicationStatus: "accepted"` 用于无出版年份的录用条目；`fullTextStatus: "not-public"` 显示中英文未公开提示，并关闭默认的 arXiv 题名检索入口。以后允许公开时，再更新状态与真实链接。`homepageOrder` 越小越靠前，首页选登仍保持 6 篇；新闻 `relatedPaperIds` 可精确指定相关论文，避免仅按作者匹配而关联到其他工作。原 `paper_id`、成员 `publications.group` 及 Gatsby 数据结构继续保留。
 
