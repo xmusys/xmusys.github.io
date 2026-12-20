@@ -30,7 +30,7 @@
             ]
         },
         "publications": {
-            "group": [],
+            "group": ["J30"],
             "personal": []
         },
         "major_awards": {
@@ -123,6 +123,7 @@
         },
         "publications": {
             "group": [
+                "J30",
                 "C32","C37",
                 "J26","J27"
             ],
@@ -171,6 +172,7 @@
         },
         "publications": {
             "group": [
+                "J30",
                 "C32", "C30","C35","C36","C37","C40",
                 "J22","J26","J27"
             ],
@@ -290,6 +292,7 @@
         },
         "publications": {
             "group": [
+                "J30",
                 "C41","C32",
                 "J27"
             ],
@@ -423,7 +426,7 @@
             ]
         },
         "publications": {
-            "group": [],
+            "group": ["J30"],
             "personal": []
         },
         "major_awards": {

@@ -138,7 +138,7 @@ with sync_playwright() as pw:
         ready(page, '/publications/')
         assert page.locator('[name=q]').input_value() == ''
         assert page.locator('.publication:visible').count() == paper_count
-        for route, label, target in [('/', '科研团队', '/team-zh/'), ('/en/', 'Team', '/team/')]:
+        for route, label, target in [('/home-zh/', '科研团队', '/team-zh/'), ('/', 'Team', '/team/')]:
             navigate(page, route)
             screenshot(page, f'home-{by_path[route]["language"]}-{width}.png')
             if width == 390:

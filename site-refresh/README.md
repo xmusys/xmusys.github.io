@@ -20,7 +20,7 @@ npm run build
 npm run serve
 ```
 
-默认预览地址由 Gatsby 打印。中文首页为 `/`，英文首页为 `/en/`；`/home-zh/`、`/team-zh/`、`/research-zh/`、`/publications-zh/`、`/news-zh/`、`/join-us-zh/` 和原来的成员中英文地址继续有效。英文校友、生活等新增栏目位于 `/en/alumni/`、`/en/life/` 等对应地址。
+默认预览地址由 Gatsby 打印。根地址 `/` 直接显示英文首页，中文首页为 `/home-zh/`；原英文入口 `/en/` 保留为同内容别名，规范地址为 `/`。中英按钮切换到当前栏目或个人页的对应版本，各语言导航与标识返回同语言首页；不根据浏览器语言或旧缓存强制跳转。`/team-zh/`、`/research-zh/`、`/publications-zh/`、`/news-zh/`、`/join-us-zh/` 和原来的成员中英文地址继续有效。英文校友、生活等新增栏目位于 `/en/alumni/`、`/en/life/` 等对应地址。
 
 ## 用表单编辑
 
@@ -49,7 +49,7 @@ Proteus（`J30`）仅公开题名、截图确认的完整署名及 ACM TOS 录�
 
 展示字段 `publicationStatus: "accepted"` 用于无出版年份的录用条目；`fullTextStatus: "not-public"` 显示中英文未公开提示，并关闭默认的 arXiv 题名检索入口。以后允许公开时，再更新状态与真实链接。`homepageOrder` 越小越靠前，首页选登仍保持 6 篇；新闻 `relatedPaperIds` 可精确指定相关论文，避免仅按作者匹配而关联到其他工作。原 `paper_id`、成员 `publications.group` 及 Gatsby 数据结构继续保留。
 
-本次按实验室补充要求暂不更新个人主页：`J30` 设置 `excludeFromProfiles: true`，不加入任何成员的 `publications.group`，也不按作者名自动展示到个人主页。以后确认更新个人主页时，再移除此标记并补充原成员论文关联。
+按实验室确认的维护规则，个人主页展示该成员参与的全部实验室论文，不限第一作者。新版通过书目中的完整作者名单自动匹配，各成员的原 `publications.group` 继续保留供旧架构使用。Proteus（`J30`）已解除此前临时的个人主页排除设置，并补入周书悦、陈德芳、卢佳豪、吴镕龙、沈志荣五人的原论文关联；不会为没有成员资料的站外合作者编造个人主页。题名、作者及录用信息可公开，全文、摘要及论文配图仍暂不公开。
 
 已有 `paper_id`、`slug`、`site_id` 是关联与地址标识，不要随意重命名。新增论文和成员在表单中会自动获得标识。直接新增新闻时建议添加不重复的 `site_id`（如 `news-2027-01-visit`）；省略时使用日期和原文的哈希，后续改正文可能改变详情地址。
 

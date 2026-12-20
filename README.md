@@ -4,11 +4,13 @@
 
 ## 中文新版与维护
 
+**默认语言与个人论文：**根地址 `/` 直接显示英文首页，中文首页固定为 `/home-zh/`，旧英文入口 `/en/` 继续有效。各语言导航和标识返回同语言首页，切换按钮仍对应当前栏目、成员或新闻。个人主页列出该成员参与的全部实验室论文，不限第一作者；Proteus 已同步到五位实验室作者的中英文主页，全文和论文配图仍暂不公开。以下旧入口说明为历史记录，以本段和 `site-refresh/README.md` 为准。
+
 名称统一为“iSys 实验室 / iSys Laboratory”。中英交互按当前 Gatsby 页面的语言初始化；离开页面时清理监听器和图片弹窗，避免连续换页后语言串用或弹窗累积。无需刷新才能切换。
 
 **当前中英文界面更新：**中英文首页、全部栏目、新闻和个人主页已使用同一新版模板。页眉右侧的 English/中文切换到当前页面对应版本，并保留论文筛选和锚点；原中英文地址继续有效。导航按中文/英文双行排列。字体字号参考 MAC 实测后统一收紧，覆盖所有页面；拉丁字母使用本地 Open Sans，中文使用本地 Noto Sans SC。当前字号规则集中在 `site-refresh/assets/css/typography.css`。
 
-新版沿用 Gatsby 5、原 JSON/MDX 数据、GitHub Actions 及 `master` 发布分支。首页为中文，英文站入口为 [/en/](https://xmusys.github.io/en/)；原中文栏目及成员地址保持有效。工作流、依赖版本和原中英文数据结构保持原样，英文简介已按中文已核实内容同步。
+新版沿用 Gatsby 5、原 JSON/MDX 数据、GitHub Actions 及 `master` 发布分支。默认[英文首页](https://xmusys.github.io/)与[中文首页](https://xmusys.github.io/home-zh/)均为真实静态页面；旧英文入口 [/en/](https://xmusys.github.io/en/)、原中文栏目及成员地址保持有效。工作流、依赖版本和原中英文数据结构保持原样，英文简介已按中文已核实内容同步。
 
 - 运行环境：Node.js 20，与原工作流一致。先执行 `npm ci`，再执行 `npm run build` 和 `npm run serve`。
 - 表单维护：执行 `npm run edit:content`，打开 `http://127.0.0.1:4181/editor/`。保存会同步原来的 JSON/MDX，保留英文内容、未知字段和成员路径；工具只在本机运行，不上传后台或账号。
@@ -17,7 +19,7 @@
 - 新版样式和插图在 `site-refresh/assets/`。构建适配层通过 Gatsby 生命周期创建正式页面，原 GraphQL schema、原英文组件和图片处理链保留；生成资源放在 `static/academic/`，不提交构建输出。
 - 回退时在源分支撤销本次改版提交，再由原工作流重新构建发布。不要直接改 `master`，每日定时发布会覆盖手工修改。
 
-详细说明见 [接入与维护](site-refresh/README.md)。下面保留原维护文档，原文中的英文首页 `/` 对应现在的 `/en/`。
+详细说明见 [接入与维护](site-refresh/README.md)。下面保留原维护文档，原文中的英文首页 `/` 与当前默认入口一致。
 
 ---
 
