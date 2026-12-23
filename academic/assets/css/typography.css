@@ -59,6 +59,14 @@ html:lang(en) .lab-name strong{font-size:24px}
 .content-page .publication .venue{font-size:13px;line-height:1.8}
 .content-page .publication-links,.content-page .publication-links a{font-size:13px;line-height:1.8}
 .content-page .paper-visual figcaption{font-size:12px;line-height:1.7}
+.publication-index{display:flex;flex-wrap:wrap;gap:12px 26px;margin:0 0 22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.publication-index a{display:inline-flex;gap:10px;align-items:baseline;font-size:15px;font-weight:600}
+.publication-index a span{font-size:13px;font-weight:400;color:var(--muted)}
+.content-page .publication-category-heading h2{font-size:24px}
+.content-page .publication-category .publication-year-heading{font-size:20px;line-height:1.6;font-weight:600;color:var(--blue)}
+.content-page .publication .paper-title{font-size:17px;line-height:1.7;font-weight:600;margin:0;overflow-wrap:anywhere;font-family:var(--sans);color:var(--heading)}
+.publication .paper-title a{color:var(--heading)}
+.publication .paper-title a:hover{color:var(--blue)}
 .content-page .news-entry h2,.content-page .news-entry h2 a{font-size:17px;line-height:1.7;font-weight:600}
 .content-page .news-entry .news-meta,.content-page .news-entry .news-meta time,
 .content-page .news-article .article-meta,.content-page .news-article .article-people{font-size:13px;line-height:1.7}
@@ -130,5 +138,7 @@ html:lang(en) .lab-name strong{font-size:24px}
  .content-page .team-tabs button,.content-page .team-tabs>a{font-size:13px}
  .content-page .publication{padding-block:25px;gap:18px}
  .content-page .paper-visual-empty{height:115px}
+ .content-page .publication-category-heading h2{font-size:22px}
+ .content-page .publication .paper-title{font-size:16px}
  .site-footer .footer-main p,.site-footer .footer-links{font-size:13px}
 }

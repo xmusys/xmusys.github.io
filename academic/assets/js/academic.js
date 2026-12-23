@@ -57,7 +57,7 @@
   const form = find('[data-filter-form]');
   if (form) {
     const entries=all('[data-entry]');
-    const groups=all('[data-entry-group]');
+    const groups=all('[data-entry-group],[data-entry-category-group]');
     const count=find('[data-result-count]');
     const empty=find('[data-empty]');
     const q=form.elements.q;
@@ -77,6 +77,9 @@
         entry.hidden=!match;if(match)visible++;
       }
       for(const group of groups)group.hidden=![...group.querySelectorAll('[data-entry]')].some(entry=>!entry.hidden);
+      all('[data-category-jump]').forEach(link=>{
+        link.hidden=!!find(`[data-publication-category="${link.dataset.categoryJump}"]`)?.hidden;
+      });
       count.textContent=english?`Showing ${visible} of ${entries.length} entries`:`显示 ${visible} 条，共 ${entries.length} 条`;
       empty.hidden=visible!==0;
       if(updateUrl && location.protocol!=='file:') {
