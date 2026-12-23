@@ -1,5 +1,7 @@
 # 中英文网站接入与维护
 
+**附件配图核对：**临时附件、解压文件与本地审阅记录位于 `site-refresh/temp_r/`，该目录已加入 Git 忽略规则，不得强制添加到仓库。新增主图仍须匹配原论文 ID、准确题名和会议/期刊版本，保留原图出处与图号，并先确认公开展示权限。本轮 C22、C40、J19 的主图文件已核对，权限待确认，尚未复制到官网资源；实际统计仍为 48/72。原有真实配图及 Proteus 不变。待补清单见 [FIGURE_GAPS.md](FIGURE_GAPS.md)。
+
 **期刊年份已补齐：**旧数据中 J20–J29 共 10 篇缺年份，部分仍记为 Accepted。本轮逐篇按 DOI 核对出版社登记在 Crossref 的题名、作者及出版记录，补上年份、卷期和页码，并同步原 `journal_papers.json` 与展示年份。归档以正式卷期年份为准，首次网络发表日期单独保存在 `assets/content/publication-years.json` 中；不从 DOI 或作者稿文件名猜年份。例如 ERS 的 DOI 含 2023，但正式卷期为 2024。现有 72 篇均有展示年份，Proteus 按此前指定仍归 2027，保留录用及非公开状态。维护时同步完整发表信息与表单“发表年份”，已核对的来源记录应在出版信息进一步更新时一并更新。
 
 网站名称为 **iSys 实验室 / iSys Laboratory**，机构名称见 `assets/content/settings.json` 和 `assets/content/english.json`；简介及原站元数据也已同步。没有为 iSys 编造英文全称。
