@@ -994,7 +994,7 @@
     "J29": {
       "id": "paper-43",
       "venueShort": "TACO",
-      "year": null,
+      "year": 2026,
       "paperUrl": "https://doi.org/10.1145/3801101",
       "resourceLinks": [],
       "homepage": false,
@@ -1015,7 +1015,7 @@
     "J28": {
       "id": "paper-44",
       "venueShort": "TOS",
-      "year": null,
+      "year": 2026,
       "paperUrl": "https://doi.org/10.1145/3806051",
       "resourceLinks": [],
       "homepage": false,
@@ -1036,7 +1036,7 @@
     "J27": {
       "id": "paper-45",
       "venueShort": "TOS",
-      "year": null,
+      "year": 2026,
       "paperUrl": "https://doi.org/10.1145/3767333",
       "resourceLinks": [],
       "homepage": false,
@@ -1057,7 +1057,7 @@
     "J26": {
       "id": "paper-46",
       "venueShort": "TOS",
-      "year": null,
+      "year": 2026,
       "paperUrl": "https://doi.org/10.1145/3767319",
       "resourceLinks": [],
       "homepage": false,
@@ -1078,7 +1078,7 @@
     "J25": {
       "id": "paper-47",
       "venueShort": "TACO",
-      "year": null,
+      "year": 2025,
       "paperUrl": "https://doi.org/10.1145/3705895",
       "resourceLinks": [],
       "homepage": false,
@@ -1099,7 +1099,7 @@
     "J24": {
       "id": "paper-48",
       "venueShort": "TOS",
-      "year": null,
+      "year": 2025,
       "paperUrl": "https://doi.org/10.1145/3708994",
       "resourceLinks": [],
       "homepage": false,
@@ -1125,7 +1125,7 @@
     "J23": {
       "id": "paper-49",
       "venueShort": "TACO",
-      "year": null,
+      "year": 2024,
       "paperUrl": "https://doi.org/10.1145/3672077",
       "resourceLinks": [],
       "homepage": false,
@@ -1146,7 +1146,7 @@
     "J22": {
       "id": "paper-50",
       "venueShort": "TC",
-      "year": null,
+      "year": 2024,
       "paperUrl": "https://doi.org/10.1109/tc.2024.3398490",
       "resourceLinks": [],
       "homepage": false,
@@ -1167,7 +1167,7 @@
     "J21": {
       "id": "paper-51",
       "venueShort": "TOS",
-      "year": null,
+      "year": 2023,
       "paperUrl": "https://doi.org/10.1145/3607536",
       "resourceLinks": [],
       "homepage": false,
@@ -1188,7 +1188,7 @@
     "J20": {
       "id": "paper-52",
       "venueShort": "TON",
-      "year": null,
+      "year": 2024,
       "paperUrl": "https://doi.org/10.1109/tnet.2023.3303865",
       "resourceLinks": [],
       "homepage": false,

@@ -1,5 +1,7 @@
 # 中英文网站接入与维护
 
+**期刊年份已补齐：**旧数据中 J20–J29 共 10 篇缺年份，部分仍记为 Accepted。本轮逐篇按 DOI 核对出版社登记在 Crossref 的题名、作者及出版记录，补上年份、卷期和页码，并同步原 `journal_papers.json` 与展示年份。归档以正式卷期年份为准，首次网络发表日期单独保存在 `assets/content/publication-years.json` 中；不从 DOI 或作者稿文件名猜年份。例如 ERS 的 DOI 含 2023，但正式卷期为 2024。现有 72 篇均有展示年份，Proteus 按此前指定仍归 2027，保留录用及非公开状态。维护时同步完整发表信息与表单“发表年份”，已核对的来源记录应在出版信息进一步更新时一并更新。
+
 网站名称为 **iSys 实验室 / iSys Laboratory**，机构名称见 `assets/content/settings.json` 和 `assets/content/english.json`；简介及原站元数据也已同步。没有为 iSys 编造英文全称。
 
 新版继续用原 Gatsby 项目构建和发布。没有更换框架、删除英文资料、重设 Pages 或直接覆盖发布分支。
