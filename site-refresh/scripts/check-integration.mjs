@@ -29,6 +29,15 @@ assert.equal(data.papers.length,conference.length+journal.length);
 assert.equal(data.members.length,team.length);assert.equal(data.news.length,news.length);assert.equal(data.alumni.length,alumni.length);
 for(const key of ['papers','members','news','research'])assert.equal(new Set(data[key].map(r=>r.id)).size,data[key].length,`${key} 标识重复`);
 for(const row of [...conference,...journal])assert(data.papers.some(p=>p._source.paper_id===row.paper_id&&p.title===row.title.replace(/\*\*/g,'')));
+// 已核对出版记录的论文不能退回旧的 Accepted/缺年份状态。
+const publicationYears=await json(path.join(refreshRoot,'assets/content/publication-years.json'));
+for(const record of publicationYears.records){
+ const paper=data.papers.find(p=>p._source.paper_id===record.paperId);
+ assert(paper&&paper.year===record.year,record.paperId+' 出版年份需与已核验卷期一致');
+ assert.equal(paper.venue,record.publication.replace(/\*\*/g,''));
+ assert(!/^Accepted\b/.test(paper.venue),record.paperId+' 已发表论文不应继续标注 Accepted');
+ assert.equal(englishData.papers.find(p=>p.id===paper.id).year,record.year);
+}
 // 同名会议/期刊论文必须分别关联原论文，不能把会议 DOI 和配图误用于期刊。
 const c=data.papers.find(p=>p._source.paper_id==='C6'),j=data.papers.find(p=>p._source.paper_id==='J8');
 if(c&&j){assert.notEqual(c.id,j.id);assert.notEqual(c.image,j.image);assert.notEqual(c.paperUrl,j.paperUrl);}
@@ -153,6 +162,11 @@ if(process.argv.includes('--built')){
   assert(html.includes('data-publication-category="journal"'),route+' 缺少期刊论文分栏');
   assert(html.includes('data-publication-category="conference"'),route+' 缺少会议论文分栏');
   assert(html.indexOf('data-publication-category="conference"')<html.indexOf('data-publication-category="journal"'),route+' 会议应显示在期刊之前');
+  for(const record of publicationYears.records){
+   const paper=data.papers.find(p=>p._source.paper_id===record.paperId);
+   assert(html.includes(`id="${paper.id}" data-entry data-category="journal" data-year="${record.year}"`),route+' '+record.paperId+' 年份分组错误');
+  }
+  if(data.papers.every(p=>p.year))assert(!html.includes('未注明年份')&&!html.includes('Year not specified'),route+' 已有年份的条目不应显示未知年份');
  }
  console.log(`构建检查通过：${pages.length} 个中英文路由、所有原成员地址与双向语言切换、${localLinks} 个链接与资源引用（${checked.size} 个目标）；编辑器和内容源未发布。`);
 }

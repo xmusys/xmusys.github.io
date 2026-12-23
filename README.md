@@ -2,6 +2,8 @@
 
 厦门大学信息学院实验室网站。
 
+**期刊出版年份：**已按出版社登记的 DOI 元数据补全 J20–J29 十篇旧条目的年份、卷期和页码，移除已发表论文过时的 Accepted 记法。72 篇均有年份；Proteus 继续按实验室要求列入 2027。归档采用正式卷期年份，核对依据与 online/print 日期差异记录在 `site-refresh/assets/content/publication-years.json`。
+
 **论文展示更新：**会议论文在前、期刊论文在后，各类内按年份倒序。参考 MAC 论文页采用左侧论文原图、右侧作者—题名—出处—资源链接的排版，并适配手机。72 篇中已有 48 篇配置可核验的论文内图/表；另外 23 篇待作者提供可公开的材料，Proteus 按此前要求继续不公开稿件及配图。完整题名与原因见 [待补图清单](site-refresh/FIGURE_GAPS.md)，图片出处保存在 `site-refresh/assets/content/paper-figures.json`。
 
 ## 中文新版与维护

@@ -22,6 +22,7 @@ repo = Path(__file__).resolve().parents[2]
 sources = {kind: json.loads((repo/'src/assets/data/publications'/name).read_text(encoding='utf-8'))
            for kind, name in [('journal', 'journal_papers.json'), ('conference', 'conference_papers.json')]}
 display = json.loads((repo/'site-refresh/assets/content/display.json').read_text(encoding='utf-8'))['papers']
+publication_years = json.loads((repo/'site-refresh/assets/content/publication-years.json').read_text(encoding='utf-8'))['records']
 paper_count = sum(map(len, sources.values()))
 report = {'base': base, 'checks': [], 'errors': []}
 
@@ -64,6 +65,14 @@ with sync_playwright() as pw:
             assert 'Figure Table' not in page.locator('[data-collection]').inner_text()
             assert page.locator('.publication-category').count() == 2
             assert page.locator('.publication-category').first.get_attribute('id') == 'conference-papers'
+            for record in publication_years:
+                paper_id = display[record['paperId']].get('id', 'paper-'+record['paperId'].lower())
+                entry = page.locator('#'+paper_id)
+                assert entry.get_attribute('data-year') == str(record['year'])
+                assert entry.locator('.venue').inner_text() == record['publication'].replace('**', '')
+                assert entry.locator('xpath=..').locator('.publication-year-heading').inner_text() == str(record['year'])
+            assert page.locator('.publication-year-heading').filter(has_text='未注明年份').count() == 0
+            assert page.locator('.publication-year-heading').filter(has_text='Year not specified').count() == 0
             for kind, rows in sources.items():
                 group = page.locator(f'#{kind}-papers')
                 assert group.locator('.publication').count() == len(rows)
