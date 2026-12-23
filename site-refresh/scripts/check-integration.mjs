@@ -48,6 +48,12 @@ for(const figure of figureManifest.figures){
  const paper=data.papers.find(p=>p.id===figure.paperId);
  assert(paper&&paper.image===figure.image,'配图来源需匹配现有论文 ID');
  assert.equal(paper.imageSourceUrl,figure.sourceUrl,'论文图源链接需对应来源记录');
+ if(figure.permission?.status==='confirmed-for-lab-website'){
+  assert.equal(paper.imagePermission?.status,figure.permission.status);
+  assert.equal(paper.imageCredit,figure.imageCredit);
+  assert.equal(paper.imageSourcePageUrl,figure.sourcePageUrl);
+  assert.equal(englishData.papers.find(p=>p.id===paper.id).imageCaption,paper.imageCaptionEn,'英文图注应保留署名及版权信息');
+ }
  await access(path.join(refreshRoot,figure.image));
 }
 
@@ -154,7 +160,8 @@ if(process.argv.includes('--built')){
    assert.deepEqual(actual,expected,route+' 必须包含该成员参与的全部论文，不限第一作者');
   }
  }
- for(const forbidden of ['editor','content','scripts','.work'])await assert.rejects(access(path.join(publicRoot,'academic',forbidden)));
+ for(const forbidden of ['editor','content','scripts','.work','temp_r'])await assert.rejects(access(path.join(publicRoot,'academic',forbidden)));
+ await assert.rejects(access(path.join(publicRoot,'site-refresh','temp_r')));
  const sitemapIndex=await readFile(path.join(publicRoot,'sitemap-index.xml'),'utf8');assert(sitemapIndex.includes('sitemap-0.xml'));
  const sitemap=await readFile(path.join(publicRoot,'sitemap-0.xml'),'utf8');assert(sitemap.includes('/publications-zh/'));assert(sitemap.includes('/en/'));
  for(const route of ['/publications/','/publications-zh/']){

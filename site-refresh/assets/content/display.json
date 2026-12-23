@@ -42,15 +42,28 @@
       "id": "paper-3",
       "venueShort": "FAST'27",
       "year": 2027,
-      "paperUrl": null,
+      "paperUrl": "https://www.usenix.org/conference/fast27/presentation/wu-ronglong",
       "resourceLinks": [],
       "homepage": true,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
-      "pdfUrl": null,
+      "image": "assets/images/papers/paper-c40.webp",
+      "pdfUrl": "https://www.usenix.org/system/files/conference/fast27/fast27spring_prepub-wu.pdf",
       "arxivUrl": null,
-      "sourceTitle": "GEM: GPU Erasure-Coded Memory for Fast Training Recovery"
+      "sourceTitle": "GEM: GPU Erasure-Coded Memory for Fast Training Recovery",
+      "imageFigure": "7",
+      "imagePage": 5,
+      "imageCaption": "Figure 7 · GEM 概览 · Ronglong Wu et al. · FAST ’27 预出版稿",
+      "imageCaptionEn": "Figure 7 · GEM overview · Ronglong Wu et al. · FAST ’27 prepublication",
+      "imageAlt": "Figure 7 · GEM 概览 · Ronglong Wu et al. · FAST ’27 预出版稿",
+      "imageSourceUrl": "https://www.usenix.org/system/files/conference/fast27/fast27spring_prepub-wu.pdf",
+      "imageSourcePageUrl": "https://www.usenix.org/system/files/conference/fast27/fast27spring_prepub-wu.pdf#page=5",
+      "imageCredit": "Ronglong Wu et al., GEM, FAST 2027 prepublication.",
+      "imagePermission": {
+        "status": "confirmed-for-lab-website",
+        "basis": "Lab maintainer explicitly confirmed public display of this exact figure.",
+        "scope": "Single named figure on the lab official website; no full manuscript upload."
+      }
     },
     "C39": {
       "id": "paper-4",
@@ -447,8 +460,8 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
-      "pdfUrl": null,
+      "image": "assets/images/papers/paper-c22.webp",
+      "pdfUrl": "https://ranger.uta.edu/~jiang/publication/Conferences/2021/CAGC_IPDPS2021.pdf",
       "arxivUrl": null,
       "doi": "10.1109/ipdps49936.2021.00025",
       "linkVerification": {
@@ -457,7 +470,20 @@
         "matchedTitle": "CAGC: A Content-aware Garbage Collection Scheme for Ultra-Low Latency Flash-based SSDs",
         "authorMatch": true
       },
-      "sourceTitle": "CAGC: A Content-aware Garbage Collection Scheme for Ultra-Low Latency Flash-based SSDs."
+      "sourceTitle": "CAGC: A Content-aware Garbage Collection Scheme for Ultra-Low Latency Flash-based SSDs.",
+      "imageFigure": "4",
+      "imagePage": 4,
+      "imageCaption": "Figure 4 · CAGC 系统架构 · © 2021 IEEE",
+      "imageCaptionEn": "Figure 4 · CAGC system architecture · © 2021 IEEE",
+      "imageAlt": "Figure 4 · CAGC 系统架构 · © 2021 IEEE",
+      "imageSourceUrl": "https://ranger.uta.edu/~jiang/publication/Conferences/2021/CAGC_IPDPS2021.pdf",
+      "imageSourcePageUrl": "https://ranger.uta.edu/~jiang/publication/Conferences/2021/CAGC_IPDPS2021.pdf#page=4",
+      "imageCredit": "Suzhen Wu et al., IPDPS 2021. © 2021 IEEE.",
+      "imagePermission": {
+        "status": "confirmed-for-lab-website",
+        "basis": "Lab maintainer explicitly confirmed public display of this exact figure.",
+        "scope": "Single named figure on the lab official website; no full manuscript upload."
+      }
     },
     "C21": {
       "id": "paper-22",
@@ -1220,8 +1246,8 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
-      "pdfUrl": null,
+      "image": "assets/images/papers/paper-j19.webp",
+      "pdfUrl": "https://ukulililixl.github.io/_pages/files/tc23rackcu.pdf",
       "arxivUrl": null,
       "doi": "10.1109/tc.2023.3234215",
       "linkVerification": {
@@ -1230,7 +1256,20 @@
         "matchedTitle": "Optimal Rack-Coordinated Updates in Erasure-Coded Data Centers: Design and Analysis",
         "authorMatch": true
       },
-      "sourceTitle": "Optimal Rack-Coordinated Updates in Erasure-Coded Data Centers: Design and Analysis."
+      "sourceTitle": "Optimal Rack-Coordinated Updates in Erasure-Coded Data Centers: Design and Analysis.",
+      "imageFigure": "4",
+      "imagePage": 6,
+      "imageCaption": "Figure 4 · RackCU 更新示例 · © 2023 IEEE",
+      "imageCaptionEn": "Figure 4 · RackCU update example · © 2023 IEEE",
+      "imageAlt": "Figure 4 · RackCU 更新示例 · © 2023 IEEE",
+      "imageSourceUrl": "https://ukulililixl.github.io/_pages/files/tc23rackcu.pdf",
+      "imageSourcePageUrl": "https://ukulililixl.github.io/_pages/files/tc23rackcu.pdf#page=6",
+      "imageCredit": "Guowen Gong et al., IEEE Transactions on Computers 72(7), 2023. © 2023 IEEE.",
+      "imagePermission": {
+        "status": "confirmed-for-lab-website",
+        "basis": "Lab maintainer explicitly confirmed public display of this exact figure.",
+        "scope": "Single named figure on the lab official website; no full manuscript upload."
+      }
     },
     "J18": {
       "id": "paper-54",
