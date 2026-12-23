@@ -2,9 +2,11 @@
 
 厦门大学信息学院实验室网站。
 
+**继续补图：**从共同作者公开完整稿直接裁取 C34 ChameleonEC Figure 7（PDF 第 5 页）；从 SC26 官方 Chisa 报告第 20 页提取作者明确标为 paper Fig. 12 的原嵌入图片。真实配图现在为 **53/72**（会议 32、期刊 21），旧图不覆盖、布局不变、Proteus 不公开。下方 51/72 为上一轮统计。非 2027 年尚有 17 篇缺图，见 [待补清单](site-refresh/FIGURE_GAPS.md)。
+
 **期刊出版年份：**已按出版社登记的 DOI 元数据补全 J20–J29 十篇旧条目的年份、卷期和页码，移除已发表论文过时的 Accepted 记法。72 篇均有年份；Proteus 继续按实验室要求列入 2027。归档采用正式卷期年份，核对依据与 online/print 日期差异记录在 `site-refresh/assets/content/publication-years.json`。
 
-**论文展示更新：**会议论文在前、期刊论文在后，各类内按年份倒序。参考 MAC 论文页采用左侧论文原图、右侧作者—题名—出处—资源链接的排版，并适配手机。72 篇中已有 51 篇配置可核验的论文内图/表（会议 30、期刊 21）；本轮在实验室明确确认公开展示权限后接入 C22 Figure 4、C40 Figure 7、J19 Figure 4，保留图号、出处和署名，原有 48 张真实图不变。另外 20 篇仍需材料，Proteus 继续不公开稿件及配图。完整题名与原因见 [待补图清单](site-refresh/FIGURE_GAPS.md)，图片出处保存在 `site-refresh/assets/content/paper-figures.json`。临时附件目录 `site-refresh/temp_r/` 已忽略，不提交。
+**论文展示更新：**会议论文在前、期刊论文在后，各类内按年份倒序。参考 MAC 论文页采用左侧论文原图、右侧作者—题名—出处—资源链接的排版，并适配手机。72 篇中已有 53 篇配置可核验的论文内图/表（会议 32、期刊 21）。保留图号、出处与署名，原有真实图不覆盖。非 2027 年尚有 17 篇需要可读取原文；2027 年 C42 暂不补图，Proteus 继续不公开。完整题名与原因见 [待补图清单](site-refresh/FIGURE_GAPS.md)，图片出处保存在 `site-refresh/assets/content/paper-figures.json`。临时附件目录 `site-refresh/temp_r/` 已忽略，不提交。
 
 ## 中文新版与维护
 

@@ -1,6 +1,6 @@
 # 仍需论文内代表图的条目
 
-目前 72 篇论文中 51 篇已实际配置真实配图（会议 30、期刊 21）。下面列出仍未配置的 20 篇，另有 Proteus 按实验室原要求保持不公开。待授权图、备选图、演示稿和访问验证页不计入已发布数量。
+目前 72 篇论文中 53 篇已实际配置真实配图（会议 32、期刊 21）。目标是补齐全部非 2027 年论文，尚有 17 篇待补；另有 2027 年的 C42 和保持非公开的 Proteus 未配图。备选图、实验复现图和访问验证页不计入论文原图数量。
 
 可以只提供一张允许在官网公开的系统架构图、流程图或代表性结果图，不必公开整篇论文。图需对应下面的准确题名；会议版与期刊版请分别提供。
 
@@ -8,18 +8,20 @@
 
 本轮已完成：实验室明确确认三张指定主图可在官网展示后，接入 C22（CAGC，Figure 4，PDF 第 4 页）、C40（GEM，Figure 7，PDF 第 5 页，FAST 2027 预出版稿）与 J19（RackCU 期刊版，Figure 4，PDF 第 6 页）。原 ID、准确题名、会议/期刊版本及图像哈希已核对，保留图号、出处和版权/作者署名。原有 48 张真实图未覆盖；临时附件及私有审阅记录仍在 Git 忽略目录，完整 PDF 不上传。
 
-## 会议论文：12 篇
+本轮新增 C34（ChameleonEC）Figure 7：从共同作者公开的完整 HPCA 2025 稿 `ChameleonEC-AE/chameleonec-ae.pdf` 第 5 页直接裁图，核对准确题名、作者与原图注，保留作者署名。
+
+另新增 C41（Chisa）原文 Figure 12：SC26 官方报告第 20 页明确写有“paper Fig. 12”，直接提取该页嵌入图并核对题名和作者，没有重新生成实验数据或图。
+
+## 会议论文：10 篇（其中 C42 为 2027 年，暂不要求补图）
 
 | 原 ID | 完整题名 | 本轮未取得图源的原因 |
 | --- | --- | --- |
 | C42 | LogCache: TTL-Aware Log-Structured Caching for Small Key-Value Objects. | 未找到公开全文；相关公开仓库 README 的论文链接实际返回 404。 |
-| C41 | Chisa: Dynamic Logical Way Partitioning for Efficient Caching in Sparse Accelerators. | 官方会议页与演示稿链接可访问；PPTX 不是已核验的论文原图，未采用。仍需论文图及展示许可。 |
 | C39 | Breaking Barriers in Atomic Scaling: A Hardware-Software-Collaborated Framework to Deconstruct RDMA Atomic. | 全文请求返回 418；没有使用访问验证页或其他论文的图。 |
 | C38 | Pulse: Fine-Grained Hierarchical Hashing Index for Disaggregated Memory. | 全文请求返回 418；没有使用访问验证页或其他论文的图。 |
 | C37 | Predicting DRAM Failures at Scale: A Two-Stage Approach for Heterogeneous Systems. | 全文请求返回 418；没有使用访问验证页或其他论文的图。 |
 | C36 | MetoHash: A Memory-Efficient and Traffic-Optimized Hashing Index on Hybrid PMem-DRAM Memories. | 全文请求返回 403；没有使用访问验证页或其他论文的图。 |
 | C35 | AC-Cache: A Memory-Efficient Caching System for Small Objects via Exploiting Access Correlations. | 全文请求返回 403；没有使用访问验证页或其他论文的图。 |
-| C34 | ChameleonEC: Exploiting Tunability of Erasure Coding for Low-Interference Repair. | 全文请求返回 418；没有使用访问验证页或其他论文的图。 公开代码仓库没有可确认的论文全文。 |
 | C31 | ZUFS: Enhancing Stability and Endurance in Mobile Devices with Integrated Zoned Namespaces in Universal Flash Storage. | 全文请求返回 418；没有使用访问验证页或其他论文的图。 |
 | C30 | Mitigating Write Disturbance in Non-Volatile Memory via Coupling Machine Learning with Out-of-Place Updates. | 全文请求返回 418；没有使用访问验证页或其他论文的图。 |
 | C29 | CCFlash: A Correlation-Aware Compression Approach in Flash Memory. | 全文请求返回 403；没有使用访问验证页或其他论文的图。 |

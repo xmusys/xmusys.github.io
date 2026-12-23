@@ -48,7 +48,7 @@ for(const figure of figureManifest.figures){
  const paper=data.papers.find(p=>p.id===figure.paperId);
  assert(paper&&paper.image===figure.image,'配图来源需匹配现有论文 ID');
  assert.equal(paper.imageSourceUrl,figure.sourceUrl,'论文图源链接需对应来源记录');
- if(figure.permission?.status==='confirmed-for-lab-website'){
+ if(['confirmed-for-lab-website','lab-authorized-public-website'].includes(figure.permission?.status)){
   assert.equal(paper.imagePermission?.status,figure.permission.status);
   assert.equal(paper.imageCredit,figure.imageCredit);
   assert.equal(paper.imageSourcePageUrl,figure.sourcePageUrl);

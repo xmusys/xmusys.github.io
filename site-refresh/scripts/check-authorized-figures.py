@@ -23,9 +23,9 @@ display = json.loads((repo/'site-refresh/assets/content/display.json').read_text
 manifest = json.loads((repo/'site-refresh/assets/content/paper-figures.json').read_text(encoding='utf-8'))['figures']
 sources = [row for name in ['conference_papers.json', 'journal_papers.json']
            for row in json.loads((repo/'src/assets/data/publications'/name).read_text(encoding='utf-8'))]
-figures = [row for row in manifest if row.get('sourcePaperId') in ['C22', 'C40', 'J19']]
-assert len(figures) == 3
-assert all(row['permission']['status'] == 'confirmed-for-lab-website' for row in figures)
+figures = [row for row in manifest if row.get('sourcePaperId') in ['C22', 'C34', 'C40', 'C41', 'J19']]
+assert len(figures) == 5
+assert all(row['permission']['status'] in ['confirmed-for-lab-website', 'lab-authorized-public-website'] for row in figures)
 image_count = sum(bool(display.get(row['paper_id'], {}).get('image')) for row in sources)
 report = {'base': args.base, 'papers': len(sources), 'realFigures': image_count, 'checks': [], 'errors': []}
 
@@ -65,10 +65,17 @@ with sync_playwright() as pw:
                 assert entry.locator('figcaption').inner_text() == caption
                 assert f"Figure {figure['figure']}" in caption
                 assert entry.locator('.paper-visual a').get_attribute('data-source') == figure['sourcePageUrl']
-                assert entry.locator('.publication-links a').filter(has_text='PDF').get_attribute('href') == figure['sourceUrl']
+                if figure.get('sourceType') == 'official-presentation-paper-figure':
+                    assert entry.locator('.publication-links a').filter(has_text='PDF').count() == 0
+                else:
+                    assert entry.locator('.publication-links a').filter(has_text='PDF').get_attribute('href') == figure['sourceUrl']
                 if source_id == 'C40':
                     assert 'Ronglong Wu et al.' in caption
                     assert ('prepublication' if language == 'en' else '预出版稿') in caption
+                elif source_id == 'C34':
+                    assert 'Yuhui Cai et al.' in caption and 'HPCA 2025' in caption
+                elif source_id == 'C41':
+                    assert 'Jiahao Lu et al.' in caption and 'SC26' in caption
                 else:
                     assert ('© 2021 IEEE' if source_id == 'C22' else '© 2023 IEEE') in caption
                 dimensions = page.evaluate('''() => ({width:document.documentElement.scrollWidth,
@@ -95,4 +102,4 @@ with sync_playwright() as pw:
     browser.close()
 (args.output/'report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
 assert not report['errors'], report['errors']
-print(f'{image_count}/{len(sources)} real figures; all three approved images passed; Proteus private.', flush=True)
+print(f'{image_count}/{len(sources)} real figures; all five available figures passed; Proteus private.', flush=True)
