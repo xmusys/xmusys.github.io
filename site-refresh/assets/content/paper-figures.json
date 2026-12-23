@@ -1193,6 +1193,114 @@
         "reviewed": true
       },
       "cropReviewed": true
+    },
+    {
+      "paperId": "paper-3",
+      "sourcePaperId": "C40",
+      "paperTitle": "GEM: GPU Erasure-Coded Memory for Fast Training Recovery",
+      "sourceFile": "fast27spring_prepub-wu.pdf",
+      "sourceUrl": "https://www.usenix.org/system/files/conference/fast27/fast27spring_prepub-wu.pdf",
+      "sourcePageUrl": "https://www.usenix.org/system/files/conference/fast27/fast27spring_prepub-wu.pdf#page=5",
+      "pdfSha256": "c3044e5728f20136dd85d100d85930c6e256f50f56e490d8c6ee8b0e5d052c7a",
+      "page": 5,
+      "figure": "7",
+      "originalCaption": "Figure 7: Overview of GEM (§4.1). GEM ensures GPU memory reliability by using an EC-based mechanism (GemEC) to protect parameters and optimizer states, while employing retry (GemRetry) to recover the remaining data.",
+      "crop": [
+        315,
+        68,
+        562,
+        211
+      ],
+      "image": "assets/images/papers/paper-c40.webp",
+      "sourceImageSha256": "b442769d131b4644c71bb1bb64987ea9418972dd1fc04dc9e206e9f07a456be4",
+      "imageSha256": "c1c75986846f3d663dd612a809bcd6e986e1701592942e4b5c9724e5464dbe59",
+      "imageCaption": "Figure 7 · GEM 概览 · Ronglong Wu et al. · FAST ’27 预出版稿",
+      "imageCredit": "Ronglong Wu et al., GEM, FAST 2027 prepublication.",
+      "permission": {
+        "status": "confirmed-for-lab-website",
+        "basis": "Lab maintainer explicitly confirmed public display of this exact figure.",
+        "scope": "Single named figure on the lab official website; no full manuscript upload."
+      },
+      "version": "conference",
+      "identityCheck": {
+        "exactSourceIdAndTitleMatch": true,
+        "versionMatch": true,
+        "firstPageAuthorMatch": true,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-21",
+      "sourcePaperId": "C22",
+      "paperTitle": "CAGC: A Content-aware Garbage Collection Scheme for Ultra-Low Latency Flash-based SSDs.",
+      "sourceFile": "CAGC_IPDPS2021.pdf",
+      "sourceUrl": "https://ranger.uta.edu/~jiang/publication/Conferences/2021/CAGC_IPDPS2021.pdf",
+      "sourcePageUrl": "https://ranger.uta.edu/~jiang/publication/Conferences/2021/CAGC_IPDPS2021.pdf#page=4",
+      "pdfSha256": "4aff768c6cadc9b464a33c753466e4d26ab2662e785306fea6fd33d42f99d48d",
+      "page": 4,
+      "figure": "4",
+      "originalCaption": "Fig. 4. Systems architecture of CAGC.",
+      "crop": [
+        84,
+        70,
+        271,
+        250
+      ],
+      "image": "assets/images/papers/paper-c22.webp",
+      "sourceImageSha256": "dad4e686e56c47e7124a70cef595d20e392e0f43f74ac7e1282f645392128768",
+      "imageSha256": "6b3c823744266be61e3e017bc9382b6eb3a5d905552c6bfc3e049637525ec8fd",
+      "imageCaption": "Figure 4 · CAGC 系统架构 · © 2021 IEEE",
+      "imageCredit": "Suzhen Wu et al., IPDPS 2021. © 2021 IEEE.",
+      "permission": {
+        "status": "confirmed-for-lab-website",
+        "basis": "Lab maintainer explicitly confirmed public display of this exact figure.",
+        "scope": "Single named figure on the lab official website; no full manuscript upload."
+      },
+      "version": "conference",
+      "identityCheck": {
+        "exactSourceIdAndTitleMatch": true,
+        "versionMatch": true,
+        "firstPageAuthorMatch": true,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-53",
+      "sourcePaperId": "J19",
+      "paperTitle": "Optimal Rack-Coordinated Updates in Erasure-Coded Data Centers: Design and Analysis.",
+      "sourceFile": "tc23rackcu.pdf",
+      "sourceUrl": "https://ukulililixl.github.io/_pages/files/tc23rackcu.pdf",
+      "sourcePageUrl": "https://ukulililixl.github.io/_pages/files/tc23rackcu.pdf#page=6",
+      "pdfSha256": "266643871072b51f70a1c2bd03f3234c782dfd45e2d98e9b5b5eec82dc4e74c4",
+      "page": 6,
+      "figure": "4",
+      "originalCaption": "Fig. 4. Example of RackCU, which only needs to transmit eight chunks for the parity update.",
+      "crop": [
+        40,
+        443,
+        295,
+        608
+      ],
+      "image": "assets/images/papers/paper-j19.webp",
+      "sourceImageSha256": "d51a3892944f679170397bf6f507a36ef2bfa1b9a2157444750b88079427f8e6",
+      "imageSha256": "3a43690b1caefeda5383f02da3b48205cb637484cb53186ab008d58da2351532",
+      "imageCaption": "Figure 4 · RackCU 更新示例 · © 2023 IEEE",
+      "imageCredit": "Guowen Gong et al., IEEE Transactions on Computers 72(7), 2023. © 2023 IEEE.",
+      "permission": {
+        "status": "confirmed-for-lab-website",
+        "basis": "Lab maintainer explicitly confirmed public display of this exact figure.",
+        "scope": "Single named figure on the lab official website; no full manuscript upload."
+      },
+      "version": "journal",
+      "identityCheck": {
+        "exactSourceIdAndTitleMatch": true,
+        "versionMatch": true,
+        "firstPageAuthorMatch": true,
+        "reviewed": true
+      },
+      "cropReviewed": true
     }
   ]
 }
