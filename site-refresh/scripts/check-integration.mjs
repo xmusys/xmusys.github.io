@@ -32,6 +32,15 @@ for(const row of [...conference,...journal])assert(data.papers.some(p=>p._source
 // 同名会议/期刊论文必须分别关联原论文，不能把会议 DOI 和配图误用于期刊。
 const c=data.papers.find(p=>p._source.paper_id==='C6'),j=data.papers.find(p=>p._source.paper_id==='J8');
 if(c&&j){assert.notEqual(c.id,j.id);assert.notEqual(c.image,j.image);assert.notEqual(c.paperUrl,j.paperUrl);}
+const figureManifest=await json(path.join(refreshRoot,'assets/content/paper-figures.json'));
+assert.equal(figureManifest.figures.length,data.papers.filter(p=>p.image).length,'每张论文配图需保留对应的来源记录');
+assert.equal(new Set(figureManifest.figures.map(f=>f.paperId)).size,figureManifest.figures.length,'配图来源不得重复关联同一论文');
+for(const figure of figureManifest.figures){
+ const paper=data.papers.find(p=>p.id===figure.paperId);
+ assert(paper&&paper.image===figure.image,'配图来源需匹配现有论文 ID');
+ assert.equal(paper.imageSourceUrl,figure.sourceUrl,'论文图源链接需对应来源记录');
+ await access(path.join(refreshRoot,figure.image));
+}
 
 const sandbox=path.join(refreshRoot,'.work','bridge-test-'+crypto.randomBytes(5).toString('hex'));
 await mkdir(path.join(sandbox,'site-refresh/scripts'),{recursive:true});
@@ -143,7 +152,7 @@ if(process.argv.includes('--built')){
   const html=await readFile(routeFile(route),'utf8');
   assert(html.includes('data-publication-category="journal"'),route+' 缺少期刊论文分栏');
   assert(html.includes('data-publication-category="conference"'),route+' 缺少会议论文分栏');
-  assert(html.indexOf('data-publication-category="journal"')<html.indexOf('data-publication-category="conference"'),route+' 期刊应显示在会议之前');
+  assert(html.indexOf('data-publication-category="conference"')<html.indexOf('data-publication-category="journal"'),route+' 会议应显示在期刊之前');
  }
  console.log(`构建检查通过：${pages.length} 个中英文路由、所有原成员地址与双向语言切换、${localLinks} 个链接与资源引用（${checked.size} 个目标）；编辑器和内容源未发布。`);
 }

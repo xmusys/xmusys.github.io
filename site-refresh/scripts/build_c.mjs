@@ -70,7 +70,7 @@ function paper(p, titleTag='h3') {
   const links=[resource(p.pdfUrl,'PDF 全文'),resource(p.arxivUrl,'arXiv'),resource(p.paperUrl,'出版页面 / DOI'),resource(p.codeUrl,'代码')].filter(Boolean);
   if(!p.pdfUrl&&!p.arxivUrl&&p.fullTextStatus!=='not-public')links.push(external('https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term='+encodeURIComponent(p.title)+'&terms-0-field=title','按题名检索 arXiv'));
   const visual=p.image?`<figure class="paper-visual"><a href="../${e(p.image)}" target="_blank" rel="noopener" data-figure data-caption="${e(p.imageCaption||'论文代表图')}" data-figure-title="${e(p.title)}"${p.imageSourceUrl?` data-source="${e(paperHref(p.imageSourceUrl))}"`:''}><img src="../${e(p.image)}" alt="${e(p.imageAlt||p.imageCaption||p.title+'中的代表图')}" width="700" height="440" loading="lazy"><span class="figure-expand" aria-hidden="true">查看原图 ↗</span></a><figcaption>${e(p.imageCaption||'论文代表图')}</figcaption></figure>`:`<div class="paper-visual paper-visual-empty" aria-label="该论文暂未提供代表图"><span class="empty-figure-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>暂无公开配图</span></div>`;
-  return `<article class="publication" id="${e(p.id)}" data-entry data-category="${p.category==='Conference Papers'?'conference':'journal'}" data-year="${e(yearOf(p))}">${visual}<div class="paper-copy"><${titleTag} class="paper-title">${title}</${titleTag}><p class="authors">${e(p.authors)}</p><p class="venue">${e(p.venue)}</p><div class="publication-links">${links.join('')}${p.bibtex?`<details><summary>BibTeX</summary><pre>${e(p.bibtex)}</pre></details>`:''}</div>${!p.pdfUrl&&!p.arxivUrl&&!p.paperUrl?`<p class="link-pending">${p.fullTextStatus==='not-public'?'全文暂未公开。':'暂无公开全文链接，可尝试搜索论文题名。'}</p>`:''}</div></article>`;
+  return `<article class="publication" id="${e(p.id)}" data-entry data-category="${p.category==='Conference Papers'?'conference':'journal'}" data-year="${e(yearOf(p))}">${visual}<div class="paper-copy"><p class="authors">${e(p.authors)}</p><${titleTag} class="paper-title">${title}</${titleTag}><p class="venue">${e(p.venue)}</p><div class="publication-links">${links.join('')}${p.bibtex?`<details><summary>BibTeX</summary><pre>${e(p.bibtex)}</pre></details>`:''}</div>${!p.pdfUrl&&!p.arxivUrl&&!p.paperUrl?`<p class="link-pending">${p.fullTextStatus==='not-public'?'全文暂未公开。':'暂无公开全文链接，可尝试搜索论文题名。'}</p>`:''}</div></article>`;
 }
 
 function filters(kind, years, categories) {
@@ -79,7 +79,7 @@ function filters(kind, years, categories) {
 
 function publications() {
   const years = [...new Set(d.papers.map(yearOf))].sort((a,b)=>a===b?0:a==='accepted'?-1:b==='accepted'?1:a==='未注明年份'?1:b==='未注明年份'?-1:Number(b)-Number(a));
-  const categories=[['journal','期刊论文','Journal Papers'],['conference','会议论文','Conference Papers']];
+  const categories=[['conference','会议论文','Conference Papers'],['journal','期刊论文','Journal Papers']];
   const categorySections=categories.map(([id,zh,en])=>{
     const items=d.papers.filter(p=>(p.category==='Journal Papers'?'journal':'conference')===id);
     const categoryYears=years.filter(year=>items.some(p=>yearOf(p)===year));

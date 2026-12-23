@@ -1,6 +1,6 @@
 {
-  "checkedOn": "2026-12-15",
-  "note": "论文内真实插图，保留原始比例与内容；公开作者稿/USENIX PDF，题名作者及图号经检查。原创方向图不混入论文配图。",
+  "checkedOn": "2026-12-23",
+  "note": "截图与原图均从作者公开的论文 PDF 中按图号和原始裁切框提取；核对论文题名、作者、图注及来源。原创研究方向概念图不混入论文配图。",
   "figures": [
     {
       "paperId": "paper-25",
@@ -910,6 +910,286 @@
       "identityCheck": {
         "firstPageAuthorMatch": true,
         "normalizedTitleLongestMatch": 1.0,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-23",
+      "sourcePaperId": "C20",
+      "paperTitle": "EAD: a Collision-free and High Performance ECC assisted Deduplication Scheme for Flash Storage.",
+      "sourceFile": "ead-iccd20.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/ead-iccd20.pdf",
+      "pdfSha256": "66a9d7f71a76b152697576de321e5b3a437e13b6ed1b7c5c479751d760731c71",
+      "page": 4,
+      "figure": "3",
+      "originalCaption": "Fig. 3. The system architectural overview of EaD.",
+      "crop": [
+        70,
+        48,
+        276,
+        168
+      ],
+      "image": "assets/images/papers/paper-c20.webp",
+      "imageCaption": "Figure 3 · EaD 去重系统架构",
+      "imageAlt": "EaD 去重系统架构，摘自该论文 Figure 3",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleSimilarity": 0.885,
+        "titleVariantManuallyReviewed": true,
+        "manualFirstPageReview": false,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-61",
+      "sourcePaperId": "J11",
+      "paperTitle": "Encoding-Aware Data Placement for Efficient Reads in XOR-Coded Storage Systems: Algorithms and Evaluation.",
+      "sourceFile": "edp-tpds18.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/edp-tpds18.pdf",
+      "pdfSha256": "ab44de8db9e04c9a06eafaeb3c443f2f7504ae54cf6c63bd66b482e34dfef091",
+      "page": 2,
+      "figure": "1",
+      "originalCaption": "Fig. 1. Element layout of HDP Code under horizontal data placement.",
+      "crop": [
+        26,
+        37,
+        278,
+        185
+      ],
+      "image": "assets/images/papers/paper-j11.webp",
+      "imageCaption": "Figure 1 · HDP 编码的数据放置布局",
+      "imageAlt": "HDP 编码的数据放置布局，摘自该论文 Figure 1",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleSimilarity": 0.957,
+        "titleVariantManuallyReviewed": true,
+        "manualFirstPageReview": false,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-70",
+      "sourcePaperId": "J2",
+      "paperTitle": "Survey on the Research and Development of Searchable Encryption Schemes.",
+      "sourceFile": "se-jos14.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/se-jos14.pdf",
+      "pdfSha256": "3179dfe9f9eb8fd5fb88d42b9a6faa57c64f6ff972e4bc52351722bb06086b25",
+      "page": 3,
+      "figure": "1",
+      "originalCaption": "Fig.1 Research of SE schemes",
+      "crop": [
+        174,
+        400,
+        421,
+        632
+      ],
+      "image": "assets/images/papers/paper-j2.webp",
+      "imageCaption": "Figure 1 · 可搜索加密研究分类",
+      "imageAlt": "可搜索加密研究分类，摘自该论文 Figure 1",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleSimilarity": 1.0,
+        "titleVariantManuallyReviewed": true,
+        "manualFirstPageReview": false,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-67",
+      "sourcePaperId": "J5",
+      "paperTitle": "HV Code: An All-Around MDS Code for RAID-6 Storage Systems.",
+      "sourceFile": "j5-public.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/hv-tpds16.pdf",
+      "pdfSha256": "b952eb20cad174fb7434e34604834477ce2019d188469191d6fd093a800cc112",
+      "page": 2,
+      "figure": "1",
+      "originalCaption": "Fig. 1. The layout of RDP code with p + 1 disks (p = 5).",
+      "crop": [
+        286,
+        38,
+        542,
+        151
+      ],
+      "image": "assets/images/papers/paper-j5.webp",
+      "imageCaption": "Figure 1 · RDP 编码布局",
+      "imageAlt": "RDP 编码布局，摘自该论文 Figure 1",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleSimilarity": 1.0,
+        "titleVariantManuallyReviewed": true,
+        "manualFirstPageReview": false,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-71",
+      "sourcePaperId": "J1",
+      "paperTitle": "Research on the New Non-Volatile Storage.",
+      "sourceFile": "nvs-jcrd14.pdf",
+      "sourceUrl": "https://shenzr.github.io/publications/nvs-jcrd14.pdf",
+      "pdfSha256": "a6d8e7bd09b21c3ff82e6d252ff25ce72ef842590dc5c51ebe5380f1726d0c9e",
+      "page": 3,
+      "figure": "Table 1",
+      "originalCaption": "Table 1 Characteristics Comparison of Many Storage Devices",
+      "crop": [
+        11,
+        345,
+        490,
+        590
+      ],
+      "image": "assets/images/papers/paper-j1.webp",
+      "imageCaption": "Table 1 · 常见存储器件特性对比（论文表 1）",
+      "imageAlt": "常见存储器件特性对比（论文表 1），摘自该论文 Table 1",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleSimilarity": 0.258,
+        "titleVariantManuallyReviewed": true,
+        "manualFirstPageReview": true,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-24",
+      "sourcePaperId": "C19",
+      "paperTitle": "Enabling I/O-Efficient Redundancy Transitioning in Erasure-Coded KV Stores via Elastic Reed-Solomon Codes.",
+      "sourceFile": "srds20.pdf",
+      "sourceUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/srds20.pdf",
+      "pdfSha256": "5fd3d165059e3fb8da03c482b2ec4d315f2ddba579c6d477ffcc4c0a78b5d4e7",
+      "page": 7,
+      "figure": "5",
+      "originalCaption": "Fig. 5. Architecture of the ERS KV store prototype.",
+      "crop": [
+        60,
+        43,
+        288,
+        92
+      ],
+      "image": "assets/images/papers/paper-c19.webp",
+      "imageCaption": "Figure 5 · ERS 键值存储原型架构",
+      "imageAlt": "ERS 键值存储原型架构，摘自该论文 Figure 5",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleSimilarity": 1.0,
+        "titleVariantManuallyReviewed": true,
+        "manualFirstPageReview": false,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-52",
+      "sourcePaperId": "J20",
+      "paperTitle": "Elastic Reed-Solomon Codes for Efficient Redundancy Transitioning in Distributed Key-Value Stores.",
+      "sourceFile": "ton23ers.pdf",
+      "sourceUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/ton23ers.pdf",
+      "pdfSha256": "8dd0626266ef5220f342e3ef157174a62cb01ac5c5262da38f8f193db4caa27d",
+      "page": 9,
+      "figure": "6",
+      "originalCaption": "Figure 6. Architecture of the distributed KV store prototype for ERS.",
+      "crop": [
+        312,
+        40,
+        565,
+        84
+      ],
+      "image": "assets/images/papers/paper-j20.webp",
+      "imageCaption": "Figure 6 · ERS 分布式键值存储架构",
+      "imageAlt": "ERS 分布式键值存储架构，摘自该论文 Figure 6",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleSimilarity": 1.0,
+        "titleVariantManuallyReviewed": true,
+        "manualFirstPageReview": false,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-54",
+      "sourcePaperId": "J18",
+      "paperTitle": "StreamDFP: A General Stream Mining Framework for Adaptive Disk Failure Prediction.",
+      "sourceFile": "tc22streamdfp.pdf",
+      "sourceUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/tc22streamdfp.pdf",
+      "pdfSha256": "1e36b944613956698c028dd3b81d5fa339e1a08257ea97c477995df83d36b06e",
+      "page": 6,
+      "figure": "3",
+      "originalCaption": "Fig. 3: Architecture of STREAMDFP.",
+      "crop": [
+        48,
+        38,
+        292,
+        133
+      ],
+      "image": "assets/images/papers/paper-j18.webp",
+      "imageCaption": "Figure 3 · StreamDFP 磁盘故障预测框架",
+      "imageAlt": "StreamDFP 磁盘故障预测框架，摘自该论文 Figure 3",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleSimilarity": 1.0,
+        "titleVariantManuallyReviewed": true,
+        "manualFirstPageReview": false,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-55",
+      "sourcePaperId": "J17",
+      "paperTitle": "Fast Proactive Repair in Erasure-Coded Storage: Analysis, Design, and Implementation.",
+      "sourceFile": "tpds22fastpr.pdf",
+      "sourceUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/tpds22fastpr.pdf",
+      "pdfSha256": "869440fe77651ae5150bfb9db6ed7ec5c46df54a4572ecc2287dfa68a6114b90",
+      "page": 7,
+      "figure": "8",
+      "originalCaption": "Fig. 8: Overview of how FastPR performs both migration\nand reconstruction in a repair round. Chunks of the same\ncolor belong to the same stripe.",
+      "crop": [
+        310,
+        43,
+        566,
+        382
+      ],
+      "image": "assets/images/papers/paper-j17.webp",
+      "imageCaption": "Figure 8 · FastPR 迁移与重构流程",
+      "imageAlt": "FastPR 迁移与重构流程，摘自该论文 Figure 8",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleSimilarity": 1.0,
+        "titleVariantManuallyReviewed": true,
+        "manualFirstPageReview": false,
+        "reviewed": true
+      },
+      "cropReviewed": true
+    },
+    {
+      "paperId": "paper-48",
+      "sourcePaperId": "J24",
+      "paperTitle": "A Survey of the Past, Present, and Future of Erasure Coding for Storage Systems.",
+      "sourceFile": "tos24ecsurvey.pdf",
+      "sourceUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/tos24ecsurvey.pdf",
+      "pdfSha256": "b79b02bf1a8960f77d10beba070ef34d4b00a02a549293c64ab4bd0d45e4b391",
+      "page": 4,
+      "figure": "3",
+      "originalCaption": "Fig. 3. Research trend of erasure coding in storage systems. We put a research topic in a timeframe based on\nwhen the topic first emerges and is studied by a number of papers.",
+      "crop": [
+        46,
+        80,
+        439,
+        252
+      ],
+      "image": "assets/images/papers/paper-j24.webp",
+      "imageCaption": "Figure 3 · 纠删码存储研究方向与发展脉络",
+      "imageAlt": "纠删码存储研究方向与发展脉络，摘自该论文 Figure 3",
+      "identityCheck": {
+        "firstPageAuthorMatch": true,
+        "normalizedTitleSimilarity": 1.0,
+        "titleVariantManuallyReviewed": true,
+        "manualFirstPageReview": false,
         "reviewed": true
       },
       "cropReviewed": true

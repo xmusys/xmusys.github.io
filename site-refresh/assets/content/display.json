@@ -494,10 +494,15 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
-      "pdfUrl": null,
+      "image": "assets/images/papers/paper-c20.webp",
+      "pdfUrl": "https://shenzr.github.io/publications/ead-iccd20.pdf",
       "arxivUrl": null,
-      "sourceTitle": "EAD: a Collision-free and High Performance ECC assisted Deduplication Scheme for Flash Storage."
+      "sourceTitle": "EAD: a Collision-free and High Performance ECC assisted Deduplication Scheme for Flash Storage.",
+      "imageCaption": "Figure 3 · EaD 去重系统架构",
+      "imageAlt": "EaD 去重系统架构，摘自该论文 Figure 3",
+      "imageFigure": "3",
+      "imagePage": 4,
+      "imageSourceUrl": "https://shenzr.github.io/publications/ead-iccd20.pdf"
     },
     "C19": {
       "id": "paper-24",
@@ -508,8 +513,8 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
-      "pdfUrl": null,
+      "image": "assets/images/papers/paper-c19.webp",
+      "pdfUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/srds20.pdf",
       "arxivUrl": null,
       "doi": "10.1109/srds51746.2020.00032",
       "linkVerification": {
@@ -518,7 +523,12 @@
         "matchedTitle": "Enabling I/O-Efficient Redundancy Transitioning in Erasure-Coded KV Stores via Elastic Reed-Solomon Codes",
         "authorMatch": true
       },
-      "sourceTitle": "Enabling I/O-Efficient Redundancy Transitioning in Erasure-Coded KV Stores via Elastic Reed-Solomon Codes."
+      "sourceTitle": "Enabling I/O-Efficient Redundancy Transitioning in Erasure-Coded KV Stores via Elastic Reed-Solomon Codes.",
+      "imageCaption": "Figure 5 · ERS 键值存储原型架构",
+      "imageAlt": "ERS 键值存储原型架构，摘自该论文 Figure 5",
+      "imageFigure": "5",
+      "imagePage": 7,
+      "imageSourceUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/srds20.pdf"
     },
     "C18": {
       "id": "paper-25",
@@ -1095,8 +1105,8 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
-      "pdfUrl": null,
+      "image": "assets/images/papers/paper-j24.webp",
+      "pdfUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/tos24ecsurvey.pdf",
       "arxivUrl": null,
       "doi": "10.1145/3708994",
       "linkVerification": {
@@ -1105,7 +1115,12 @@
         "matchedTitle": "A Survey of the Past, Present, and Future of Erasure Coding for Storage Systems",
         "authorMatch": true
       },
-      "sourceTitle": "A Survey of the Past, Present, and Future of Erasure Coding for Storage Systems."
+      "sourceTitle": "A Survey of the Past, Present, and Future of Erasure Coding for Storage Systems.",
+      "imageCaption": "Figure 3 · 纠删码存储研究方向与发展脉络",
+      "imageAlt": "纠删码存储研究方向与发展脉络，摘自该论文 Figure 3",
+      "imageFigure": "3",
+      "imagePage": 4,
+      "imageSourceUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/tos24ecsurvey.pdf"
     },
     "J23": {
       "id": "paper-49",
@@ -1179,8 +1194,8 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
-      "pdfUrl": null,
+      "image": "assets/images/papers/paper-j20.webp",
+      "pdfUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/ton23ers.pdf",
       "arxivUrl": null,
       "doi": "10.1109/tnet.2023.3303865",
       "linkVerification": {
@@ -1189,7 +1204,12 @@
         "matchedTitle": "Elastic Reed-Solomon Codes for Efficient Redundancy Transitioning in Distributed Key-Value Stores",
         "authorMatch": true
       },
-      "sourceTitle": "Elastic Reed-Solomon Codes for Efficient Redundancy Transitioning in Distributed Key-Value Stores."
+      "sourceTitle": "Elastic Reed-Solomon Codes for Efficient Redundancy Transitioning in Distributed Key-Value Stores.",
+      "imageCaption": "Figure 6 · ERS 分布式键值存储架构",
+      "imageAlt": "ERS 分布式键值存储架构，摘自该论文 Figure 6",
+      "imageFigure": "6",
+      "imagePage": 9,
+      "imageSourceUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/ton23ers.pdf"
     },
     "J19": {
       "id": "paper-53",
@@ -1221,8 +1241,8 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
-      "pdfUrl": null,
+      "image": "assets/images/papers/paper-j18.webp",
+      "pdfUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/tc22streamdfp.pdf",
       "arxivUrl": null,
       "doi": "10.1109/tc.2022.3160365",
       "linkVerification": {
@@ -1231,7 +1251,12 @@
         "matchedTitle": "StreamDFP: A General Stream Mining Framework for Adaptive Disk Failure Prediction",
         "authorMatch": true
       },
-      "sourceTitle": "StreamDFP: A General Stream Mining Framework for Adaptive Disk Failure Prediction."
+      "sourceTitle": "StreamDFP: A General Stream Mining Framework for Adaptive Disk Failure Prediction.",
+      "imageCaption": "Figure 3 · StreamDFP 磁盘故障预测框架",
+      "imageAlt": "StreamDFP 磁盘故障预测框架，摘自该论文 Figure 3",
+      "imageFigure": "3",
+      "imagePage": 6,
+      "imageSourceUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/tc22streamdfp.pdf"
     },
     "J17": {
       "id": "paper-55",
@@ -1242,8 +1267,8 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
-      "pdfUrl": null,
+      "image": "assets/images/papers/paper-j17.webp",
+      "pdfUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/tpds22fastpr.pdf",
       "arxivUrl": null,
       "doi": "10.1109/tpds.2022.3152817",
       "linkVerification": {
@@ -1252,7 +1277,12 @@
         "matchedTitle": "Fast Proactive Repair in Erasure-Coded Storage: Analysis, Design, and Implementation",
         "authorMatch": true
       },
-      "sourceTitle": "Fast Proactive Repair in Erasure-Coded Storage: Analysis, Design, and Implementation."
+      "sourceTitle": "Fast Proactive Repair in Erasure-Coded Storage: Analysis, Design, and Implementation.",
+      "imageCaption": "Figure 8 · FastPR 迁移与重构流程",
+      "imageAlt": "FastPR 迁移与重构流程，摘自该论文 Figure 8",
+      "imageFigure": "8",
+      "imagePage": 7,
+      "imageSourceUrl": "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/tpds22fastpr.pdf"
     },
     "J16": {
       "id": "paper-56",
@@ -1393,10 +1423,15 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
-      "pdfUrl": null,
+      "image": "assets/images/papers/paper-j11.webp",
+      "pdfUrl": "https://shenzr.github.io/publications/edp-tpds18.pdf",
       "arxivUrl": null,
-      "sourceTitle": "Encoding-Aware Data Placement for Efficient Reads in XOR-Coded Storage Systems: Algorithms and Evaluation."
+      "sourceTitle": "Encoding-Aware Data Placement for Efficient Reads in XOR-Coded Storage Systems: Algorithms and Evaluation.",
+      "imageCaption": "Figure 1 · HDP 编码的数据放置布局",
+      "imageAlt": "HDP 编码的数据放置布局，摘自该论文 Figure 1",
+      "imageFigure": "1",
+      "imagePage": 2,
+      "imageSourceUrl": "https://shenzr.github.io/publications/edp-tpds18.pdf"
     },
     "J10": {
       "id": "paper-62",
@@ -1534,8 +1569,8 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
-      "pdfUrl": null,
+      "image": "assets/images/papers/paper-j5.webp",
+      "pdfUrl": "https://shenzr.github.io/publications/hv-tpds16.pdf",
       "arxivUrl": null,
       "doi": "10.1109/tpds.2015.2464800",
       "linkVerification": {
@@ -1544,7 +1579,12 @@
         "matchedTitle": "HV Code: An All-Around MDS Code for RAID-6 Storage Systems",
         "authorMatch": true
       },
-      "sourceTitle": "HV Code: An All-Around MDS Code for RAID-6 Storage Systems."
+      "sourceTitle": "HV Code: An All-Around MDS Code for RAID-6 Storage Systems.",
+      "imageCaption": "Figure 1 · RDP 编码布局",
+      "imageAlt": "RDP 编码布局，摘自该论文 Figure 1",
+      "imageFigure": "1",
+      "imagePage": 2,
+      "imageSourceUrl": "https://shenzr.github.io/publications/hv-tpds16.pdf"
     },
     "J4": {
       "id": "paper-68",
@@ -1607,10 +1647,15 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
-      "pdfUrl": null,
+      "image": "assets/images/papers/paper-j2.webp",
+      "pdfUrl": "https://shenzr.github.io/publications/se-jos14.pdf",
       "arxivUrl": null,
-      "sourceTitle": "Survey on the Research and Development of Searchable Encryption Schemes."
+      "sourceTitle": "Survey on the Research and Development of Searchable Encryption Schemes.",
+      "imageCaption": "Figure 1 · 可搜索加密研究分类",
+      "imageAlt": "可搜索加密研究分类，摘自该论文 Figure 1",
+      "imageFigure": "1",
+      "imagePage": 3,
+      "imageSourceUrl": "https://shenzr.github.io/publications/se-jos14.pdf"
     },
     "J1": {
       "id": "paper-71",
@@ -1621,10 +1666,16 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
-      "pdfUrl": null,
+      "image": "assets/images/papers/paper-j1.webp",
+      "pdfUrl": "https://shenzr.github.io/publications/nvs-jcrd14.pdf",
       "arxivUrl": null,
-      "sourceTitle": "Research on the New Non-Volatile Storage."
+      "sourceTitle": "Research on the New Non-Volatile Storage.",
+      "imageCaption": "Table 1 · 常见存储器件特性对比（论文表 1）",
+      "imageAlt": "常见存储器件特性对比（论文表 1），摘自该论文 Table 1",
+      "imageFigure": "Table 1",
+      "imagePage": 3,
+      "imageSourceUrl": "https://shenzr.github.io/publications/nvs-jcrd14.pdf",
+      "imageKind": "table"
     }
   },
   "members": {
@@ -1761,8 +1812,16 @@
       "homepage": true,
       "title": "Proteus 论文被 ACM TOS 录用",
       "type": "学术成果",
-      "relatedMemberIds": ["shu-yue-zhou", "de-fang-chen", "jia-hao-lu", "rong-long-wu", "zhi-rong-shen"],
-      "relatedPaperIds": ["paper-j30"],
+      "relatedMemberIds": [
+        "shu-yue-zhou",
+        "de-fang-chen",
+        "jia-hao-lu",
+        "rong-long-wu",
+        "zhi-rong-shen"
+      ],
+      "relatedPaperIds": [
+        "paper-j30"
+      ],
       "sourceText": "实验室论文《Proteus: A Flexible-Granularity Cache for Tiered Memory Systems》被 ACM Transactions on Storage（ACM TOS）录用。祝贺全体作者！"
     },
     "news-1": {

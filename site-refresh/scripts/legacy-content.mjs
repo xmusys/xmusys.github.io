@@ -49,7 +49,9 @@ export async function readLegacyContent(language='zh'){
     const venue=plain(source.publication);
     const short=source.publication.match(/\*\*([^*]+)\*\*/)?.[1]||extra.venueShort||'';
     const year=Number(venue.match(/\b20\d{2}\b/)?.[0]||((''+short).match(/['’](\d{2})/)?.[1]?'20'+short.match(/['’](\d{2})/)[1]:0))||extra.year||null;
-    return {...extra,...(language==='en'&&extra.image?{imageAlt:`Representative figure from ${plain(source.title)}`,imageCaption:extra.imageFigure?`Figure ${extra.imageFigure} · Representative figure`:'Representative figure'}:{}),id:extra.id||'paper-'+source.paper_id.toLowerCase(),title:plain(source.title),authors:plain(source.authors),venue,description:venue,venueShort:short,year,category,
+    const figureRef=extra.imageFigure&&(/^(?:Table|Figure)\s/i.test(extra.imageFigure)?extra.imageFigure:`Figure ${extra.imageFigure}`);
+    const visualKind=extra.imageKind==='table'?'Representative table':'Representative figure';
+    return {...extra,...(language==='en'&&extra.image?{imageAlt:`${visualKind} from ${plain(source.title)}`,imageCaption:figureRef?`${figureRef} · ${visualKind}`:visualKind}:{}),id:extra.id||'paper-'+source.paper_id.toLowerCase(),title:plain(source.title),authors:plain(source.authors),venue,description:venue,venueShort:short,year,category,
       paperUrl:link(['paper','doi','publisher'])||extra.paperUrl||null,pdfUrl:link(['pdf'])||extra.pdfUrl||null,arxivUrl:link(['arxiv'])||extra.arxivUrl||null,codeUrl:link(['code','github'])||extra.codeUrl||null,
       homepage:extra.homepage??true,_source:source};
   });

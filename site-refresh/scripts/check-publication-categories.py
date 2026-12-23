@@ -58,8 +58,12 @@ with sync_playwright() as pw:
             assert response.status == 200
             ready(page, language)
             assert page.locator('.publication').count() == paper_count
+            image_count = sum(bool(display.get(row['paper_id'], {}).get('image')) for rows in sources.values() for row in rows)
+            assert page.locator('.publication .paper-visual img').count() == image_count
+            assert page.locator('.paper-copy>.authors:first-child').count() == paper_count
+            assert 'Figure Table' not in page.locator('[data-collection]').inner_text()
             assert page.locator('.publication-category').count() == 2
-            assert page.locator('.publication-category').first.get_attribute('id') == 'journal-papers'
+            assert page.locator('.publication-category').first.get_attribute('id') == 'conference-papers'
             for kind, rows in sources.items():
                 group = page.locator(f'#{kind}-papers')
                 assert group.locator('.publication').count() == len(rows)
@@ -125,6 +129,14 @@ with sync_playwright() as pw:
             ready(page, language)
             check_layout(page, width)
             screenshot(page, f'journal-figures-{language}-{width}.png', full_page=True)
+            page.goto(base+path+'?category=journal&q=StreamDFP', wait_until='networkidle')
+            ready(page, language)
+            assert page.locator('.publication:visible .paper-visual img').count() == 1
+            screenshot(page, f'new-journal-figure-{language}-{width}.png', full_page=True)
+            page.goto(base+path+'?category=conference&q=Enabling%20I%2FO-Efficient', wait_until='networkidle')
+            ready(page, language)
+            assert page.locator('.publication:visible .paper-visual img').count() == 1
+            screenshot(page, f'new-conference-figure-{language}-{width}.png', full_page=True)
             report['checks'].append({'language': language, 'width': width,
                                      'journal': len(sources['journal']), 'conference': len(sources['conference']),
                                      'filterLanguageSwitchResetAnchorsAndViewer': True})
