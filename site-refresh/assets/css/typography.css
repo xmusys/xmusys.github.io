@@ -67,6 +67,17 @@ html:lang(en) .lab-name strong{font-size:24px}
 .content-page .publication .paper-title{font-size:17px;line-height:1.7;font-weight:600;margin:0;overflow-wrap:anywhere;font-family:var(--sans);color:var(--heading)}
 .publication .paper-title a{color:var(--heading)}
 .publication .paper-title a:hover{color:var(--blue)}
+/* MAC 论文条目的阅读顺序：左图，右侧作者、题名、出处；图片完整缩放。 */
+.content-page .publication{grid-template-columns:210px minmax(0,1fr);column-gap:30px;padding-block:24px;align-items:start}
+.content-page .publication .paper-copy>.authors{margin:0 0 6px;color:var(--ink);font-size:14px;line-height:1.8}
+.content-page .publication .paper-title{font-size:16px;line-height:1.7;font-weight:600}
+.content-page .publication .paper-title a{color:var(--link)}
+.content-page .publication .paper-copy>.venue{margin-top:6px;color:var(--ink);font-size:13px;line-height:1.8}
+.content-page .publication-links{margin-top:8px;gap:8px 18px}
+.content-page .paper-visual>a{padding:6px;border:0}
+.content-page .paper-visual img{height:146px;object-fit:contain}
+.content-page .paper-visual figcaption{margin-top:7px;font-size:11px;text-align:center}
+.content-page .paper-visual-empty{height:150px;background:#f7f8fa;border:1px solid #d0d7df;font-size:12px}
 .content-page .news-entry h2,.content-page .news-entry h2 a{font-size:17px;line-height:1.7;font-weight:600}
 .content-page .news-entry .news-meta,.content-page .news-entry .news-meta time,
 .content-page .news-article .article-meta,.content-page .news-article .article-people{font-size:13px;line-height:1.7}
@@ -105,6 +116,7 @@ html:lang(en) .lab-name strong{font-size:24px}
  .menu-button{min-width:52px;min-height:42px;font-size:13px;padding:8px}
  html:lang(en) .nav-primary{font-size:15px}
  .home-columns,.home-bottom{grid-template-columns:minmax(0,1fr);row-gap:36px}
+ .content-page .publication{grid-template-columns:180px minmax(0,1fr);column-gap:24px}
 }
 @media(max-width:767px){
  .wrap{width:calc(100% - 36px)}
@@ -138,6 +150,11 @@ html:lang(en) .lab-name strong{font-size:24px}
  .content-page .team-tabs button,.content-page .team-tabs>a{font-size:13px}
  .content-page .publication{padding-block:25px;gap:18px}
  .content-page .paper-visual-empty{height:115px}
+ .content-page .publication{grid-template-columns:minmax(0,1fr);row-gap:14px;padding-block:23px}
+ .content-page .paper-visual{width:min(100%,360px);justify-self:start}
+ .content-page .paper-visual img{height:170px}
+ .content-page .paper-visual-empty{width:100%;height:104px}
+ .content-page .paper-visual figcaption{text-align:left}
  .content-page .publication-category-heading h2{font-size:22px}
  .content-page .publication .paper-title{font-size:16px}
  .site-footer .footer-main p,.site-footer .footer-links{font-size:13px}
