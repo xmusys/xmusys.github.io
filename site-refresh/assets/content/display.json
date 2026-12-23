@@ -299,7 +299,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-15.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/cachekv-icde23.pdf",
       "arxivUrl": null,
       "doi": "10.1109/icde55515.2023.00089",
       "linkVerification": {
@@ -325,7 +325,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-16.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/paragc-iccd22.pdf",
       "arxivUrl": null,
       "doi": "10.1109/iccd56317.2022.00033",
       "linkVerification": {
@@ -351,7 +351,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-17.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/speedupgc-iccd21.pdf",
       "arxivUrl": null,
       "doi": "10.1109/iccd53106.2021.00045",
       "linkVerification": {
@@ -377,7 +377,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-18.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/simiencode-iccd21.pdf",
       "arxivUrl": null,
       "doi": "10.1109/iccd53106.2021.00044",
       "linkVerification": {
@@ -469,7 +469,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-22.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/rackcu-infocom21.pdf",
       "arxivUrl": null,
       "doi": "10.1109/infocom42981.2021.9488813",
       "linkVerification": {
@@ -540,7 +540,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-25.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/bitflip-msst20.pdf",
       "arxivUrl": null,
       "imageAlt": "BitFlip 系统架构，摘自该论文 Figure 7",
       "imageCaption": "Figure 7 · BitFlip 系统架构",
@@ -559,7 +559,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-26.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/streamdfp-icdcs20.pdf",
       "arxivUrl": null,
       "doi": "10.1109/icdcs47774.2020.00044",
       "linkVerification": {
@@ -585,7 +585,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-27.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/optimal-ipdps20.pdf",
       "arxivUrl": null,
       "doi": "10.1109/ipdps47924.2020.00078",
       "linkVerification": {
@@ -611,7 +611,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-28.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/clustersr-ipdps20.pdf",
       "arxivUrl": null,
       "doi": "10.1109/ipdps47924.2020.00015",
       "linkVerification": {
@@ -637,7 +637,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-29.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/ers-srds20.pdf",
       "arxivUrl": null,
       "doi": "10.1109/infocom41043.2020.9155417",
       "linkVerification": {
@@ -663,7 +663,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-30.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/fastpr-dsn19.pdf",
       "arxivUrl": null,
       "doi": "10.1109/dsn.2019.00062",
       "linkVerification": {
@@ -689,7 +689,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-31.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/pocache-msst19.pdf",
       "arxivUrl": null,
       "doi": "10.1109/msst.2019.00006",
       "linkVerification": {
@@ -715,7 +715,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-32.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/cau-icpp18.pdf",
       "arxivUrl": null,
       "doi": "10.1145/3225058.3225065",
       "linkVerification": {
@@ -741,7 +741,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-33.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/caso-srds17.pdf",
       "arxivUrl": null,
       "doi": "10.1109/srds.2017.18",
       "linkVerification": {
@@ -767,7 +767,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-34.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/edp-srds16.pdf",
       "arxivUrl": null,
       "doi": "10.1109/srds.2016.041",
       "linkVerification": {
@@ -793,7 +793,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-35.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/hcr-iwqos16.pdf",
       "arxivUrl": null,
       "doi": "10.1109/iwqos.2016.7590387",
       "linkVerification": {
@@ -819,7 +819,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-36.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/car-dsn16.pdf",
       "arxivUrl": null,
       "doi": "10.1109/dsn.2016.37",
       "linkVerification": {
@@ -845,7 +845,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-37.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/sior-srds15.pdf",
       "arxivUrl": null,
       "doi": "10.1109/srds.2015.20",
       "linkVerification": {
@@ -871,7 +871,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-38.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/ecfrm-icpp15.pdf",
       "arxivUrl": null,
       "doi": "10.1109/icpp.2015.57",
       "linkVerification": {
@@ -897,7 +897,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-39.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/hv-dsn14.pdf",
       "arxivUrl": null,
       "doi": "10.1109/dsn.2014.57",
       "linkVerification": {
@@ -923,7 +923,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-40.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/ksac-iwqos14.pdf",
       "arxivUrl": null,
       "doi": "10.1109/iwqos.2014.6914304",
       "linkVerification": {
@@ -949,7 +949,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-41.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/psed-iwqos13.pdf",
       "arxivUrl": null,
       "doi": "10.1109/iwqos.2013.6550283",
       "linkVerification": {
@@ -975,7 +975,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-42.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/secure-aspdac13.pdf",
       "arxivUrl": null,
       "doi": "10.1109/aspdac.2013.6509625",
       "linkVerification": {
@@ -1294,7 +1294,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-56.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/lrc-tpds22.pdf",
       "arxivUrl": null,
       "doi": "10.1109/tpds.2021.3087352",
       "linkVerification": {
@@ -1320,7 +1320,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-57.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/clustersr-tc21.pdf",
       "arxivUrl": null,
       "doi": "10.1109/tc.2020.3028353",
       "linkVerification": {
@@ -1346,7 +1346,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-58.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/cau-tpds20.pdf",
       "arxivUrl": null,
       "doi": "10.1109/tpds.2020.2991021",
       "linkVerification": {
@@ -1372,7 +1372,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-59.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/car-tdsc17.pdf",
       "arxivUrl": null,
       "doi": "10.1109/tdsc.2017.2774299",
       "linkVerification": {
@@ -1398,7 +1398,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-60.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/caso-tpds18.pdf",
       "arxivUrl": null,
       "doi": "10.1109/tpds.2018.2890635",
       "linkVerification": {
@@ -1443,7 +1443,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-62.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/psed-fcs18.pdf",
       "arxivUrl": null,
       "doi": "10.1007/s11704-016-6244-5",
       "linkVerification": {
@@ -1469,7 +1469,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-63.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/ksac-sensors17.pdf",
       "arxivUrl": null,
       "doi": "10.1109/jsen.2016.2634018",
       "linkVerification": {
@@ -1495,7 +1495,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-64.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/sior-tpds17.pdf",
       "arxivUrl": null,
       "doi": null,
       "linkVerification": {
@@ -1518,7 +1518,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-65.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/shortcode-tc17.pdf",
       "arxivUrl": null,
       "doi": "10.1109/tc.2016.2576461",
       "linkVerification": {
@@ -1544,7 +1544,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-66.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/pdp-tpds16.pdf",
       "arxivUrl": null,
       "doi": "10.1109/tpds.2016.2525770",
       "linkVerification": {
@@ -1596,7 +1596,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-68.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/bp-tpds16.pdf",
       "arxivUrl": null,
       "doi": "10.1109/tpds.2015.2442979",
       "linkVerification": {
@@ -1622,7 +1622,7 @@
       "codeUrl": null,
       "bibtex": null,
       "image": "assets/images/papers/paper-69.webp",
-      "pdfUrl": null,
+      "pdfUrl": "https://shenzr.github.io/publications/shield-jpdc14.pdf",
       "arxivUrl": null,
       "doi": "10.1016/j.jpdc.2014.06.003",
       "linkVerification": {
