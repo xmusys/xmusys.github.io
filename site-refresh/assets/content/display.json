@@ -28,15 +28,28 @@
       "id": "paper-2",
       "venueShort": "SC'26",
       "year": 2026,
-      "paperUrl": null,
+      "paperUrl": "https://sc26.supercomputing.org/proceedings/papers/paper_pages/pap359.html",
       "resourceLinks": [],
       "homepage": true,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-c41.webp",
       "pdfUrl": null,
       "arxivUrl": null,
-      "sourceTitle": "Chisa: Dynamic Logical Way Partitioning for Efficient Caching in Sparse Accelerators."
+      "sourceTitle": "Chisa: Dynamic Logical Way Partitioning for Efficient Caching in Sparse Accelerators.",
+      "imageFigure": "12",
+      "imagePage": 20,
+      "imageSourceType": "official-presentation-paper-figure",
+      "imageCaption": "Figure 12 · Chisa 内存访问流量 · Jiahao Lu et al. · SC26 官方报告第 20 页",
+      "imageCaptionEn": "Figure 12 · Chisa memory traffic · Jiahao Lu et al. · SC26 official presentation, slide 20",
+      "imageAlt": "Figure 12 · Chisa 内存访问流量 · Jiahao Lu et al. · SC26 官方报告第 20 页",
+      "imageCredit": "Jiahao Lu, Zhirong Shen, and Jiwu Shu. SC 2026. Paper Figure 12 embedded in official presentation slide 20.",
+      "imageSourceUrl": "https://sc26.supercomputing.org/proceedings/papers/paper_files/pap359s4-file2.pptx",
+      "imageSourcePageUrl": "https://sc26.supercomputing.org/proceedings/papers/paper_files/pap359s4-file2.pptx#slide=20",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "User requested paper images for all non-2027 papers; this is the authors original figure, explicitly labelled paper Fig. 12 in the official SC26 presentation."
+      }
     },
     "C40": {
       "id": "paper-3",
@@ -179,8 +192,8 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
-      "pdfUrl": null,
+      "image": "assets/images/papers/paper-c34.webp",
+      "pdfUrl": "https://raw.githubusercontent.com/Mush1sh1/ChameleonEC-AE/main/chameleonec-ae.pdf",
       "arxivUrl": null,
       "doi": "10.1109/hpca61900.2025.00013",
       "linkVerification": {
@@ -189,7 +202,19 @@
         "matchedTitle": "ChameleonEC: Exploiting Tunability of Erasure Coding for Low-Interference Repair",
         "authorMatch": true
       },
-      "sourceTitle": "ChameleonEC: Exploiting Tunability of Erasure Coding for Low-Interference Repair."
+      "sourceTitle": "ChameleonEC: Exploiting Tunability of Erasure Coding for Low-Interference Repair.",
+      "imageFigure": "7",
+      "imagePage": 5,
+      "imageCaption": "Figure 7 · ChameleonEC 修复任务与操作流程 · Yuhui Cai et al. · HPCA 2025",
+      "imageCaptionEn": "Figure 7 · ChameleonEC repair tasks and workflow · Yuhui Cai et al. · HPCA 2025",
+      "imageAlt": "Figure 7 · ChameleonEC 修复任务与操作流程 · Yuhui Cai et al. · HPCA 2025",
+      "imageSourceUrl": "https://raw.githubusercontent.com/Mush1sh1/ChameleonEC-AE/main/chameleonec-ae.pdf",
+      "imageSourcePageUrl": "https://raw.githubusercontent.com/Mush1sh1/ChameleonEC-AE/main/chameleonec-ae.pdf#page=5",
+      "imageCredit": "Yuhui Cai, Shiyao Lin, Zhirong Shen, Jiahui Yang, and Jiwu Shu. HPCA 2025.",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "User directed that all non-2027 papers receive paper figures; source is the authors public ChameleonEC artifact-evaluation manuscript."
+      }
     },
     "C33": {
       "id": "paper-10",
