@@ -62,7 +62,7 @@ function home() {
 <div class="home-bottom"><section>${heading('招生与交流', 'join.html', '联系导师')}<p>${e(d.join.description)}</p><ul class="home-join">${d.join.items.slice(0,2).map(item=>`<li>${e(item)}</li>`).join('')}</ul></section><section>${heading('毕业生风采', 'alumni.html', '校友记录')}<p>按年份查看毕业生与离组成员记录。</p><ul class="home-alumni">${selected(d.alumni,3).map(a=>`<li><span>${e(a.name)}</span><span>${e(a.year)} 届 · ${e(a.degree)}</span></li>`).join('')}</ul></section></div>`, '', true);
 }
 
-function paper(p) {
+function paper(p, titleTag='h3') {
   const primary=p.pdfUrl||p.arxivUrl||p.paperUrl;
   const paperHref=url=>url?.startsWith('assets/files/')?'../'+url:url;
   const resource=(url,label)=>url?`<a href="${e(paperHref(url))}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`:'';
@@ -70,7 +70,7 @@ function paper(p) {
   const links=[resource(p.pdfUrl,'PDF 全文'),resource(p.arxivUrl,'arXiv'),resource(p.paperUrl,'出版页面 / DOI'),resource(p.codeUrl,'代码')].filter(Boolean);
   if(!p.pdfUrl&&!p.arxivUrl&&p.fullTextStatus!=='not-public')links.push(external('https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term='+encodeURIComponent(p.title)+'&terms-0-field=title','按题名检索 arXiv'));
   const visual=p.image?`<figure class="paper-visual"><a href="../${e(p.image)}" target="_blank" rel="noopener" data-figure data-caption="${e(p.imageCaption||'论文代表图')}" data-figure-title="${e(p.title)}"${p.imageSourceUrl?` data-source="${e(paperHref(p.imageSourceUrl))}"`:''}><img src="../${e(p.image)}" alt="${e(p.imageAlt||p.imageCaption||p.title+'中的代表图')}" width="700" height="440" loading="lazy"><span class="figure-expand" aria-hidden="true">查看原图 ↗</span></a><figcaption>${e(p.imageCaption||'论文代表图')}</figcaption></figure>`:`<div class="paper-visual paper-visual-empty" aria-label="该论文暂未提供代表图"><span class="empty-figure-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>暂无公开配图</span></div>`;
-  return `<article class="publication" id="${e(p.id)}" data-entry data-category="${p.category==='Conference Papers'?'conference':'journal'}" data-year="${e(yearOf(p))}">${visual}<div class="paper-copy"><h3>${title}</h3><p class="authors">${e(p.authors)}</p><p class="venue">${e(p.venue)}</p><div class="publication-links">${links.join('')}${p.bibtex?`<details><summary>BibTeX</summary><pre>${e(p.bibtex)}</pre></details>`:''}</div>${!p.pdfUrl&&!p.arxivUrl&&!p.paperUrl?`<p class="link-pending">${p.fullTextStatus==='not-public'?'全文暂未公开。':'暂无公开全文链接，可尝试搜索论文题名。'}</p>`:''}</div></article>`;
+  return `<article class="publication" id="${e(p.id)}" data-entry data-category="${p.category==='Conference Papers'?'conference':'journal'}" data-year="${e(yearOf(p))}">${visual}<div class="paper-copy"><${titleTag} class="paper-title">${title}</${titleTag}><p class="authors">${e(p.authors)}</p><p class="venue">${e(p.venue)}</p><div class="publication-links">${links.join('')}${p.bibtex?`<details><summary>BibTeX</summary><pre>${e(p.bibtex)}</pre></details>`:''}</div>${!p.pdfUrl&&!p.arxivUrl&&!p.paperUrl?`<p class="link-pending">${p.fullTextStatus==='not-public'?'全文暂未公开。':'暂无公开全文链接，可尝试搜索论文题名。'}</p>`:''}</div></article>`;
 }
 
 function filters(kind, years, categories) {
@@ -79,8 +79,16 @@ function filters(kind, years, categories) {
 
 function publications() {
   const years = [...new Set(d.papers.map(yearOf))].sort((a,b)=>a===b?0:a==='accepted'?-1:b==='accepted'?1:a==='未注明年份'?1:b==='未注明年份'?-1:Number(b)-Number(a));
-  const groups = years.map(y=>({year:y,items:d.papers.filter(p=>yearOf(p)===y)}));
-  return layout('论文成果','publications',`<p class="page-lead">按年份浏览会议论文与期刊论文，可通过关键词、年份或论文类型查找。部分论文全文可能需要学校图书馆权限。</p>${filters('论文',years,[['conference','会议论文'],['journal','期刊论文']])}<div data-collection>${groups.map(g=>`<section class="year-group" data-entry-group><h2>${e(yearLabel(g.year))}</h2>${g.items.map(paper).join('')}</section>`).join('')}</div>`);
+  const categories=[['journal','期刊论文','Journal Papers'],['conference','会议论文','Conference Papers']];
+  const categorySections=categories.map(([id,zh,en])=>{
+    const items=d.papers.filter(p=>(p.category==='Journal Papers'?'journal':'conference')===id);
+    const categoryYears=years.filter(year=>items.some(p=>yearOf(p)===year));
+    const count=language==='en'?`${items.length} papers`:`${items.length} 篇`;
+    const bilingual=language==='zh'?`<span>${en}</span>`:'';
+    return `<section id="${id}-papers" class="publication-category" data-entry-category-group data-publication-category="${id}"><header class="publication-category-heading"><h2>${zh}${bilingual}</h2><p>${count}</p></header>${categoryYears.map(year=>`<section class="year-group" data-entry-group><h3 class="publication-year-heading">${e(yearLabel(year))}</h3>${items.filter(p=>yearOf(p)===year).map(p=>paper(p,'h4')).join('')}</section>`).join('')}</section>`;
+  }).join('');
+  const index=`<nav class="publication-index" aria-label="论文分类">${categories.map(([id,zh])=>`<a href="#${id}-papers" data-category-jump="${id}">${zh}<span>${d.papers.filter(p=>(p.category==='Journal Papers'?'journal':'conference')===id).length}</span></a>`).join('')}</nav>`;
+  return layout('论文成果','publications',`<p class="page-lead">期刊论文与会议论文分别列出，各类内部按年份排列。可按题名、作者、年份或类型筛选；部分全文可能需要学校图书馆权限。</p>${index}${filters('论文',years,[['conference','会议论文'],['journal','期刊论文']])}<div class="publication-catalog" data-collection>${categorySections}</div>`);
 }
 
 function news() {

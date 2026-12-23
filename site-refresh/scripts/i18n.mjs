@@ -10,6 +10,8 @@ const messages = {
  '研究主题示意：新兴存储器件、纠删码数据保护与存储系统':'Research overview: emerging memory, erasure-coded data protection and storage systems',
  'iSys 实验室位于厦门大学翔安校区。这里展示校园中的学习与科研环境。':'The iSys Laboratory is based at the Xiang’an campus of Xiamen University. Explore our campus and research environment.',
  '按年份浏览会议论文与期刊论文，可通过关键词、年份或论文类型查找。部分论文全文可能需要学校图书馆权限。':'Browse conference and journal papers by year. Search by title, author or venue, or filter by publication type. Some full texts may require institutional access.',
+ '期刊论文与会议论文分别列出，各类内部按年份排列。可按题名、作者、年份或类型筛选；部分全文可能需要学校图书馆权限。':'Journal and conference papers are listed separately, with years in descending order within each category. Search by title or author, or filter by year and type. Some full texts may require institutional access.',
+ '论文分类':'Publication categories',
  '点击姓名可查看个人简介、教育经历与相关论文。':'Select a name to view a biography, education and related publications.',
  '按毕业或离组年份浏览校友信息，包括学位或身份，以及毕业后的首份工作。':'Alumni are listed by graduation or departure year, with their degree or role and first position after leaving the group.',
  '按年份查看毕业生与离组成员记录。':'Meet our alumni by graduation or departure year.',

@@ -139,5 +139,11 @@ if(process.argv.includes('--built')){
  for(const forbidden of ['editor','content','scripts','.work'])await assert.rejects(access(path.join(publicRoot,'academic',forbidden)));
  const sitemapIndex=await readFile(path.join(publicRoot,'sitemap-index.xml'),'utf8');assert(sitemapIndex.includes('sitemap-0.xml'));
  const sitemap=await readFile(path.join(publicRoot,'sitemap-0.xml'),'utf8');assert(sitemap.includes('/publications-zh/'));assert(sitemap.includes('/en/'));
+ for(const route of ['/publications/','/publications-zh/']){
+  const html=await readFile(routeFile(route),'utf8');
+  assert(html.includes('data-publication-category="journal"'),route+' 缺少期刊论文分栏');
+  assert(html.includes('data-publication-category="conference"'),route+' 缺少会议论文分栏');
+  assert(html.indexOf('data-publication-category="journal"')<html.indexOf('data-publication-category="conference"'),route+' 期刊应显示在会议之前');
+ }
  console.log(`构建检查通过：${pages.length} 个中英文路由、所有原成员地址与双向语言切换、${localLinks} 个链接与资源引用（${checked.size} 个目标）；编辑器和内容源未发布。`);
 }

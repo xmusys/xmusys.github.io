@@ -6,6 +6,10 @@
 
 **当前界面：**中英文首页、栏目、新闻详情和每位成员主页共用新版模板、样式及交互。English/中文位于页眉右侧，切换到当前页面对应版本，保留论文锚点和关键词/年份/类型筛选；不再进入旧界面。原中文与英文地址均继续有效。导航使用中文/英文双行，英文页对调两行顺序。
 
+**论文目录：**论文页先列“期刊论文 / Journal Papers”，再列“会议论文 / Conference Papers”，各栏目内部按年份降序。顶部显示来自源数据的两类数量和栏目跳转，关键词、年份及类型筛选覆盖两类，筛选后空栏目和空年份自动隐藏。MAC 的实际论文页为 <https://mac.xmu.edu.cn/papers.htm>；参考其年份层级、论文图、书目信息和链接的学术目录呈现，期刊/会议独立大栏目是按本实验室要求新增的分类。原期刊与会议 JSON 及每篇论文锚点不变，个人页和旧新闻里的链接继续有效。没有另建一份论文清单。
+
+目前 42 篇会议论文、30 篇期刊论文中，共有 38 张已核对来源的论文代表图，其余 34 篇仍需可公开的原图或稿件；缺图状态不等于论文条目缺失。Proteus 继续按要求不公开正文和配图。图片来源清单见 `assets/content/paper-figures.json`，按论文 ID 关联的图片字段见 `assets/content/display.json`。
+
 字体参考 MAC 实测：正文约 14px、栏目标题 26px、字体声明 Open Sans。本项目以本地 Open Sans + Noto Sans SC 排版，正文和简介 15px，论文/新闻标题 16–17px，栏目 22–24px，主标题 25–28px；手机保留 15px 正文。全部栏目及个人主页共用 `assets/css/typography.css`，不依赖境外字体加载。
 
 上线核查发现原统计插件将脚本地址指向本站不存在的 `/gtag/js`。当前已停用这段失效统计，原配置作为注释保留，不自动改成第三方访客数据收集；日后需要统计时再由实验室确认。
@@ -65,6 +69,8 @@ Proteus（`J30`）仅公开题名、截图确认的完整署名及 ACM TOS 录�
 `site-refresh/.work/gatsby/`、`static/academic/` 和本地编辑工具的草稿、备份、生成页均为派生文件，不提交。表单、内容 JSON 和维护文档不作为公开页面复制进 `public/academic/`。
 
 运行 `npm run check:refresh` 检查数据适配、中文表单往返及英文保留；构建后运行 `npm run check:refresh -- --built` 再检查输出路由、链接、图片和字体资源。
+
+可选的论文分类浏览器检查：`python site-refresh/scripts/check-publication-categories.py --base http://127.0.0.1:9000 --output navigation-check/categories`，也可用 `--chrome` 指向本机 Chrome。检查两类论文数量、原 ID、嵌套年份的空状态、中英筛选保留、原图查看、重置和无脚本阅读，默认保存 1440px/390px 的截图与报告。
 
 交互脚本通过 React 页面生命周期调用 `window.iSysWebsite.mount(root, language)`，显式使用页面语言，卸载时移除事件监听和图片弹窗。不要在换页时重新插入异步脚本，也不要依赖尚未更新的 `html.lang` 判断语言。语言切换的固定目标在 `data-language-target` 中，筛选与锚点只影响最终链接。
 
