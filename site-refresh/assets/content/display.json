@@ -87,7 +87,7 @@
       "homepage": true,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-c39.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1109/isca66397.2026.00153",
@@ -97,7 +97,21 @@
         "matchedTitle": "Breaking Barriers in Atomic Scaling: A Hardware-Software-Collaborated Framework to Deconstruct RDMA Atomic",
         "authorMatch": true
       },
-      "sourceTitle": "Breaking Barriers in Atomic Scaling: A Hardware-Software-Collaborated Framework to Deconstruct RDMA Atomic."
+      "sourceTitle": "Breaking Barriers in Atomic Scaling: A Hardware-Software-Collaborated Framework to Deconstruct RDMA Atomic.",
+      "imageFigure": "2",
+      "imageKind": "figure",
+      "imageAlt": "RNIC locking table from Breaking Barriers in Atomic Scaling: A Hardware-Software-Collaborated Framework to Deconstruct RDMA Atomic.",
+      "imageCaption": "Figure 2 · RNIC 锁表 · © 2026 IEEE",
+      "imageCaptionEn": "Figure 2 · RNIC locking table · © 2026 IEEE",
+      "imageCredit": "Guangyang Deng et al., Breaking Barriers in Atomic Scaling: A Hardware-Software-Collaborated Framework to Deconstruct RDMA Atomic. ISCA'26 (2026). © 2026 IEEE. https://doi.org/10.1109/isca66397.2026.00153",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1109/isca66397.2026.00153",
+      "imageSourcePageUrl": "https://doi.org/10.1109/isca66397.2026.00153",
+      "imageSourcePaperId": "C39"
     },
     "C38": {
       "id": "paper-5",
@@ -108,7 +122,7 @@
       "homepage": true,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-c38.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1109/hpca68181.2026.11408613",
@@ -118,7 +132,21 @@
         "matchedTitle": "Pulse: Fine-Grained Hierarchical Hashing Index for Disaggregated Memory",
         "authorMatch": true
       },
-      "sourceTitle": "Pulse: Fine-Grained Hierarchical Hashing Index for Disaggregated Memory."
+      "sourceTitle": "Pulse: Fine-Grained Hierarchical Hashing Index for Disaggregated Memory.",
+      "imageFigure": "5",
+      "imageKind": "figure",
+      "imageAlt": "Pulse overview from Pulse: Fine-Grained Hierarchical Hashing Index for Disaggregated Memory.",
+      "imageCaption": "Figure 5 · Pulse 系统总览 · © 2026 IEEE",
+      "imageCaptionEn": "Figure 5 · Pulse overview · © 2026 IEEE",
+      "imageCredit": "Guangyang Deng# et al., Pulse: Fine-Grained Hierarchical Hashing Index for Disaggregated Memory. HPCA'26 (2026). © 2026 IEEE. https://doi.org/10.1109/hpca68181.2026.11408613",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1109/hpca68181.2026.11408613",
+      "imageSourcePageUrl": "https://doi.org/10.1109/hpca68181.2026.11408613",
+      "imageSourcePaperId": "C38"
     },
     "C37": {
       "id": "paper-6",
@@ -129,7 +157,7 @@
       "homepage": true,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-c37.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1109/hpca68181.2026.11408474",
@@ -139,7 +167,21 @@
         "matchedTitle": "Predicting DRAM Failures at Scale: A Two-Stage Approach for Heterogeneous Systems",
         "authorMatch": true
       },
-      "sourceTitle": "Predicting DRAM Failures at Scale: A Two-Stage Approach for Heterogeneous Systems."
+      "sourceTitle": "Predicting DRAM Failures at Scale: A Two-Stage Approach for Heterogeneous Systems.",
+      "imageFigure": "2",
+      "imageKind": "figure",
+      "imageAlt": "DRAM error patterns from Predicting DRAM Failures at Scale: A Two-Stage Approach for Heterogeneous Systems.",
+      "imageCaption": "Figure 2 · DRAM 错误模式 · © 2026 IEEE",
+      "imageCaptionEn": "Figure 2 · DRAM error patterns · © 2026 IEEE",
+      "imageCredit": "Chenglin Wang# et al., Predicting DRAM Failures at Scale: A Two-Stage Approach for Heterogeneous Systems. HPCA'26 (2026). © 2026 IEEE. https://doi.org/10.1109/hpca68181.2026.11408474",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1109/hpca68181.2026.11408474",
+      "imageSourcePageUrl": "https://doi.org/10.1109/hpca68181.2026.11408474",
+      "imageSourcePaperId": "C37"
     },
     "C36": {
       "id": "paper-7",
@@ -150,7 +192,7 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-c36.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1145/3712285.3759776",
@@ -160,7 +202,21 @@
         "matchedTitle": "MetoHash: A Memory-Efficient and Traffic-Optimized Hashing Index on Hybrid PMem-DRAM Memories",
         "authorMatch": true
       },
-      "sourceTitle": "MetoHash: A Memory-Efficient and Traffic-Optimized Hashing Index on Hybrid PMem-DRAM Memories."
+      "sourceTitle": "MetoHash: A Memory-Efficient and Traffic-Optimized Hashing Index on Hybrid PMem-DRAM Memories.",
+      "imageFigure": "2",
+      "imageKind": "figure",
+      "imageAlt": "Extendible hashing index structure from MetoHash: A Memory-Efficient and Traffic-Optimized Hashing Index on Hybrid PMem-DRAM Memories.",
+      "imageCaption": "Figure 2 · 可扩展哈希索引结构 · © 2025 the owner/author(s)",
+      "imageCaptionEn": "Figure 2 · Extendible hashing index structure · © 2025 the owner/author(s)",
+      "imageCredit": "Zixiang Yu# et al., MetoHash: A Memory-Efficient and Traffic-Optimized Hashing Index on Hybrid PMem-DRAM Memories. SC'25 (2025). © 2025 the owner/author(s). https://doi.org/10.1145/3712285.3759776",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1145/3712285.3759776",
+      "imageSourcePageUrl": "https://doi.org/10.1145/3712285.3759776",
+      "imageSourcePaperId": "C36"
     },
     "C35": {
       "id": "paper-8",
@@ -171,7 +227,7 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-c35.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1145/3710848.3710856",
@@ -181,7 +237,21 @@
         "matchedTitle": "AC-Cache: A Memory-Efficient Caching System for Small Objects via Exploiting Access Correlations",
         "authorMatch": true
       },
-      "sourceTitle": "AC-Cache: A Memory-Efficient Caching System for Small Objects via Exploiting Access Correlations."
+      "sourceTitle": "AC-Cache: A Memory-Efficient Caching System for Small Objects via Exploiting Access Correlations.",
+      "imageFigure": "5",
+      "imageKind": "figure",
+      "imageAlt": "Correlation analysis example from AC-Cache: A Memory-Efficient Caching System for Small Objects via Exploiting Access Correlations.",
+      "imageCaption": "Figure 5 · 相关性分析示例 · © 2025 the owner/author(s)",
+      "imageCaptionEn": "Figure 5 · Correlation analysis example · © 2025 the owner/author(s)",
+      "imageCredit": "Fulin Nan et al., AC-Cache: A Memory-Efficient Caching System for Small Objects via Exploiting Access Correlations. PPoPP'25 (2025). © 2025 the owner/author(s). https://doi.org/10.1145/3710848.3710856",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1145/3710848.3710856",
+      "imageSourcePageUrl": "https://doi.org/10.1145/3710848.3710856",
+      "imageSourcePaperId": "C35"
     },
     "C34": {
       "id": "paper-9",
@@ -273,7 +343,7 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-c31.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1109/ccgrid59990.2024.00073",
@@ -283,7 +353,21 @@
         "matchedTitle": "ZUFS: Enhancing Stability and Endurance in Mobile Devices with Integrated Zoned Namespaces in Universal Flash Storage",
         "authorMatch": true
       },
-      "sourceTitle": "ZUFS: Enhancing Stability and Endurance in Mobile Devices with Integrated Zoned Namespaces in Universal Flash Storage."
+      "sourceTitle": "ZUFS: Enhancing Stability and Endurance in Mobile Devices with Integrated Zoned Namespaces in Universal Flash Storage.",
+      "imageFigure": "4",
+      "imageKind": "figure",
+      "imageAlt": "ZUFS dual data path from ZUFS: Enhancing Stability and Endurance in Mobile Devices with Integrated Zoned Namespaces in Universal Flash Storage.",
+      "imageCaption": "Figure 4 · ZUFS 双数据通路 · © 2024 IEEE",
+      "imageCaptionEn": "Figure 4 · ZUFS dual data path · © 2024 IEEE",
+      "imageCredit": "Pengbo Yan et al., ZUFS: Enhancing Stability and Endurance in Mobile Devices with Integrated Zoned Namespaces in Universal Flash Storage. CCGRID'24 (2024). © 2024 IEEE. https://doi.org/10.1109/ccgrid59990.2024.00073",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1109/ccgrid59990.2024.00073",
+      "imageSourcePageUrl": "https://doi.org/10.1109/ccgrid59990.2024.00073",
+      "imageSourcePaperId": "C31"
     },
     "C30": {
       "id": "paper-13",
@@ -294,7 +378,7 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-c30.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1109/hpca57654.2024.00092",
@@ -304,7 +388,21 @@
         "matchedTitle": "Mitigating Write Disturbance in Non-Volatile Memory via Coupling Machine Learning with Out-of-Place Updates",
         "authorMatch": true
       },
-      "sourceTitle": "Mitigating Write Disturbance in Non-Volatile Memory via Coupling Machine Learning with Out-of-Place Updates."
+      "sourceTitle": "Mitigating Write Disturbance in Non-Volatile Memory via Coupling Machine Learning with Out-of-Place Updates.",
+      "imageFigure": "6",
+      "imageKind": "figure",
+      "imageAlt": "LearnWD overview from Mitigating Write Disturbance in Non-Volatile Memory via Coupling Machine Learning with Out-of-Place Updates.",
+      "imageCaption": "Figure 6 · LearnWD 总览 · © 2024 IEEE",
+      "imageCaptionEn": "Figure 6 · LearnWD overview · © 2024 IEEE",
+      "imageCredit": "Ronglong Wu et al., Mitigating Write Disturbance in Non-Volatile Memory via Coupling Machine Learning with Out-of-Place Updates. HPCA'24 (2024). © 2024 IEEE. https://doi.org/10.1109/hpca57654.2024.00092",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1109/hpca57654.2024.00092",
+      "imageSourcePageUrl": "https://doi.org/10.1109/hpca57654.2024.00092",
+      "imageSourcePaperId": "C30"
     },
     "C29": {
       "id": "paper-14",
@@ -315,7 +413,7 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-c29.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1145/3555776.3577673",
@@ -325,7 +423,21 @@
         "matchedTitle": "CCFlash: A Correlation-Aware Compression Approach in Flash Memory",
         "authorMatch": true
       },
-      "sourceTitle": "CCFlash: A Correlation-Aware Compression Approach in Flash Memory."
+      "sourceTitle": "CCFlash: A Correlation-Aware Compression Approach in Flash Memory.",
+      "imageFigure": "2",
+      "imageKind": "figure",
+      "imageAlt": "CCFlash system architecture from CCFlash: A Correlation-Aware Compression Approach in Flash Memory.",
+      "imageCaption": "Figure 2 · CCFlash 系统架构 · © 2023 ACM",
+      "imageCaptionEn": "Figure 2 · CCFlash system architecture · © 2023 ACM",
+      "imageCredit": "Jianqiang Chen et al., CCFlash: A Correlation-Aware Compression Approach in Flash Memory. SAC'23 (2023). © 2023 ACM. https://doi.org/10.1145/3555776.3577673",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1145/3555776.3577673",
+      "imageSourcePageUrl": "https://doi.org/10.1145/3555776.3577673",
+      "imageSourcePaperId": "C29"
     },
     "C28": {
       "id": "paper-15",
@@ -464,7 +576,7 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-c23.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1109/icdcs51616.2021.00040",
@@ -474,7 +586,21 @@
         "matchedTitle": "When Delta Sync Meets Message-Locked Encryption: a Feature-based Delta Sync Scheme for Encrypted Cloud Storage",
         "authorMatch": true
       },
-      "sourceTitle": "When Delta Sync Meets Message-Locked Encryption: a Feature-based Delta Sync Scheme for Encrypted Cloud Storage."
+      "sourceTitle": "When Delta Sync Meets Message-Locked Encryption: a Feature-based Delta Sync Scheme for Encrypted Cloud Storage.",
+      "imageFigure": "5",
+      "imageKind": "figure",
+      "imageAlt": "FeatureSync architecture from When Delta Sync Meets Message-Locked Encryption: a Feature-based Delta Sync Scheme for Encrypted Cloud Storage.",
+      "imageCaption": "Figure 5 · FeatureSync 系统架构 · © 2021 IEEE",
+      "imageCaptionEn": "Figure 5 · FeatureSync architecture · © 2021 IEEE",
+      "imageCredit": "Suzhen Wu et al., When Delta Sync Meets Message-Locked Encryption: a Feature-based Delta Sync Scheme for Encrypted Cloud Storage. ICDCS'21 (2021). © 2021 IEEE. https://doi.org/10.1109/icdcs51616.2021.00040",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1109/icdcs51616.2021.00040",
+      "imageSourcePageUrl": "https://doi.org/10.1109/icdcs51616.2021.00040",
+      "imageSourcePaperId": "C23"
     },
     "C22": {
       "id": "paper-21",
@@ -1051,7 +1177,7 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-j29.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1145/3801101",
@@ -1061,7 +1187,21 @@
         "matchedTitle": "FlexRT: Enabling Flexible and Efficient Redundancy Transitioning in Erasure-Coded Systems",
         "authorMatch": true
       },
-      "sourceTitle": "FlexRT: Enabling Flexible and Efficient Redundancy Transitioning in Erasure-Coded Systems."
+      "sourceTitle": "FlexRT: Enabling Flexible and Efficient Redundancy Transitioning in Erasure-Coded Systems.",
+      "imageFigure": "9",
+      "imageKind": "figure",
+      "imageAlt": "FlexRT system architecture from FlexRT: Enabling Flexible and Efficient Redundancy Transitioning in Erasure-Coded Systems.",
+      "imageCaption": "Figure 9 · FlexRT 系统架构 · © 2026 the owner/author(s) · CC BY 4.0",
+      "imageCaptionEn": "Figure 9 · FlexRT system architecture · © 2026 the owner/author(s) · CC BY 4.0",
+      "imageCredit": "Fulin Nan et al., FlexRT: Enabling Flexible and Efficient Redundancy Transitioning in Erasure-Coded Systems. TACO (2026). © 2026 the owner/author(s) · CC BY 4.0. https://doi.org/10.1145/3801101",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1145/3801101",
+      "imageSourcePageUrl": "https://doi.org/10.1145/3801101",
+      "imageSourcePaperId": "J29"
     },
     "J28": {
       "id": "paper-44",
@@ -1072,7 +1212,7 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-j28.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1145/3806051",
@@ -1082,7 +1222,21 @@
         "matchedTitle": "SRIndex: Bridging the Last Mile between Learned-Index Scalability and Workload Dynamics for Memory Pooling Systems",
         "authorMatch": true
       },
-      "sourceTitle": "SRIndex: Bridging the Last Mile between Learned-Index Scalability and Workload Dynamics for Memory Pooling Systems."
+      "sourceTitle": "SRIndex: Bridging the Last Mile between Learned-Index Scalability and Workload Dynamics for Memory Pooling Systems.",
+      "imageFigure": "7",
+      "imageKind": "figure",
+      "imageAlt": "SRIndex overview from SRIndex: Bridging the Last Mile between Learned-Index Scalability and Workload Dynamics for Memory Pooling Systems.",
+      "imageCaption": "Figure 7 · SRIndex 总览 · © 2026 the owner/author(s) · CC BY 4.0",
+      "imageCaptionEn": "Figure 7 · SRIndex overview · © 2026 the owner/author(s) · CC BY 4.0",
+      "imageCredit": "Zhiwei Yang# et al., SRIndex: Bridging the Last Mile between Learned-Index Scalability and Workload Dynamics for Memory Pooling Systems. TOS (2026). © 2026 the owner/author(s) · CC BY 4.0. https://doi.org/10.1145/3806051",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1145/3806051",
+      "imageSourcePageUrl": "https://doi.org/10.1145/3806051",
+      "imageSourcePaperId": "J28"
     },
     "J27": {
       "id": "paper-45",
@@ -1093,7 +1247,7 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-j27.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1145/3767333",
@@ -1103,7 +1257,21 @@
         "matchedTitle": "Looking Back to Move Forward: Unveiling the Mysteries of HBM Errors to Predict Future Failures",
         "authorMatch": true
       },
-      "sourceTitle": "Looking Back to Move Forward: Unveiling the Mysteries of HBM Errors to Predict Future Failures."
+      "sourceTitle": "Looking Back to Move Forward: Unveiling the Mysteries of HBM Errors to Predict Future Failures.",
+      "imageFigure": "14",
+      "imageKind": "figure",
+      "imageAlt": "Calchas overview from Looking Back to Move Forward: Unveiling the Mysteries of HBM Errors to Predict Future Failures.",
+      "imageCaption": "Figure 14 · Calchas 系统总览 · © 2026 the owner/author(s)",
+      "imageCaptionEn": "Figure 14 · Calchas overview · © 2026 the owner/author(s)",
+      "imageCredit": "Shuyue Zhou et al., Looking Back to Move Forward: Unveiling the Mysteries of HBM Errors to Predict Future Failures. TOS (2026). © 2026 the owner/author(s). https://doi.org/10.1145/3767333",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1145/3767333",
+      "imageSourcePageUrl": "https://doi.org/10.1145/3767333",
+      "imageSourcePaperId": "J27"
     },
     "J26": {
       "id": "paper-46",
@@ -1114,7 +1282,7 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-j26.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1145/3767319",
@@ -1124,7 +1292,21 @@
         "matchedTitle": "From In-Place Updates to Out-of-Place Selections: Reconsidering Write Disturbance in Non-Volatile Memory",
         "authorMatch": true
       },
-      "sourceTitle": "From In-Place Updates to Out-of-Place Selections: Reconsidering Write Disturbance in Non-Volatile Memory."
+      "sourceTitle": "From In-Place Updates to Out-of-Place Selections: Reconsidering Write Disturbance in Non-Volatile Memory.",
+      "imageFigure": "6",
+      "imageKind": "figure",
+      "imageAlt": "LearnWD overview from From In-Place Updates to Out-of-Place Selections: Reconsidering Write Disturbance in Non-Volatile Memory.",
+      "imageCaption": "Figure 6 · LearnWD 系统总览 · © 2026 the owner/author(s)",
+      "imageCaptionEn": "Figure 6 · LearnWD overview · © 2026 the owner/author(s)",
+      "imageCredit": "Shuyue Zhou# et al., From In-Place Updates to Out-of-Place Selections: Reconsidering Write Disturbance in Non-Volatile Memory. TOS (2026). © 2026 the owner/author(s). https://doi.org/10.1145/3767319",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1145/3767319",
+      "imageSourcePageUrl": "https://doi.org/10.1145/3767319",
+      "imageSourcePaperId": "J26"
     },
     "J25": {
       "id": "paper-47",
@@ -1135,7 +1317,7 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-j25.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1145/3705895",
@@ -1145,7 +1327,21 @@
         "matchedTitle": "TPRepair: Tree-based Pipelined Repair in Clustered Storage Systems",
         "authorMatch": true
       },
-      "sourceTitle": "TPRepair: Tree-Based Pipelined Repair in Clustered Storage Systems."
+      "sourceTitle": "TPRepair: Tree-Based Pipelined Repair in Clustered Storage Systems.",
+      "imageFigure": "10",
+      "imageKind": "figure",
+      "imageAlt": "TPRepair system architecture from TPRepair: Tree-Based Pipelined Repair in Clustered Storage Systems.",
+      "imageCaption": "Figure 10 · TPRepair 系统架构 · © 2025 the owner/author(s) · CC BY 4.0",
+      "imageCaptionEn": "Figure 10 · TPRepair system architecture · © 2025 the owner/author(s) · CC BY 4.0",
+      "imageCredit": "Jiahui Yang et al., TPRepair: Tree-Based Pipelined Repair in Clustered Storage Systems. TACO (2025). © 2025 the owner/author(s) · CC BY 4.0. https://doi.org/10.1145/3705895",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1145/3705895",
+      "imageSourcePageUrl": "https://doi.org/10.1145/3705895",
+      "imageSourcePaperId": "J25"
     },
     "J24": {
       "id": "paper-48",
@@ -1182,7 +1378,7 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-j23.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1145/3672077",
@@ -1192,7 +1388,21 @@
         "matchedTitle": "Achieving Tunable Erasure Coding with Cluster-Aware Redundancy Transitioning",
         "authorMatch": true
       },
-      "sourceTitle": "Achieving Tunable Erasure Coding with Cluster-Aware Redundancy Transitioning."
+      "sourceTitle": "Achieving Tunable Erasure Coding with Cluster-Aware Redundancy Transitioning.",
+      "imageFigure": "11",
+      "imageKind": "figure",
+      "imageAlt": "ClusterRT system architecture from Achieving Tunable Erasure Coding with Cluster-Aware Redundancy Transitioning.",
+      "imageCaption": "Figure 11 · ClusterRT 系统架构 · © 2024 the owner/author(s) · CC BY 4.0",
+      "imageCaptionEn": "Figure 11 · ClusterRT system architecture · © 2024 the owner/author(s) · CC BY 4.0",
+      "imageCredit": "Feng Zhang et al., Achieving Tunable Erasure Coding with Cluster-Aware Redundancy Transitioning. TACO (2024). © 2024 the owner/author(s) · CC BY 4.0. https://doi.org/10.1145/3672077",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1145/3672077",
+      "imageSourcePageUrl": "https://doi.org/10.1145/3672077",
+      "imageSourcePaperId": "J23"
     },
     "J22": {
       "id": "paper-50",
@@ -1203,7 +1413,7 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-j22.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1109/tc.2024.3398490",
@@ -1213,7 +1423,21 @@
         "matchedTitle": "Relieving Write Disturbance for Phase Change Memory With RESET-Aware Data Encoding",
         "authorMatch": true
       },
-      "sourceTitle": "Relieving Write Disturbance for Phase Change Memory with RESET-Aware Data Encoding."
+      "sourceTitle": "Relieving Write Disturbance for Phase Change Memory with RESET-Aware Data Encoding.",
+      "imageFigure": "8",
+      "imageKind": "figure",
+      "imageAlt": "Adaptive granularity encoding from Relieving Write Disturbance for Phase Change Memory with RESET-Aware Data Encoding.",
+      "imageCaption": "Figure 8 · 自适应粒度编码 · © 2024 IEEE",
+      "imageCaptionEn": "Figure 8 · Adaptive granularity encoding · © 2024 IEEE",
+      "imageCredit": "Ronglong Wu et al., Relieving Write Disturbance for Phase Change Memory with RESET-Aware Data Encoding. TC (2024). © 2024 IEEE. https://doi.org/10.1109/tc.2024.3398490",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1109/tc.2024.3398490",
+      "imageSourcePageUrl": "https://doi.org/10.1109/tc.2024.3398490",
+      "imageSourcePaperId": "J22"
     },
     "J21": {
       "id": "paper-51",
@@ -1224,7 +1448,7 @@
       "homepage": false,
       "codeUrl": null,
       "bibtex": null,
-      "image": null,
+      "image": "assets/images/papers/paper-j21.webp",
       "pdfUrl": null,
       "arxivUrl": null,
       "doi": "10.1145/3607536",
@@ -1234,7 +1458,21 @@
         "matchedTitle": "FASTSync: A FAST Delta Sync Scheme for Encrypted Cloud Storage in High-bandwidth Network Environments",
         "authorMatch": true
       },
-      "sourceTitle": "FASTSync: a FAST Delta Sync Scheme for Encrypted Cloud Storage in High-Bandwidth Network Environments."
+      "sourceTitle": "FASTSync: a FAST Delta Sync Scheme for Encrypted Cloud Storage in High-Bandwidth Network Environments.",
+      "imageFigure": "7",
+      "imageKind": "figure",
+      "imageAlt": "FASTSync architecture from FASTSync: a FAST Delta Sync Scheme for Encrypted Cloud Storage in High-Bandwidth Network Environments.",
+      "imageCaption": "Figure 7 · FASTSync 系统架构 · © 2023 the owner/author(s)",
+      "imageCaptionEn": "Figure 7 · FASTSync architecture · © 2023 the owner/author(s)",
+      "imageCredit": "Suzhen Wu et al., FASTSync: a FAST Delta Sync Scheme for Encrypted Cloud Storage in High-Bandwidth Network Environments. TOS (2023). © 2023 the owner/author(s). https://doi.org/10.1145/3607536",
+      "imagePermission": {
+        "status": "lab-authorized-public-website",
+        "basis": "The lab maintainer provided this paper PDF and asked that representative paper figures be added to the official lab website.",
+        "scope": "The selected original figure only; full PDFs are not published."
+      },
+      "imageSourceUrl": "https://doi.org/10.1145/3607536",
+      "imageSourcePageUrl": "https://doi.org/10.1145/3607536",
+      "imageSourcePaperId": "J21"
     },
     "J20": {
       "id": "paper-52",
