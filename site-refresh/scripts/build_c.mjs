@@ -59,7 +59,7 @@ function home() {
 <section class="home-research">${heading('研究方向','research.html','详细介绍')}<ul class="research-brief">${d.research.map(r=>`<li>${r.image?`<a class="research-image-link" href="research.html#${e(r.id)}"><img src="../${e(r.image)}" alt="${e(r.imageAlt||r.title+'研究示意图')}" width="880" height="500" loading="lazy"></a>`:''}<h3><a href="research.html#${e(r.id)}">${e(r.title)}</a></h3><p>${e(r.description)}</p></li>`).join('')}</ul></section>
 <div class="home-columns">
 <section class="home-papers">${heading('论文选登', 'publications.html')}<ol class="brief-papers">${selected(d.papers,6).map(p => `<li><p class="home-entry-meta brief-paper-meta"><span class="home-paper-venue">${e(p.venueShort || p.category)}</span>${p.year?`<span>${e(p.year)}</span>`:''}</p><h3><a href="publications.html#${e(p.id)}">${e(p.title)}</a></h3></li>`).join('')}</ol></section>
-<section class="home-news">${heading('新闻资讯', 'news.html')}<ul class="brief-news">${selected(d.news,6).map(n=>`<li class="home-news-item"><p class="home-entry-meta"><time datetime="${e(n.date)}">${e(n.date)}</time><span class="home-news-type">${e(n.type)}</span></p><h3><a href="news/${e(n.id)}.html">${e(n.title)}</a></h3></li>`).join('')}</ul></section></div>
+<section class="home-news">${heading('新闻资讯', 'news.html')}<ul class="brief-news">${selected(d.news,8).map(n=>`<li class="home-news-item"><time datetime="${e(n.date)}">${e(n.date)}</time><div class="home-news-copy"><h3><a href="news/${e(n.id)}.html">${e(n.title)}</a></h3><span class="home-news-type">${e(n.type)}</span></div></li>`).join('')}</ul></section></div>
 <div class="home-bottom"><section>${heading('招生与交流', 'join.html', '联系导师')}<p>${e(d.join.description)}</p><ul class="home-join">${d.join.items.slice(0,2).map(item=>`<li>${e(item)}</li>`).join('')}</ul></section><section>${heading('毕业生风采', 'alumni.html', '校友记录')}<p>按年份查看毕业生与离组成员记录。</p><ul class="home-alumni">${selected(d.alumni,3).map(a=>`<li><span>${e(a.name)}</span><span>${e(a.year)} 届 · ${e(a.degree)}</span></li>`).join('')}</ul></section></div>`, '', true);
 }
 
@@ -159,6 +159,6 @@ for (const [name, content] of files) {
   await mkdir(path.dirname(path.join(out,name)), {recursive:true});
   await writeFile(path.join(out,name),content,'utf8');
 }
-console.log(`C 版已生成 ${files.length} 个静态页面；首页最多 6 篇论文、6 条新闻，独立栏目保留全部资料。`);
+console.log(`C 版已生成 ${files.length} 个静态页面；首页最多 6 篇论文、8 条新闻，独立栏目保留全部资料。`);
 
 await writeFile(path.join(out,'generated-pages.json'),JSON.stringify([...current],null,2)+'\n','utf8');
