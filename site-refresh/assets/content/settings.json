@@ -9,6 +9,17 @@
   "affiliation": "厦门大学 · 信息学院",
   "mission": "高效、可靠、先进的系统研究",
   "heroTitle": "面向智能存储，探索系统的边界。",
+  "homepagePresentation": {
+    "coverImage": "assets/images/old-site/home-1.png",
+    "coverAlt": {"zh": "厦门大学校园景色", "en": "Xiamen University campus"},
+    "focus": {"zh": "智能存储与系统研究", "en": "Intelligent Storage & Systems"},
+    "themes": {"zh": "新兴存储器件 · 数据可靠性 · 存储系统", "en": "Emerging memory · Reliability · Storage systems"},
+    "researchExamples": [
+      {"paperId": "C33", "name": "UniMem", "label": {"zh": "分离式内存", "en": "Disaggregated memory"}},
+      {"paperId": "C24", "name": "RepairBoost", "label": {"zh": "纠删码修复", "en": "Erasure-coded recovery"}},
+      {"paperId": "C35", "name": "AC-Cache", "label": {"zh": "小对象缓存", "en": "Small-object caching"}}
+    ]
+  },
   "contact": "shenzr@xmu.edu.cn",
   "alternateContact": "zhirong.shen2601@gmail.com",
   "address": "厦门市翔安区厦门大学翔安校区西部片区3号楼101",

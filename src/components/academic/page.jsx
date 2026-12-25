@@ -27,5 +27,6 @@ export function Head({pageContext,data}) {
   <link rel="stylesheet" href="/academic/assets/css/academic.css"/>
   <link rel="stylesheet" href="/academic/assets/css/visual-refresh.css"/>
   <link rel="stylesheet" href="/academic/assets/css/typography.css"/>
+  {pageContext.original==='index.html'&&<link rel="stylesheet" href="/academic/assets/css/homepage.css"/>}
  </>;
 }
