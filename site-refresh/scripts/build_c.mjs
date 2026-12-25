@@ -2,10 +2,16 @@
 import { readFile, writeFile, mkdir, unlink } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 import { readContent, validateContent } from './content-store.mjs';
 import {navigation,localizeMarkup} from './i18n.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+// Let returning visitors receive matching markup and styles after each update.
+const stylesheetVersions = Object.fromEntries(await Promise.all(
+  ['academic.css', 'visual-refresh.css', 'typography.css', 'homepage.css'].map(async name =>
+    [name, createHash('sha256').update(await readFile(path.join(root, 'assets/css', name))).digest('hex').slice(0, 12)])
+));
 const d = validateContent(await readContent());
 const language=d._language||'zh';
 const out = process.env.BUILD_C_OUTPUT || path.join(root, 'c');
@@ -48,14 +54,15 @@ ${home ? '' : `<div class="page-heading wrap"><div class="breadcrumb"><a href="$
 <footer class="site-footer"><div class="footer-main wrap"><div><strong>${e(d.name)}</strong><p>${e(d.affiliation)}</p></div><div><p>联系邮箱：${mail(d.contact)}</p><p>${e(d.address)}</p></div><div class="footer-links"><a href="${relative}join.html">招生与联系</a><a href="${relative}about.html">关于我们</a></div></div><div class="footer-bottom wrap"><span>iSys Laboratory · Xiamen University</span><a href="#main">返回顶部 ↑</a></div></footer></body></html>\n`;
   const links=nav.map(([id,zh,en])=>`<a href="${relative}${id}.html"${active===id?' aria-current="page"':''}><span class="nav-primary" lang="${language==='en'?'en':'zh-CN'}">${language==='en'?en:zh}</span><span class="nav-secondary" lang="${language==='en'?'zh-CN':'en'}">${language==='en'?zh:en}</span></a>`).join('');
   const localized=localizeMarkup(html,language).replaceAll('assets/images/research-overview.svg',language==='en'?'assets/images/research/en/research-overview.svg':'assets/images/research-overview.svg');
-  return localized.replace('</head>',`<link rel="stylesheet" href="${asset}assets/css/typography.css">${home?`<link rel="stylesheet" href="${asset}assets/css/homepage.css">`:''}</head>`).replace('<!--NAV-LINKS-->',links).replace('<!--LANGUAGE-SWITCH-->',switchLink);
+  return localized.replace('</head>',`<link rel="stylesheet" href="${asset}assets/css/typography.css">${home?`<link rel="stylesheet" href="${asset}assets/css/homepage.css">`:''}</head>`).replace('<!--NAV-LINKS-->',links).replace('<!--LANGUAGE-SWITCH-->',switchLink)
+    .replace(/(assets\/css\/)([a-z-]+\.css)"/g, (_, prefix, name) => `${prefix}${name}?v=${stylesheetVersions[name]}"`);
 }
 
 function home() {
   const teacher = d.members.find(m => m.role === '教师');
   const presentation=d.homepagePresentation;
   return layout('首页', 'index', `<section class="home-cover" aria-labelledby="home-title"><div class="home-cover-copy"><p class="home-cover-affiliation">${e(d.affiliation)}</p><h1 id="home-title">${e(d.name)}</h1><p class="home-cover-focus">${e(presentation.focus[language])}</p><p class="home-cover-themes">${e(presentation.themes[language])}</p></div><figure class="home-cover-media"><img src="../${e(presentation.coverImage)}" width="${e(presentation.coverWidth)}" height="${e(presentation.coverHeight)}" alt="${e(presentation.coverAlt[language])}" fetchpriority="high"><figcaption><a href="${e(presentation.coverSourceUrl)}" target="_blank" rel="noopener noreferrer" title="${e(presentation.coverCredit[language])}">${e(presentation.coverCaption[language])}</a></figcaption></figure></section>
-<section class="home-intro" aria-labelledby="home-intro-title"><div class="block-heading"><h2 id="home-intro-title">${language==='en'?'About iSys':'实验室简介'}</h2><span class="home-section-kicker" lang="${language==='en'?'zh-CN':'en'}">${language==='en'?'关于实验室':'ABOUT iSYS'}</span></div><div class="home-intro-copy">${introductionParagraphs()}<p class="intro-sub"><a href="people/${e(teacher.id)}.html">沈志荣教授介绍<span aria-hidden="true"> ↗</span></a><a href="join.html">招生与联系<span aria-hidden="true"> ↗</span></a></p></div></section>
+<section class="home-intro" aria-labelledby="home-intro-title"><div class="block-heading"><h2 id="home-intro-title">${language==='en'?'About iSys':'实验室简介'}</h2></div><div class="home-intro-copy">${introductionParagraphs()}<p class="intro-sub"><a href="people/${e(teacher.id)}.html">沈志荣教授介绍<span aria-hidden="true"> ↗</span></a><a href="join.html">招生与联系<span aria-hidden="true"> ↗</span></a></p></div></section>
 <section class="home-research">${heading('研究方向','research.html','详细介绍')}<ul class="research-brief">${d.research.map(r=>`<li>${r.image?`<a class="research-image-link" href="research.html#${e(r.id)}"><img src="../${e(r.image)}" alt="${e(r.imageAlt||r.title+'研究示意图')}" width="880" height="500" loading="lazy"></a>`:''}<h3><a href="research.html#${e(r.id)}">${e(r.title)}</a></h3><p>${e(r.description)}</p></li>`).join('')}</ul></section>
 <div class="home-columns">
 <section class="home-papers">${heading('论文选登', 'publications.html')}<ol class="brief-papers">${selected(d.papers,6).map(p => `<li><p class="home-entry-meta brief-paper-meta"><span class="home-paper-venue">${e(p.venueShort || p.category)}</span>${p.year?`<span>${e(p.year)}</span>`:''}</p><h3><a href="publications.html#${e(p.id)}">${e(p.title)}</a></h3></li>`).join('')}</ol></section>

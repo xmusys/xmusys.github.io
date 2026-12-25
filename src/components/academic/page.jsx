@@ -24,9 +24,6 @@ export function Head({pageContext,data}) {
   {['zh','en'].map(language=><link key={language} rel="alternate" hrefLang={language==='zh'?'zh-CN':'en'} href={'https://xmusys.github.io'+pageContext.alternates[language]}/>)}
   <link rel="icon" href="/academic/assets/images/favicon.svg" type="image/svg+xml"/>
   <link rel="preload" href="/academic/assets/fonts/noto-sans-sc-academic.woff2" as="font" type="font/woff2" crossOrigin="anonymous"/>
-  <link rel="stylesheet" href="/academic/assets/css/academic.css"/>
-  <link rel="stylesheet" href="/academic/assets/css/visual-refresh.css"/>
-  <link rel="stylesheet" href="/academic/assets/css/typography.css"/>
-  {pageContext.original==='index.html'&&<link rel="stylesheet" href="/academic/assets/css/homepage.css"/>}
+  {pageContext.stylesheets.map(href=><link key={href} rel="stylesheet" href={href}/>)}
  </>;
 }

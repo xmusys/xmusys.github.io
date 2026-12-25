@@ -123,6 +123,7 @@ if(process.argv.includes('--built')){
   }
  }
  const checked=new Set();let localLinks=0;
+ const stylesheetVersions=new Map();
  const routeFile=route=>path.join(publicRoot,route.replace(/^\//,''),route.endsWith('/')?'index.html':'');
  for(const {path:route} of pages){
   const file=routeFile(route),html=await readFile(file,'utf8');
@@ -135,6 +136,15 @@ if(process.argv.includes('--built')){
   assert(alternate&&alternate.original===current.original&&alternate.language===other,route+' 语言切换未对应当前页面');
   assert(html.includes(`data-language-switch href="${alternate.path}"`),route+' 缺少对应语言切换');
   assert(html.includes('typography.css'),route+' 缺少共享字体规则');
+  assert.equal(current.stylesheets.length,current.original==='index.html'?4:3,route+' 样式加载顺序或数量错误');
+  for(const href of current.stylesheets){
+   const match=href.match(/^\/academic\/assets\/css\/([a-z-]+\.css)\?v=([a-f0-9]{12})$/);
+   assert(match,route+' 样式缺少内容版本号：'+href);
+   if(!stylesheetVersions.has(match[1]))stylesheetVersions.set(match[1],crypto.createHash('sha256').update(await readFile(path.join(publicRoot,'academic/assets/css',match[1]))).digest('hex').slice(0,12));
+   assert.equal(match[2],stylesheetVersions.get(match[1]),route+' 样式版本与构建文件不一致');
+   assert(html.includes(`href="${href}"`),route+' 未加载对应版本的样式');
+  }
+  if(current.original==='index.html')assert(!html.includes('home-section-kicker'),route+' 仍有多余的简介副标题');
   assert(html.includes('class="nav-secondary"'),route+' 缺少中英双行导航');
   for(const [,raw] of html.matchAll(/\b(?:href|src)="([^"]*)"/g)){
    const href=raw.replace(/&amp;/g,'&');if(/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href))continue;

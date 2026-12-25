@@ -48,7 +48,8 @@ for(const language of ['zh','en']){
   return `${attr}="${routes[language][key]}${suffix}"`;
  });
  let body=html.match(/<body>([\s\S]*?)<\/body>/)[1];
- pages.push({path:routes[language][file],language,title:html.match(/<title>(.*?)<\/title>/)[1],description:html.match(/<meta name="description" content="([^"]*)"/)[1],body,original:file,alternates:{zh:routes.zh[file],en:routes.en[file]}});
+ const stylesheets=[...html.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)].map(match=>match[1]);
+ pages.push({path:routes[language][file],language,title:html.match(/<title>(.*?)<\/title>/)[1],description:html.match(/<meta name="description" content="([^"]*)"/)[1],stylesheets,body,original:file,alternates:{zh:routes.zh[file],en:routes.en[file]}});
  }
 }
 // Keep the former English entry as a real page alias, including without JavaScript.
