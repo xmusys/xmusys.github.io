@@ -1,8 +1,8 @@
 # ERAS 旧站内容迁入记录
 
-**2026-12-14 补充：**此次继续读取 18 位成员的个人页，迁入简介、教育经历和奖项，而不仅是团队列表。南福麟、林正刚使用可访问的英文版本作回退。额外核查 Crossref 题名/作者和 USENIX 官方会议页，补充 62 个出版入口及 3 个 PDF；一条会议/期刊同名 DOI 候选因歧义排除。来源记录见 `assets/content/link-audit.json`。主内容迁为 JSON，本地表单保存会自动输出 JS 与静态页。
+**2026-12-14 补充**：此次继续读取 18 位成员的个人页，迁入简介、教育经历和奖项，而不仅是团队列表。南福麟、林正刚使用可访问的英文版本作回退。额外核查 Crossref 题名/作者和 USENIX 官方会议页，补充 62 个出版入口及 3 个 PDF；一条会议/期刊同名 DOI 候选因歧义排除。来源记录见 `assets/content/link-audit.json`。主内容迁为 JSON，本地表单保存会自动输出 JS 与静态页。
 
-**后续 C 版更新：**迁入数据未丢弃。完整论文、新闻、成员与校友现已生成到本地 `c/` 独立栏目；“完整列表暂链接旧站”只描述 A/B 迁入时状态。C 首页只保留 3 篇论文与 6 条新闻，新增本地静态页与筛选，见 `C_VERSION.md`。
+**后续 C 版更新**：迁入数据未丢弃。完整论文、新闻、成员与校友现已生成到本地 `c/` 独立栏目；“完整列表暂链接旧站”只描述 A/B 迁入时状态。C 首页只保留 3 篇论文与 6 条新闻，新增本地静态页与筛选，见 `C_VERSION.md`。
 
 迁入日期：2026-12-13。来源为用户提供的实验室旧站：https://xmusys.github.io/ 。本次更新 A/B 首页的数据与图片，不开发全部子页面，不对旧站进行写入。
 
@@ -57,4 +57,4 @@
 - CCF A 类会议名称对照官方推荐目录：[体系结构、并行分布与存储](https://www.ccf.org.cn/Academic_Evaluation/ARCH_DCP_SS/)、[计算机网络](https://www.ccf.org.cn/Academic_Evaluation/CN/)、[数据库、数据挖掘与内容检索](https://www.ccf.org.cn/Academic_Evaluation/DM_CS/)。简介所列 ISCA、HPCA、SC、FAST、PPoPP、USENIX ATC、INFOCOM、ICDE 均在对应 A 类会议范围；期刊另行表述，不把所有期刊笼统称作 A 类会议。
 - MetoHash 入围 SC 2025 最佳学生论文奖，依据导师主页的 “Best Student Paper Award Finalist” 及现有 `news-13`；不写成获得最佳学生论文奖。
 - 华为奥林帕斯奖、蚂蚁 InTech-Future 奖及 InTech 奖学金，依据旧站及已迁入的 `news-2`、`news-3`。简介未扩写为未经独立证实的奖项等级或“全球唯一”。
-- 参考 ASC 的成果、资助、奖项叙述方式，参考 MAC 的研究定位与合作展示；具体段落、加粗与跨页内容复用是本项目新增设计。当前简介 3 段，重点由本地表单 `introductionHighlights` 维护，无需写 HTML。\n
+- 参考 ASC 的成果、资助、奖项叙述方式，参考 MAC 的研究定位与合作展示；具体段落、加粗与跨页内容复用是本项目新增设计。当前简介 3 段，重点由本地表单 `introductionHighlights` 维护，无需写 HTML。

@@ -1,6 +1,6 @@
 # 本地内容编辑工具
 
-**部署背景更新：**导师已回复先使用 GitHub 域名。编辑工具继续在本机运行，保存后用 `node scripts/export_pages.mjs` 生成发布目录，再由有仓库权限的成员发布到 GitHub Pages；Pages 不运行本地编辑服务。详见 `GITHUB_PAGES.md`，本次尚未上传。
+**部署背景更新**：导师已回复先使用 GitHub 域名。编辑工具继续在本机运行，保存后用 `node scripts/export_pages.mjs` 生成发布目录，再由有仓库权限的成员发布到 GitHub Pages；Pages 不运行本地编辑服务。详见 `GITHUB_PAGES.md`，本次尚未上传。
 
 这个工具用于实验室成员在浏览器里维护内容，避免直接改 HTML 或 JavaScript。它只在当前电脑上运行，不是公开网站后台，不需要数据库、境外服务或购买服务器。用户已选择先使用本地编辑工具；当前发布方向为 GitHub Pages。
 
