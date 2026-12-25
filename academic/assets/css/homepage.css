@@ -16,7 +16,6 @@
 .home .block-heading{margin-bottom:26px;padding-bottom:14px;border-bottom-color:var(--home-rule)}
 .home .block-heading:after{height:2px;width:42px}
 .home .block-heading h2{color:#19344f;font-size:25px;font-weight:600;line-height:1.5}
-.home .home-section-kicker{font-size:11px;letter-spacing:.14em;color:#6b7987;font-weight:400;line-height:1.6}
 .home .home-intro-copy{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 46px;min-width:0}
 .home .home-intro-copy>p{font-size:16px;line-height:2;color:var(--home-text);margin:0;overflow-wrap:break-word}
 .home .home-intro-copy>p:first-child{grid-column:1/-1;font-size:17px;line-height:1.95;color:#273d50;padding-bottom:24px;border-bottom:1px solid #d5dde5}
@@ -30,8 +29,8 @@ html:lang(zh-CN) .home .home-intro-copy>p:not(.intro-sub){text-indent:2em}
 .home .research-brief p{font-size:16px;line-height:1.95;color:#4b5864}
 .home .research-image-link{margin-bottom:19px}
 .home .research-brief li{padding-top:6px}
-.home .home-columns{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:0 46px;align-items:start;margin-top:52px}
-.home .home-columns>.home-papers,.home .home-columns>.home-news{display:block;min-width:0;order:0}
+.home .home-columns{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);grid-template-areas:none;grid-template-rows:none;gap:0 46px;align-items:start;margin-top:52px}
+.home .home-columns>.home-papers,.home .home-columns>.home-news{display:block;min-width:0;grid-area:auto;order:0}
 .home .home-columns>.home-papers{grid-column:1}
 .home .home-columns>.home-news{grid-column:2}
 .home .home-columns .block-heading{margin:0;padding:0 0 16px;align-items:baseline}
@@ -74,6 +73,7 @@ html:lang(en) .home .home-intro-copy>p{line-height:1.95}
  .home-cover-media{min-height:300px}
  .home .home-columns{grid-template-columns:minmax(0,1fr);row-gap:38px}
  .home .home-columns>.home-papers,.home .home-columns>.home-news{grid-column:auto}
+ .home .home-columns>.home-news{order:-1}
 }
 @media(max-width:767px){
  .home>.home-cover{display:flex;flex-direction:column;margin-top:20px}
@@ -88,7 +88,6 @@ html:lang(en) .home .home-intro-copy>p{line-height:1.95}
  .home>.home-intro{margin-top:35px}
  .home .block-heading{margin-bottom:22px;padding-bottom:12px;gap:15px}
  .home .block-heading h2{font-size:23px}
- .home .home-section-kicker{font-size:10px;letter-spacing:.1em}
  .home .home-intro-copy{grid-template-columns:minmax(0,1fr);row-gap:20px}
  .home .home-intro-copy>p,.home .home-intro-copy>p:first-child{font-size:16px;line-height:1.95;margin:0}
  .home .home-intro-copy>p:first-child{padding-bottom:20px}
