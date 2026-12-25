@@ -10,8 +10,14 @@
   "mission": "高效、可靠、先进的系统研究",
   "heroTitle": "面向智能存储，探索系统的边界。",
   "homepagePresentation": {
-    "coverImage": "assets/images/old-site/home-1.png",
-    "coverAlt": {"zh": "厦门大学校园景色", "en": "Xiamen University campus"},
+    "coverImage": "assets/images/campus/informatics-building.webp",
+    "coverWidth": 1600,
+    "coverHeight": 850,
+    "coverAlt": {"zh": "厦门大学信息学院院楼正面实景", "en": "School of Informatics building at Xiamen University"},
+    "coverCaption": {"zh": "厦门大学信息学院", "en": "School of Informatics · Xiamen University"},
+    "coverSourceUrl": "https://informatics.xmu.edu.cn/info/2531/198771.htm",
+    "coverSourceImageUrl": "https://informatics.xmu.edu.cn/virtual_attach_file.vsb?afc=5LmUCsoRC8nRVRMQ8lDLlQ7oRU8MNCq4UzvaL77bMNQRL8-0gihFp2hmCIa0M1yiokyYL1ysMl-aLN-bolUZLmC8MmMVMlW2MlLioRAkoRfFU4lsU474nNrFLNCaUzUJqjfjo4OeoDTJQthYpIV8qIM4L1hXptQ0gY84gY84gtA8pUpcc&oid=2125615903&e=.jpg",
+    "coverCredit": {"zh": "图片来源：厦门大学信息学院官网“学院风采”", "en": "Photo: School of Informatics, Xiamen University, official college gallery"},
     "focus": {"zh": "智能存储与系统研究", "en": "Intelligent Storage & Systems"},
     "themes": {"zh": "新兴存储器件 · 数据可靠性 · 存储系统", "en": "Emerging memory · Reliability · Storage systems"}
   },
